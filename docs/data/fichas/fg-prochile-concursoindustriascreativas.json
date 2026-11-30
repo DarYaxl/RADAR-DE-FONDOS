@@ -1,0 +1,75 @@
+{
+ "id": "fg-prochile-concursoindustriascreativas",
+ "origen": "fondos.gob.cl",
+ "nombre": "INDUSTRIAS CREATIVAS",
+ "institucion": "Dirección General de Promoción de Exportaciones - ProChile",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-07-23",
+ "fecha_cierre": "2026-08-20",
+ "cronograma": [
+  {
+   "fecha": "2026-07-23",
+   "hito": "La apertura del Concurso 2027 inicia el 23 de julio del 2026."
+  },
+  {
+   "fecha": "2026-08-20",
+   "hito": "La fecha de cierre de postulación es el 20 de agosto del 2026 a las 17:00 hrs."
+  }
+ ],
+ "monto_texto": "Hasta $25.000.000",
+ "monto_min": 25000000,
+ "monto_max": 25000000,
+ "descripcion": "El Concurso 2027, está dirigido a Fundaciones, Asociaciones Gremiales, Federaciones, Corporaciones, Cooperativas y personas jurídicas que sean representativas del sector Industrias Creativas. Esta herramienta ha sido creada para fomentar las exportaciones del sector economía creativa, a través del cofinanciamiento y apoyo en la gestión de diferentes estrategias de promoción de exportaciones. ProChile busca apoyar proyectos de alto impacto en las economías regionales, relacionados con la diversificación de productos y/o servicios, mercados, con iniciativas escalables y con valor agregado en innovación ya sea en el producto o modelo de negocio.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "- Corporaciones, Asociaciones y Fundaciones\n- Cooperativas\n- Instituciones públicas y privadas de educación superior."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: Hasta $25.000.000 Hasta $25.000.000 para proyectos sectoriales."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "El proceso de postulación al concurso se realiza en forma virtual a través de plataforma publicada en el sitio web institucional (https://www.prochile.gob.cl/herramientas/concursos)."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Proyectos Sectoriales : Toda Corporación, Fundación, Asociación, Federación, Cooperativa, Confederaciones Gremiales, cuyos miembros participan directamente en el desarrollo, procesamiento y/o comercialización del Sector de Industrias Creativas, los cuales forman parte de la oferta exportable nacional."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Persona Jurídica : Fotocopia escaneada por ambas caras del RUT o e-Rut, emitido por el Servicio de Impuestos Internos."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Según se especifica en las respectivas Bases del presente concurso, en la SECCION 2: BASES ADMINISTRATIVAS, punto 4. Proceso de Evaluación y Selección de Proyectos, 4.1. Criterios de Evaluación."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las Bases de Concurso se publican en el sitio web institucional: https://www.prochile.gob.cl/herramientas/concursos. Ir a DOCUMENTOS PARA POSTULAR, y seleccionar “Servicios – Industrias Creativas 2027”."
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "En https://www.prochile.gob.cl/herramientas/concursos/ , selecciona “Acerca-de”, y encontrarás información de los Concursos, además de las preguntas frecuentes.\nCorreo: concursos@prochile.gob.cl , centrodeayuda@prochile.gob.cl."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/prochile/concursoindustriascreativas/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.prochile.gob.cl/herramientas/concursos/",
+   "url": "https://www.prochile.gob.cl/herramientas/concursos/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

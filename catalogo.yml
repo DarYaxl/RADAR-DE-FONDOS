@@ -1,0 +1,89 @@
+# =====================================================================
+#  CATÁLOGO DE PROGRAMAS RECURRENTES
+#  Fondos importantes que NO se publican en fondos.gob.cl y que por eso
+#  el robot no puede leer automáticamente como ficha.
+#  Aquí se describe cada programa de forma permanente. El robot además
+#  vigila sus páginas (ver config.yml) y avisa cuando cambian.
+#
+#  Para agregar uno nuevo, copia un bloque completo (desde "- id:")
+#  y cambia los datos. El "id" debe ser único, sin espacios ni tildes.
+# =====================================================================
+
+- id: gore-rm-comunidad-activa
+  nombre: Fondo Comunidad Activa (8% FNDR)
+  institucion: Gobierno Regional Metropolitano de Santiago
+  nivel: Regional
+  region: Metropolitana
+  categorias: [Seguridad Ciudadana, Medio Ambiente, Deporte, Inclusión y desarrollo social, Arte y cultura]
+  beneficiarios: Organizaciones sin fines de lucro con más de dos años de existencia legal
+  periodo_habitual: Suele abrir entre marzo y abril (2025 abrió el 11 de abril; 2026 se lanzó el 25 de marzo).
+  descripcion: >
+    Es el fondo más grande de la Región Metropolitana para organizaciones sociales.
+    Financia iniciativas de la comunidad en cinco líneas: seguridad, medio ambiente,
+    deporte, inclusión social y cultura. Convoca a juntas de vecinos, clubes de personas
+    mayores, clubes deportivos, agrupaciones culturales, fundaciones, corporaciones y otras
+    instituciones que busquen mejorar la calidad de vida en la región.
+  requisitos: >
+    Ser una organización sin fines de lucro con más de dos años de existencia legal.
+    Revisar las bases y resoluciones vigentes en la sección "Documentos" del sitio del fondo.
+  contacto: "Atención presencial en Bandera 52, Santiago. Teléfono 600 006 1017."
+  url: https://comunidadactiva.gobiernosantiago.cl/
+  enlaces:
+    - texto: Documentos y bases 2026
+      url: https://comunidadactiva.gobiernosantiago.cl/documentos-2026/
+    - texto: Preguntas frecuentes
+      url: https://comunidadactiva.gobiernosantiago.cl/faq/
+    - texto: Rendiciones y procesos anteriores
+      url: https://comunidadactiva.gobiernosantiago.cl/procesos-anteriores/
+
+- id: providencia-subvencion-municipal
+  nombre: Subvención Municipal de Providencia
+  institucion: Municipalidad de Providencia
+  nivel: Comunal
+  comuna: Providencia
+  categorias: [Participación Ciudadana, Inclusión y desarrollo social]
+  beneficiarios: Personas jurídicas sin fines de lucro, incluidas organizaciones territoriales y funcionales (Ley 19.418)
+  periodo_habitual: >
+    La ficha de solicitud se publica a comienzos de julio para financiar el año siguiente
+    (la ficha 2026 se publicó en julio de 2025 y la ficha 2027 en julio de 2026).
+  descripcion: >
+    Aporte municipal a organizaciones sin fines de lucro que desarrollan actividades de
+    interés para la comuna. Se rige por la Ordenanza sobre Subvenciones Municipales de
+    Providencia. La evaluación social la realiza el Departamento de Organizaciones
+    Comunitarias de la Dirección de Desarrollo Comunitario (DIDECO).
+  requisitos: >
+    No tener rendiciones de cuentas pendientes de años anteriores por fondos de la
+    Municipalidad de Providencia. Estar inscrita en el Registro de Colaboradores del
+    Estado (Ley 19.862). Confirmar siempre las bases vigentes con DIDECO.
+  contacto: "DIDECO Providencia: consultas.dideco@providencia.cl · teléfono 2 2654 3940 · Ladislao Errázuriz 2057."
+  url: https://providencia.cl/provi/site/artic/20191009/pags/20191009171113.html
+  enlaces:
+    - texto: Ficha de solicitud de subvención año 2027
+      url: https://www.providencia.cl/provi/site/docs/20260707/20260707095544/ficha_de_postulacion___variables.docx
+    - texto: Reglamento de subvenciones
+      url: https://biblioteca.providencia.cl/provi/site/docs/20230420/20230420161824/reglamento_subvenciones_providencia.pdf
+
+- id: providencia-fondeve
+  nombre: Fondo de Desarrollo Vecinal (FONDEVE) Providencia
+  institucion: Municipalidad de Providencia
+  nivel: Comunal
+  comuna: Providencia
+  categorias: ["Ciudad, vivienda e Infraestructura"]
+  beneficiarios: Comunidades de copropietarios / conjuntos habitacionales de Providencia
+  pertinencia: posible   # opcional: comunitaria | posible | otra (fija la clasificación a mano)
+  periodo_habitual: Se asigna por zonas y tramos durante el año; revisar el calendario vigente en el sitio.
+  descripcion: >
+    Cofinancia obras de mejoramiento en conjuntos habitacionales (por ejemplo fachadas y
+    ascensores) para recuperar infraestructura deteriorada y mejorar la seguridad.
+    Ojo: en Providencia el FONDEVE está orientado a comunidades de edificios y
+    copropiedades, no al financiamiento general de juntas de vecinos.
+  requisitos: >
+    Postulación en dos etapas: Etapa I de Admisibilidad y Etapa II de Postulación a
+    Financiamiento. La postulación es digital en tramites.providencia.cl.
+  contacto: "SECPLA – Departamento de Habitabilidad: fondeve@providencia.cl · 22 654 3392 · 22 654 3832."
+  url: https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html
+  enlaces:
+    - texto: ¿Cómo postulo al FONDEVE?
+      url: https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve
+    - texto: Portal de trámites (postulación)
+      url: https://tramites.providencia.cl/Portal

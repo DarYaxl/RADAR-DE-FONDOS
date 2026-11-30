@@ -1,0 +1,129 @@
+{
+ "actualizado": "2026-11-30T13:46:58+00:00",
+ "hoy": "2026-11-30",
+ "regiones": [
+  "Metropolitana"
+ ],
+ "comunas": [
+  "Providencia"
+ ],
+ "novedades": [
+  {
+   "id": "w-320413f4afce",
+   "tipo": "oficial",
+   "titulo": "Escasez hídrica: Santiago será la primera región de Chile en contar con planes para el cuidado del agua en todas sus comunas",
+   "url": "https://www.gobiernosantiago.cl/2026/11/27/escasez-hidrica-santiago-sera-la-primera-region-de-chile-en-contar-con-planes-para-el-cuidado-del-agua-en-todas-sus-comunas/",
+   "fecha": "2026-11-27",
+   "fuente": "Gobierno de Santiago (GORE RM)",
+   "nivel": "Regional",
+   "extracto": "Santiago, 27 de noviembre de 2026.- En medio de los desafíos que enfrenta la Región Metropolitana por la sequía y el cambio climático, Santiago se convertirá este viernes en la primera región de Chile en contar con Estrategias Hídricas Locales (EHL) en la totalidad de sus 52…",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "w-20baf639314c",
+   "tipo": "oficial",
+   "titulo": "Gobierno de Santiago lleva el Fondo Comunidad Activa 2026 a las provincias rurales: más de $5.100 millones para 630 organizaciones sociales",
+   "url": "https://www.gobiernosantiago.cl/2026/11/23/gobierno-de-santiago-lleva-el-fondo-comunidad-activa-2026-a-las-provincias-rurales-mas-de-5-100-millones-para-630-organizaciones-sociales/",
+   "fecha": "2026-11-23",
+   "fuente": "Gobierno de Santiago (GORE RM)",
+   "nivel": "Regional",
+   "extracto": "Con ceremonias de firma de convenios en las provincias de Chacabuco, Melipilla, Maipo, Talagante y Cordillera, el Gobierno de Santiago financia 630 proyectos comunitarios en 20 comunas. Tres de cada cuatro organizaciones beneficiadas no habían recibido el fondo el año anterior.…",
+   "cierre_detectado": null,
+   "puntaje": 4,
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "w-165eb0df4fdc",
+   "tipo": "oficial",
+   "titulo": "Gobierno de Santiago fortalece el compostaje comunitario con tercera capacitación de “Nos Compostamos Bien”",
+   "url": "https://www.gobiernosantiago.cl/2026/11/21/gobierno-de-santiago-fortalece-el-compostaje-comunitario-con-tercera-capacitacion-de-nos-compostamos-bien/",
+   "fecha": "2026-11-21",
+   "fuente": "Gobierno de Santiago (GORE RM)",
+   "nivel": "Regional",
+   "extracto": "Transformar los residuos orgánicos en un recurso que permita recuperar los suelos y reducir el impacto ambiental es uno de los principales objetivos de “Nos Compostamos Bien”, iniciativa del Gobierno de Santiago y el Consejo Regional Metropolitano que realizó su tercera jornada…",
+   "cierre_detectado": "2026-11-30",
+   "puntaje": 5,
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "n-aee2afa28cf2",
+   "tipo": "noticia",
+   "titulo": "Capacitación a postulación de Fondos Concursables",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pelltTEg1THFSYTlpSWozMjFPeTZqYXh5WmUyUVBGSVdNdGNMZ2ZpVDNSZGhPcHZoSzRrdWZpZVRjRW52cGZfeHQ2UWJFdzZCazF5Q1cweUpBT25fRFNUbFVaMl91N0stUERtN3J3?oc=5",
+   "fecha": "2026-11-13",
+   "fuente": "Providencia",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 8,
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "n-dd459d8a083f",
+   "tipo": "noticia",
+   "titulo": "Fondos Concursables",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5Y3Bmc3Myd3FwRGdOSzI5ZmJmUURtdk40QmhGQ19keVc4YWpEQW1MREEtMDJERE9BV2tiMVFGOWNEU09OaURzWnZ1amxUTU85RFdYbW9SSjF2NFAxbUpyOF9UbGVqS24ycHN3?oc=5",
+   "fecha": "2026-11-13",
+   "fuente": "Providencia",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "n-ad3fd1ac19ad",
+   "tipo": "noticia",
+   "titulo": "REGLAMENTO SOBRE EL OTORGAMIENTO DE SUBVENCIONES MUNICIPALES",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WQXY1VEFjU3dFWW5seXNncjltZ2M0MUFDSlpFRlhhUU5ERXBWTnYzRWNPcUl4dGxFdEFfZjhNZGlEWHBZVWFkUDdIWVFkUGhhdlluOVFuR3kzaWxVcDBGaG5aODVyMGR4UUdr?oc=5",
+   "fecha": "2026-11-13",
+   "fuente": "Providencia",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "n-03dd0f75bdca",
+   "tipo": "noticia",
+   "titulo": "Feria de Fondos Concursables Este lunes 23 de noviembre visita y conoce las distintas posibilidades de financiar proyectos para impulsar nuevas iniciativas de desarrollo comunitario desde tu organización social. Te esperamos!",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ObmtHZmxMSWNJQnJrMXZmYUpMZks0RVRYSXJ3aGFVVXNEaHBsU2pBTUJFZlNyQjY5LXlva1ZIdGtvaW9aNDU3cFhGZXZab3pSaVE?oc=5",
+   "fecha": "2026-11-11",
+   "fuente": "Instagram",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "w-8b7718bd4c4f",
+   "tipo": "oficial",
+   "titulo": "Con histórica inversión de $2.340 millones: Gobierno de Santiago y alcaldes lanzan fondo MuniLab 52 para impulsar la economía local en las 52 comunas",
+   "url": "https://www.gobiernosantiago.cl/2026/11/09/con-historica-inversion-de-2-340-millones-gobierno-de-santiago-y-alcaldes-lanzan-fondo-munilab-52-para-impulsar-la-economia-local-en-las-52-comunas/",
+   "fecha": "2026-11-09",
+   "fuente": "Gobierno de Santiago (GORE RM)",
+   "nivel": "Regional",
+   "extracto": "Santiago, lunes 09 de noviembre de 2026.- Con la presencia de alcaldesas y alcaldes de la Región Metropolitana, el Gobernador Regional, Claudio Orrego, encabezó el lanzamiento del Fondo Concursable MuniLab #52, una iniciativa orientada a modernizar y dotar de herramientas…",
+   "cierre_detectado": "2026-11-09",
+   "puntaje": 6,
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "n-ab87255e8968",
+   "tipo": "noticia",
+   "titulo": "ITI e Inacap impulsan segunda versión de fondos concursables \"Comunidades en Acción\"",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjFrclFtR0wtcDE3SmVqdWtGOVFkb3lEc3ZDRXpSQTN1T1lVWmQ5WFU3TktlRDJTNEtxWUtNenpOODJ1dGdfaWY5bnZLYlFWZ015dUo2RnhHNTlzMHIxWFBFdFp4bTRCYjdyMGROMmtrSkVtNF9feHlTVTl0TWRQWElvUjNJVHFhUWFQUk5wbC1WR3FoUFQ1VW5aZXZxaHF2MHZ0b2NXRmV4TzRSaXpF?oc=5",
+   "fecha": "2026-11-06",
+   "fuente": "PortalPortuario",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-11-30"
+  }
+ ]
+}

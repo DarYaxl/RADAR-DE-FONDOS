@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-paocc-renova-2026",
+ "origen": "fondos.gob.cl",
+ "nombre": "Programa Apoyo de Organizaciones Culturales Colaboradoras: Renovación financiamiento Larga Trayectoria 2026",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-01-08",
+ "fecha_cierre": "2026-02-04",
+ "cronograma": [
+  {
+   "fecha": "2026-01-08",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-02-04",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Sin Definir",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "Ya se encuentra abierta la plataforma de Fondos de Cultura, para el primer y segundo grupo de organizaciones de Larga Trayectoria fijados en las resoluciones N°43 y N°187, con el objetivo de iniciar el proceso de renovación del financiamiento para el año 2026. En la plataforma de fondos de Cultura deberás ingresar el plan de actividades, equipo de trabajo, el presupuesto solicitado para ejecutar el año 2026 y las metas comprometidas. Recuerda que esto será revisado, por lo que te aconsejamos revisar el video explicativo para el correcto llenado del plan de actividades y el documento de metas 2026.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Ya se encuentra abierta la plataforma de Fondos de Cultura, para el primer y segundo grupo de organizaciones de Larga Trayectoria fijados en las resoluciones N°43 y N°187, con el objetivo de iniciar el proceso de renovación del financiamiento para el año 2026."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Al igual que el año pasado, se trabajará bajo la modalidad de ventanilla abierta, esto quiere decir que a medida que el plan de gestión propuesto, las metas comprometidas y el monto proyectado se ajusten a lo solicitado, se promulgará una resolución con las organizaciones que cumplan con los criterios establecidos para continuar con la tramitación del convenio."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Para dirigirte a la plataforma lo debes hacer en el siguiente link: https://postulacion.fondosdecultura.cl/ (https://clave.fondosdecultura.cl/ES/Account/Login)"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Al igual que el año pasado, se trabajará bajo la modalidad de ventanilla abierta, esto quiere decir que a medida que el plan de gestión propuesto, las metas comprometidas y el monto proyectado se ajusten a lo solicitado, se promulgará una resolución con las organizaciones que cumplan con los criterios establecidos para continuar con la tramitación del convenio."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Plan de actividades y el documento de metas 2026."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Al igual que el año pasado, se trabajará bajo la modalidad de ventanilla abierta, esto quiere decir que a medida que el plan de gestión propuesto, las metas comprometidas y el monto proyectado se ajusten a lo solicitado, se promulgará una resolución con las organizaciones que cumplan con los criterios establecidos para continuar con la tramitación del convenio."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "https://www.cultura.gob.cl/paocc/larga-trayectoria/#2026"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "https://siac.cultura.gob.cl"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/paocc_renova_2026/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://postulacion.fondosdecultura.cl/",
+   "url": "https://clave.fondosdecultura.cl/ES/Account/Login"
+  },
+  {
+   "texto": "https://www.cultura.gob.cl/paocc/larga-trayectoria/#2026",
+   "url": "https://www.cultura.gob.cl/paocc/larga-trayectoria/#2026"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl",
+   "url": "https://siac.cultura.gob.cl"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

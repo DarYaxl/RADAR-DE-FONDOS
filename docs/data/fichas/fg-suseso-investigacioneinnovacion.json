@@ -1,0 +1,83 @@
+{
+ "id": "fg-suseso-investigacioneinnovacion",
+ "origen": "fondos.gob.cl",
+ "nombre": "CONVOCATORIA ESTUDIOS DE INVESTIGACIÓN E INNOVACIÓN EN SEGURIDAD Y SALUD EN EL TRABAJO 2026",
+ "institucion": "Superintendencia de Seguridad Social",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Investigación y desarrollo"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Personas Naturales y Jurídicas",
+ "fecha_inicio": "2026-08-07",
+ "fecha_cierre": "2026-09-04",
+ "cronograma": [
+  {
+   "fecha": "2026-08-07",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-08-19",
+   "hito": "Fecha de capacitación de la plataforma a los postulantes"
+  },
+  {
+   "fecha": "2026-09-04",
+   "hito": "Fecha de cierre de postulaciones a las 12:00"
+  },
+  {
+   "fecha": "2026-10-30",
+   "hito": "Entrega de Resultados"
+  }
+ ],
+ "monto_texto": "Entre 200UTM($14.329.800) y 1400UTM($100.308.600)",
+ "monto_min": 1432980,
+ "monto_max": 100308600,
+ "descripcion": "Los proyectos financiados con recursos del Seguro Social de la Ley N°16.744 tienen como objetivo generar conocimiento científico y soluciones innovadoras que contribuyan, en primer lugar, a la seguridad y salud en el trabajo, incluyendo su promoción y la prevención de los accidentes del trabajo y las enfermedades profesionales; en segundo lugar, a mejorar la calidad, eficiencia y oportunidad de las prestaciones médicas y económicas, incluyendo la rehabilitación y el reintegro laboral que contempla la Ley N°16.744; así como los efectos sociales y económicos relacionados con la incapacidad permanente. Los proyectos adjudicados son financiados con los recursos de la Ley N°16.744 destinados a actividades de prevención de riesgos laborales.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "A esta convocatoria pueden postular personas naturales y jurídicas, sean empresas e instituciones con o sin fin de lucro, fundaciones, universidades, centros de estudios, entre otros. Lo anterior con el objetivo de contribuir a la investigación y desarrollo en el ámbito de la Seguridad y Salud en el trabajo."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "• Revisión sistemática: 200 UTM ($14.329.800)\n• Revisión sistemática con actividades-productos adicionales: 250 UTM ($17.912.250)\n• Otros proyectos: 1.300 UTM ($93.143.700)\n• Fase 1 Iniciación: 300 UTM ($21.494.700)\n• Fase 2 Continuidad: 700 UTM ($50.154.300)\n• Fase 3 Implementación: 1.400 UTM ($100.308.600)\n• Premio Tesis: 20 UTM ($1.432.980)"
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "El proceso de postulación se realiza a través de fondos.gob.cl por lo que los postulantes deberán contar con clave única."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Pueden postular personas naturales y jurídicas con o sin fine de lucro a los distintos tipos de proyectos que se encuentran en el documento de los Lineamientos Estratégicos que son los siguientes:\nProyectos Especiales : Son proyectos de investigación que son de interés de la Superintendencia de Seguridad Social.\nProyectos Prioritarios : Son proyectos de investigación e innovación que son de interés de la Asociación Chilena de Seguridad (ACHS), Mutual de Seguridad (MUSEG), Instituto de Seguridad del Trabajo (IST) y el Instituto de Seguridad Laboral (ISL).\nProyectos Generales : Son proyectos de investigación que son de interés de varias instituciones que quisieron aportar con temáticas asociadas a la salud y seguridad en el trabajo. También se consideran proyectos generales aquellos proyectos que no están dentro del documento de los Lineamientos Estratégicos.\nPara más detalle, puede revisar los Lineamientos estratégicos, las bases y toda la documentación en el siguiente enlace: https://www.suseso.gob.cl/607/w3-article-785318.html"
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "La documentación solicitada para la postulación se encuentra en los anexos disponibles en el siguiente enlace:\nhttps://www.suseso.gob.cl/607/w3-article-785318.html\nDe igual manera, en los formularios de postulación (dentro de la plataforma de fondos.gob.cl (https://fondos.gob.cl) ), encontrará como plantillas los anexos necesarios para postular.\nImportante : La presentación de los siguientes documentos es obligatoria para cada una de las personas integrantes del equipo postulante :\n• Anexo N°9 \"Antecedentes curriculares\".\n• Anexo N°2 \"Miembros del equipo no presentan inhabilidades\".\n• Certificado de antecedentes vigente.\n• Certificado de deuda de alimentos.\nLa omisión de alguno de estos documentos por parte de cualquier integrante del equipo provocará la inadmisibilidad de la postulación completa."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "• Anexo N°5: Rúbrica de evaluación para los proyectos de investigación.\n• Anexo N°6: Rúbrica de evaluación para los proyectos de innovación."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las bases del concurso se pueden encontrar en el siguiente enlace: https://www.suseso.gob.cl/607/w3-article-785318.html ."
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Para dudas y consultas enviar correo a investigaciones@suseso.gob.cl"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/suseso/investigacioneinnovacion/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.suseso.gob.cl/607/w3-article-785318.html",
+   "url": "https://www.suseso.gob.cl/607/w3-article-785318.html"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "fg-anid-beca-doctrorado",
+ "origen": "fondos.gob.cl",
+ "nombre": "Beca de Doctorado Nacional Año Académico 2027",
+ "institucion": "Agencia Nacional de Investigacion y Desarrollo - ANID",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Educación"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Natural",
+ "fecha_inicio": "2026-10-09",
+ "fecha_cierre": "2026-11-27",
+ "cronograma": [
+  {
+   "fecha": "2026-10-09",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-11-27",
+   "hito": "Fecha de cierre de postulaciones"
+  },
+  {
+   "fecha": "2027-01-31",
+   "hito": "Entrega de Resultados"
+  },
+  {
+   "fecha": "2027-08-31",
+   "hito": "Firma de convenios"
+  }
+ ],
+ "monto_texto": "Hasta $11.000.000 anuales",
+ "monto_min": 407880,
+ "monto_max": 11000000,
+ "descripcion": "Esta beca tiene por objetivo apoyar financieramente los estudios de doctorado en todas las áreas del conocimiento, en programas acreditados en conformidad con la Ley Nº20.129 e impartidos por universidades chilenas, por un plazo máximo de cuatro años, contados desde la fecha de inicio del programa de estudios. Además, en caso de que corresponda, una extensión de los beneficios de mantenimiento, por un máximo de seis meses para la redacción de la tesis doctoral.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "A este concurso podrán postular personas chilenas o extranjeras, con o sin permanencia definitiva en Chile."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Manutención: hasta $7.800.000 al año, pagados mensualmente y reajustados anualmente según el IPC. El beneficio se renueva cada año mientras el/la becario/a acredite que continúa en su programa de estudios. El monto se paga proporcionalmente al período efectivamente cubierto por la beca.\nArancel y/o matrícula: hasta $2.700.000 al año, reajustados anualmente según el IPC. El pago se realiza directamente a la universidad, contra factura.\nAsignación por hijos/as: corresponde al 5% de la manutención mensual por cada hijo/a menor de 18 años. Para recibirla se debe acreditar el parentesco mediante certificado de nacimiento o libreta de familia. Si ambos padres son becarios/as, solo uno podrá recibir este beneficio. El pago es proporcional al período cubierto por la beca.\nCobertura de salud: hasta $407.880 al año, o el monto proporcional si la beca no cubre el año completo.\nEmbarazo: la becaria puede solicitar una extensión de la manutención por pre y postnatal de hasta seis meses en total, presentando un certificado de embarazo a ANID. Este período no se descuenta de la duración original de la beca y puede solicitarse únicamente si el embarazo ocurre durante la vigencia de esta."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "La postulación al concurso se realiza en línea, a través de la plataforma de postulación dispuesta por ANID. Para acceder al proceso y consultar la información, requisitos y antecedentes del concurso, ingresa a https://anid.cl/concursos/beca-de-doctorado-nacional-ano-academico-2027/"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Para postular, debes cumplir con los siguientes requisitos:\n• Contar con un grado de licenciado/a, título profesional o equivalente, obtenido en una institución de educación superior chilena o extranjera.\n• Estar postulando, haber sido admitido/a o ser alumno/a regular de un programa de doctorado impartido por una universidad chilena y acreditado conforme a la Ley N.º 20.129. Esta condición debe cumplirse al cierre de la postulación.\n• Si estás en proceso de postulación al doctorado, tus antecedentes deben haber sido aceptados por el programa y encontrarse en evaluación. Esta situación debe acreditarse mediante una carta del programa o el formulario establecido por ANID.\nCumplir con al menos uno de los siguientes criterios de excelencia académica:\n• Tener un promedio de licenciatura, título profesional o equivalente igual o superior a 5,0, en una escala de 1 a 7.\n• Encontrarte dentro del 30 % superior del ranking de egreso o titulación de tu generación."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Toda la documentación necesaria para postular se encuentra descrita en el punto 8 de las bases concursales."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Antecedentes académicos (30%)\nTrayectoria académica y/o laboral (25%)\nObjetivos de investigación en que el/la candidato/a funda su postulación (45%)"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Bases concursales disponibles en https://anid.cl/concursos/beca-de-doctorado-nacional-ano-academico-2027/"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Todas las consultas deberán ser canalizadas a través de Ayuda ANID: https://ayuda.anid.cl"
+  }
+ ],
+ "pertinencia": "otra",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/anid/beca-doctrorado/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://anid.cl/concursos/beca-de-doctorado-nacional-ano-academico-2027/",
+   "url": "https://anid.cl/concursos/beca-de-doctorado-nacional-ano-academico-2027/"
+  },
+  {
+   "texto": "https://ayuda.anid.cl",
+   "url": "https://ayuda.anid.cl"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

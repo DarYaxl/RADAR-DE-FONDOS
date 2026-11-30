@@ -1,0 +1,75 @@
+{
+ "id": "fg-mincap-snpc-bibliotecas-publicas",
+ "origen": "fondos.gob.cl",
+ "nombre": "PROGRAMA DE MEJORAMIENTO INTEGRAL DE BIBLIOTECAS PÚBLICAS (PMI)",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Organizaciones",
+ "fecha_inicio": "2026-03-09",
+ "fecha_cierre": "2026-04-12",
+ "cronograma": [
+  {
+   "fecha": "2026-03-09",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-04-12",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Hasta $300.000.000",
+ "monto_min": 10000000,
+ "monto_max": 300000000,
+ "descripcion": "El PMI entregará recursos a través de la presentación de proyectos destinados a solucionar carencias en infraestructura, mobiliario, equipos, como también en colecciones bibliográficas y/o recursos lúdicos y educativos, con la finalidad de maximizar los impactos culturales y de aprendizajes promovidos por las bibliotecas; favorecer la creación de nuevos servicios bibliotecarios e incentivar que estos se entreguen en las mejores condiciones físicas, técnicas y de gestión a sus comunidades.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Bibliotecas públicas con convenio vigente con el Servicio Nacional del Patrimonio Cultural."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Categoría — Montos máximos para otorgar por Serpat a proyectos\nMantención — $200.000.000\nObra nueva — $300.000.000\nAmpliación — $150.000.000\nAccesibilidad universal — $150.000.000\nEficiencia energética y climatización — $50.000.000\nDiseño de arquitectura y especialidades. — $150.000.000\nEquipos — $20.000.000\nMobiliario — $50.000.000\nColecciones bibliográficas y/o recursos lúdicos y educativos — $10.000.000"
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Todo el proceso de postulación (formulación del proyecto y presentación de documentos), se desarrollará a través de la plataforma web www.fondos.gob.cl (http://www.fondos.gob.cl) . Para ello, necesitará clave única entregada por el Registro Civil ( www.claveunica.gob.cl (http://www.claveunica.gob.cl) )."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Podrán postular exclusivamente municipios que tengan convenios vigentes con el Serpat, y que no estén afectados por las restricciones e inhabilidades indicadas en el numeral 3 de las bases administrativas del programa. Quedan excluidas de postular bibliotecas cuya dependencia corresponda a una corporación cultural municipal, fundaciones u otras organizaciones de derecho privado. RESTRICCIONES E INHABILIDADES. a) No serán aceptados, proyectos presentados por municipios que habiendo sido beneficiados en convocatorias entre 2023 y 2025, hayan incumplido las obligaciones contraídas en los convenios de ejecución de proyectos y de transferencia de recursos, por ejemplo, rendiciones fuera de los plazos de ejecución establecidos en ellos; b) Que hayan devuelto un 25 % o más del presupuesto beneficiado en alguna convocatoria, entre los años 2023 y 2025; c) Convenios de ejecución de proyectos y de transferencia de recursos de PMI de convocatorias anteriores (2012 hasta la fecha) vencidos y sin rendir; d) Procesos administrativos o sumarios en curso por afectación a bienes adquiridos (2012 hasta la fecha) con los recursos entregados por el Serpat a través del PMI, hasta el cierre del presente concurso; e) Tener convenios de ejecución de proyectos y de transferencia de recursos PMI vigentes."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "La postulación en línea además exige la presentación de diversos antecedentes según categoría de presentación y que se detallan en el CAPITULO III: PRESENTACIÓN DE LOS PROYECTOS de las bases administrativas del programa."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "La calificación de los proyectos será realizada de acuerdo con los criterios y ponderaciones que se exponen a continuación, debiendo fundamentarse en cada caso el puntaje asignado, el cual irá dentro de los márgenes de 1 a 100:\nCriterios — Ponderaciones — Verificador\n1. Calidad técnica. — 40% — Relación de coherencia entre especificaciones técnicas, planimetría y presupuesto.\n2. Coherencia. — 30% — Según lo indicado en el diagnóstico, situación esperada, objetivos y resultados esperados del anexo de la postulación en relación con el proyecto mismo.\n3. Gestión de biblioteca. — 20% — Según datos de la gestión del sostenedor, gestión de la biblioteca y variables sociodemográficas.\n4. Índice de Calidad PMI. — 10% — Índice elaborado a partir de datos de calidad de 4 categorías del PMI en las bibliotecas, al momento de postular.\nTotal. — 100%"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Pinche AQUÍ (https://www.bibliotecaspublicas.gob.cl/fondos/programa-de-mejoramiento-integral-de-bibliotecas-publicas/convocatorias/programa-de-1)"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Los interesados en participar en la presente convocatoria podrán hacer sus consultas entre el 9 y el 22 de marzo de 2026 (ambas fechas incluidas), al correo electrónico postulacion@bibliotecaspublicas.gob.cl Las respuestas se publicarán consolidadamente en un documento el día 27 de marzo."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/snpc-bibliotecas-publicas/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "www.claveunica.gob.cl",
+   "url": "http://www.claveunica.gob.cl"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

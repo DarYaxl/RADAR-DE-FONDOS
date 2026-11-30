@@ -1,0 +1,83 @@
+{
+ "id": "fg-prochile-marcas-sectoriales",
+ "origen": "fondos.gob.cl",
+ "nombre": "CONCURSO MARCAS SECTORIALES",
+ "institucion": "Dirección General de Promoción de Exportaciones - ProChile",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Comunicación y difusión"
+ ],
+ "estado": "abierto",
+ "beneficiarios": "Organizaciones",
+ "fecha_inicio": "2026-01-01",
+ "fecha_cierre": "2026-12-31",
+ "cronograma": [
+  {
+   "fecha": "2026-01-01",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "No aplica",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "Herramienta de modalidad Ventanilla Abierta que apoya el posicionamiento internacional de diferentes sectores exportadores chilenos, a través de la creación, diseño e implementación de marcas sectoriales representativas de sectores productivos nacionales, fortaleciendo la imagen de Chile en el exterior.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Corporaciones, asociaciones y grupos de empresas que tengan un alto grado de\nrepresentatividad nacional dentro de su sector."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "• Realización de estudios para la creación de marca (de identidad, de percepción, entre otros).\n• Elaboración del diseño conceptual y gráfico de la marca y su estrategia de posicionamiento.\n• Realización de estudios de medición y/o adaptación.\n• Registro de la marca sectorial en Chile y en el (los) mercado(s) objetivo (s).\n• Diseño y producción de material gráfico/audiovisual, en medios, publicidad, embajador de marca, entre otros. Gestión de contenidos en medios de comunicación, taller de vocería, monitoreo de publicaciones, asesorías comunicacionales. Desarrollo e implementación web, plataformas digitales, acciones de estrategia digital.\n• Invitación de periodistas, líderes de opinión, potenciales clientes, entre otros, para conocer Chile y el sector.\n• Organización y/o participación de actividades en ferias y festivales, seminarios, congresos o conferencias, showroom o degustaciones de producto, u otros, en mercados de destino.\n• Mesas de trabajo, validación y sociabilización de la marca en Chile.\n• Apoyo técnico para ejecutar actividades del proyecto (RRHH- equipo técnico del proyecto).\n• Gastos Operacionales (Cuenta Corriente y Garantía).\n• Gastos Administrativos (hasta 2% del total según bases. Incluye servicios básicos relacionados con la ejecución del proyecto."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "El proceso de postulación al concurso se realiza de forma virtual a través de la plataforma publicada en el sitio web institucional: https://www.prochile.gob.cl/herramientas/concursos ."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Se definen los siguientes tipos de postulación:\nPostulación Individual\n? Asociaciones, federaciones y confederaciones gremiales.\n? Corporaciones o fundaciones de derecho privado.\nPostulación asociativa\n? 5 o más empresas nacionales no relacionadas entre sí, exportadoras o potenciales exportadoras, que sean representativas del sector al que pertenecen.\n? 5 o más universidades estatales y/o universidades privadas reconocidas por el Estado.\n? 2 o más asociaciones, federaciones, confederaciones gremiales, corporaciones o fundaciones de derecho privado, que sean representativas del sector al que pertenecen.\n? Una o más asociaciones, federaciones, confederaciones gremiales, corporaciones o fundaciones de derecho privado, en conjunto con una o más universidades, o empresas nacionales no relacionadas entre sí, exportadoras o potenciales exportadoras, que sean representativas del sector al que pertenecen."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Los documentos son:\nI) FICHA(S) DE POSTULANTE(S)\nII) IDENTIFICACIÓN DE SOCIOS DE POSTULANTE(S)\nIII) FICHA(S) DE ENTIDAD(ES) INTERESADA(S)\nIV) FICHA(S) DE BENEFICIARIO(S) DIRECTO(S)\nV) FICHA(S) DE SUBCONTRATADO(S)\nVI) COPIA (AMBOS LADOS) DE RUT DE POSTULANTE(S)\nVII) MANUAL DE MARCA (PARA PROYECTOS DE IMPLEMENTACION)\nDOCUMENTOS COMPLEMENTARIOS\nSe deberá adjunte la documentación complementaria al proyecto según corresponda, que se deberá ser en formato PDF con peso máximo por archivo de 5MB."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Los proyectos se evalúan de acuerdo con los siguientes criterios:\nCriterios Estratégicos:\nSe evaluará la contribución del proyecto al posicionamiento del sector, asociado a la imagen de Chile, y los resultados obtenidos por el proyecto en sus respectivas etapas de Diseño e Implementación de la Marca (20%).\nCriterios Técnicos:\nCalidad técnica de la propuesta (25%).\nResultados esperados del proyecto (20%).\nCapacidad de gestión y experiencia de los postulantes y calidad y experiencia del equipo técnico: 15%.\nRepresentatividad de los postulantes: 10%.\nNivel de compromiso: 10%.\nEvaluación Final:\nEl proyecto será presentado ante el Consejo Asesor de Marcas Sectoriales, quien recomendará la aprobación o rechazo del proyecto. En esta instancia se podrán exigir determinadas mejoras y modificaciones, con el fin de lograr un desarrollo óptimo del proyecto."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Puede acceder a las bases del Concurso a través del link: https://www.prochile.gob.cl/herramientas/marcas-sectoriales/postulacion"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "marcassectoriales@prochile.gob.cl https://www.prochile.gob.cl https://www.prochile.gob.cl/herramientas/marcas-sectoriales/postulacion Teatinos 180, piso 10."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/prochile/marcas-sectoriales/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.prochile.gob.cl/herramientas/concursos",
+   "url": "https://www.prochile.gob.cl/herramientas/concursos"
+  },
+  {
+   "texto": "https://www.prochile.gob.cl/herramientas/marcas-sectoriales/postulacion",
+   "url": "https://www.prochile.gob.cl/herramientas/marcas-sectoriales/postulacion"
+  },
+  {
+   "texto": "https://www.prochile.gob.cl",
+   "url": "https://www.prochile.gob.cl"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

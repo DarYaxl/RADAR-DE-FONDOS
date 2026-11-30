@@ -1,0 +1,79 @@
+{
+ "id": "fg-mincap-fm-luisadvis2026",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo de la Música: Concurso de Composición Musical Luis Advis 2026",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Natural",
+ "fecha_inicio": "2026-05-08",
+ "fecha_cierre": "2026-08-05",
+ "cronograma": [
+  {
+   "fecha": "2026-05-08",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-08-05",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Entre $1.000.000 hasta $6.000.000",
+ "monto_min": 1000000,
+ "monto_max": 6000000,
+ "descripcion": "El Ministerio de las Culturas, las Artes y el Patrimonio, junto a la Secretaría Regional Ministerial de Tarapacá, anuncia la apertura de la convocatoria para el Concurso de Composición Musical Luis Advis 2026.\r\n\r\nEste certamen es uno de los concursos de composición más relevantes del país, diseñado para contrastar y premiar la excelencia creativa en diversos lenguajes musicales, desarrollado por el Ministerio de las Culturas, las Artes y el Patrimonio a través del Fondo para el Fomento de la Música Nacional, junto a la Secretaría regional ministerial de la región de Tarapacá.\r\n\r\nLa convocatoria tiene como objetivo principal incentivar la creación artística, incrementar el repertorio en los tres géneros definidos en la ley de fomento de la música nacional y contribuir a la formación de nuevas audiencias, a través de un encuentro de interpretación de las obras seleccionadas.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "• Personas Naturales: De nacionalidad chilena o extranjera con cédula de identidad otorgada por el Servicio de Registro Civil e Identificación de Chile, que sean mayores de 18 años."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "En cada género se otorgarán tres premios principales:\n• un Primer Premio de $6.000.000.-;\n• un Segundo Premio: $4.000.000.-\n• y un Tercer Premio: $3.000.000.-.\nAdicionalmente, las obras finalistas en los géneros popular y folclórico, que no obtengan los premios anteriores, recibirán $1.000.000.-"
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "• Sólo se podrá postular digitalmente a través de la página web http://luisadvis.cultura.gob.cl, y de la forma que se indica a continuación:\n• Ingresar y registrarse en el sitio http://luisadvis.cultura.gob.cl.\n• Seleccionar el Premio y estilo al que se postula.\n• Completar el Formulario de postulación de acuerdo a las condiciones y requisitos dispuestos en el mismo y en las presentes bases.\n• Adjuntar en archivo digital PDF la fotocopia simple de la Cédula Nacional de Identidad vigente del autor de la obra, otorgada por el Servicio de Registro Civil e Identificación de Chile.\n• Las obras (audio) deberán ser ingresarlas en el sistema de postulación en formato MP3 24 BITS 128 KBPS y en caso de tener texto, estos deberán ser ingresados al sistema en formato PDF.\n• Las obras concursantes en soporte impreso (partitura), deberán ser ingresadas al sistema también en formato PDF.\n• Al validar la postulación se aceptan todas las obligaciones establecidas en las respectivas bases de convocatoria, incluido el consentimiento respecto al otorgamiento de las licencias en ellas señaladas."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• La convocatoria elegida debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases.\n• Cumplir con el tipo de persona que puede postular.\n• Postulante o alguna de las personas que forma parte de la postulación, no esté(n) afectas a alguna situación de incompatibilidad.\n• Adjuntar, en caso de corresponder, los antecedentes con las formalidades señaladas, en el punto “III. De la postulación”.\n• Se haya acompañado o llenado completamente el Formulario de postulación.\n• Postulación enviada dentro de plazo.\n• El concursante no se encuentre en el registro nacional de deudores de pensiones de alimentos creado por la ley N°21.389.\n• Si la postulación no se ajusta a los requisitos mínimos, será declarada fuera de bases a través del respectivo acto administrativo."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "• Adjuntar en archivo digital PDF la fotocopia simple de la Cédula Nacional de Identidad vigente del autor de la obra, otorgada por el Servicio de Registro Civil e Identificación de Chile.\n• Las obras (audio) deberán ser ingresarlas en el sistema de postulación en formato MP3 24 BITS 128 KBPS y en caso de tener texto, estos deberán ser ingresados al sistema en formato PDF.\n• Las obras concursantes en soporte impreso (partitura), deberán ser ingresadas al sistema también en formato PDF."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Para determinar cuáles serán las obras preseleccionadas, la evaluación será realizada en base a los siguientes criterios, con un puntaje de 1 a 7 puntos:\n• Calidad Técnica: Se refiere a la presentación de la obra, de acuerdo al lenguaje musical utilizado. 40%\n• Calidad de la Propuesta: Se refiere a los contenidos artísticos, estéticos y estructurales de la obra presentada. Los Jurados priorizarán aquellas obras que, en su opinión fundada, aporten a una literatura musical más diversa. 60%\nLa evaluación para determinar las obras seleccionadas será realizada por género musical en función de los criterios de selección, según se expone a continuación:\nGénero Popular y Género Folclórico:\n• Calidad de texto.\n• Calidad musical.\n• Creatividad.\nGénero Música Docta:\n• Coherencia del Discurso Musical.\n• Creatividad."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://luisadvis.cultura.gob.cl/doctos/Bases-Concurso.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a: https://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "pertinencia": "otra",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/fm_luisadvis2026/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://luisadvis.cultura.gob.cl/doctos/Bases-Concurso.pdf",
+   "url": "https://luisadvis.cultura.gob.cl/doctos/Bases-Concurso.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl/formulariosiac",
+   "url": "https://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

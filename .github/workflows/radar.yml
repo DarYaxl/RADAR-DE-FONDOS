@@ -1,0 +1,65 @@
+# Robot del Radar de Fondos: corre todos los días, actualiza los datos del sitio
+# y publica un aviso (Issue) cuando encuentra fondos o novedades nuevas.
+name: Actualizar radar
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # todos los días a las 11:00 UTC (≈ 8:00 en Chile en verano, 7:00 en invierno)
+  workflow_dispatch:        # permite ejecutarlo a mano desde la pestaña "Actions"
+
+permissions:
+  contents: write   # para guardar los datos actualizados
+  issues: write     # para publicar avisos de fondos nuevos
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Descargar el proyecto
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar el radar
+        env:
+          RADAR_ALERTA: ${{ runner.temp }}/alerta.md
+        run: python -m radar
+
+      - name: Guardar datos actualizados
+        run: |
+          git config user.name "radar-de-fondos[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "Sin cambios en los datos."
+          else
+            git commit -m "Actualización automática del radar ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+
+      - name: Publicar aviso de novedades
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALERTA: ${{ runner.temp }}/alerta.md
+        run: |
+          if [ -s "$ALERTA" ]; then
+            gh label create radar --color 0b4f8a --description "Avisos automáticos del radar" 2>/dev/null || true
+            gh issue create \
+              --title "📡 Radar: novedades del $(TZ=America/Santiago date +%d/%m/%Y)" \
+              --body-file "$ALERTA" \
+              --label radar
+          else
+            echo "No hay novedades para avisar."
+          fi

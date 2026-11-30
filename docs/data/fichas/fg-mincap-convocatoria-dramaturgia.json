@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-convocatoria-dramaturgia",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo de las Artes Escénicas: Convocatoria XXII Muestra Nacional de Dramaturgia",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Natural",
+ "fecha_inicio": "2025-08-08",
+ "fecha_cierre": "2025-09-08",
+ "cronograma": [
+  {
+   "fecha": "2025-08-08",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2025-09-08",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Entre $3.000.000 y $5.000.000",
+ "monto_min": 3000000,
+ "monto_max": 5000000,
+ "descripcion": "La presente convocatoria tiene por objetivo fomentar la creación de obras dramáticas y potenciar la visibilización de la dramaturgia nacional, a través de la selección de cinco (5) obras dramáticas, tres (3) en la Categoría Autor Emergente y dos (2) en la Categoría Autor de Trayectoria, las cuales serán montadas y estrenadas en la versión XXII de la Muestra Nacional de Dramaturgia 2025.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Persona Natural Personas Naturales : De nacionalidad chilena o extranjera con cédula de identidad otorgada por el Servicio de Registro Civil e Identificación de Chile, que sean menores o mayores de 18 años. El postulante deberá ser el único y exclusivo titular de todos los derechos de autor sobre la obra presentada."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: Entre $3.000.000 y $5.000.000 Categoría Autor Emergente Consideraremos autor emergente a quien no cuente con obras de su autoría estrenadas o que cuente con un máximo de tres (3) estrenos profesionales, presenciales y/o virtuales, a la fecha de postulación. Premio único de $3.000.000. – para cada texto selecionado. Categoría Autor de Trayectoria Consideraremos autor de trayectoria, a quien cuente con un mínimo de cuatro (4) estrenos profesionales, presenciales y/o virtuales, a la fecha de postulación. Premio único de $5.000.000.- para cada texto seleccionado."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "• Inscribirse el postulante junto a todos los integrantes del equipo de trabajo, en caso que éste exista, en “Perfil Cultura”, plataforma de registro habilitada en https://www.fondosdecultura.cl/\n• Se debe requerir una clave en el sitio web indicado y completar todos los campos obligatorios.\n• Seleccionar la convocatoria elegida.\n• Completar el FUP de acuerdo a las condiciones y requisitos dispuestos en el mismo y en las presentes bases, lo que incluye adjuntar los documentos requeridos en estas bases.\n• Validar y enviar la postulación través de la plataforma digital dispuesta en la página web https://www.fondosdecultura.cl/"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• El Fondo elegido debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases.\n• Cumplir con el tipo de persona que puede postular.\n• Postulante o alguna de las personas que forma parte de la postulación, no esté(n) afectas a alguna situación de incompatibilidad.\n• El postulante no se encuentre en el registro nacional de deudores de pensiones de alimentos creado por la ley N° 21.389.\n• La postulación debe cumplir con las condiciones de duración dispuestas en las bases.\n• Se haya acompañado o llenado completamente el FUP.\n• Adjuntar, en caso de corresponder, los antecedentes individualizados como “documentos mínimos de postulación”, indicados en el Anexo N° 2 de las presentes bases.\n• Postulación enviada dentro de plazo.\n• Si se postuló materialmente se debe haber dado cumplimiento a lo establecido en las bases.\n• Si la postulación no se ajusta a los requisitos mínimos, será declarada fuera de bases a través del respectivo acto administrativo."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "• Copia simple de la cédula nacional de identidad del postulante\n• Autorización de derechos de autor (si corresponde)\n• Difusión de las obras y Autorización de Uso\n• Carta de consentimiento de Comunidad Indígena (si corresponde)\n• Obra dramática en formato PDF o Word"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Pertenencia y originalidad: Evalúa las técnicas utilizadas y su aporte al género dramático. 25% Valoración Técnica: Evalúa la propuesta artística y la coherencia entre sus distintos componentes. 70% Concordancia de la propuesta con el concurso: Evalúa la pertinencia de la postulación en relación con la convocatoria a la que se presenta y los antecedentes que se sustentan para la postulación. 5% Revisar indicadores y detalles del proceso en bases de la convocatoria."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://www.fondosdecultura.cl/wp-content/uploads/2025/08/BASE-MUESTRA-DRAMATURGIA-2026.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a: https://siac.cultura.gob.cl"
+  }
+ ],
+ "pertinencia": "otra",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/convocatoria-dramaturgia/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.fondosdecultura.cl/",
+   "url": "https://www.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/wp-content/uploads/2025/08/BASE-MUESTRA-DRAMATURGIA-2026.pdf",
+   "url": "https://www.fondosdecultura.cl/wp-content/uploads/2025/08/BASE-MUESTRA-DRAMATURGIA-2026.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl",
+   "url": "https://siac.cultura.gob.cl"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-atu2027",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo de las Artes Escénicas: Apoyo a Teatros Universitarios 2027",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "abierto",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-11-20",
+ "fecha_cierre": "2026-12-29",
+ "cronograma": [
+  {
+   "fecha": "2026-11-20",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "$100.000.000",
+ "monto_min": 100000000,
+ "monto_max": 100000000,
+ "descripcion": "Esta convocatoria tiene por objetivo entregar financiamiento parcial a proyectos que permitan visibilizar y fortalecer el valor estratégico del teatro universitario en instituciones de educación superior privadas, reconociendo su aporte a la creación artística, la formación profesional, la circulación de obras, la formación de públicos y el desarrollo cultural.\r\nLos proyectos deberán desarrollar estrategias que fortalezcan la creación, producción, exhibición y circulación de montajes escénicos, promoviendo la articulación entre estudiantes, egresados, docentes y profesionales del sector, así como el vínculo de las instituciones con comunidades, organizaciones culturales y nuevos públicos.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Sólo podrán postular a esta convocatoria instituciones de educación superior privadas que cumplan los siguientes requisitos al momento de la postulación: o Contar con la carrera de teatro, actuación o similar de al menos ocho (8) semestres. o Contar con espacio propio o bajo cualquier forma de administración para la exhibición de obras y que cuenten con una programación demostrable durante los últimos doce (12) meses, con afluencia de público. En el caso de las personas jurídicas privadas, su objeto social o fines que establecen los estatutos o el acta de su constitución deben ser pertinentes con las actividades que forman parte del proyecto que está postulando dicha entidad."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Monto único por proyecto: $100.000.000. Se exige un cofinanciamiento obligatorio de al menos un 5% del monto que se solicita al Fondo."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "La postulación es a través de la página web www.fondosdecultura.cl (https://www.fondosdecultura.cl/) y de la forma que se indica a continuación:\n1. Inscribirse el postulante junto a todos los integrantes del equipo de trabajo, en caso que éste exista, en “Perfil Cultura”, plataforma de registro habilitada en www.fondosdecultura.cl (https://www.fondosdecultura.cl/) . Se debe requerir una clave en el sitio web indicado y completar todos los campos obligatorios.\n2. Seleccionar la convocatoria elegida.\n3. Completar el FUP de acuerdo a las condiciones y requisitos dispuestos en el mismo y en las presentes bases, lo que incluye adjuntar los documentos requeridos en estas bases.\n4. Validar y enviar la postulación a través de la plataforma digital dispuesta en la página web www.fondosdecultura.cl (https://www.fondosdecultura.cl/) ."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• El Fondo elegido y el objeto de la convocatoria debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases técnicas.\n• Cumplir con el tipo de persona que puede postular.\n• Postulante o alguna de las personas que forma parte de la postulación, no esté(n) afectas a alguna situación de incompatibilidad.\n• Se haya cumplido con el cofinanciamiento obligatorio de la forma exigida en las bases.\n• El proyecto debe cumplir con las condiciones de duración dispuestas en las bases.\n• Se haya llenado completamente el FUP.\n• Adjuntar, en caso de corresponder, los antecedentes individualizados como “documentos mínimos de postulación”, indicados en el Anexo N° 2 de las presentes bases.\n• Postulación enviada dentro de plazo.\nSi la postulación no se ajusta a los requisitos mínimos, será declarada fuera de convocatoria. Lo anterior será formalizado a través del respectivo acto administrativo."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Documentos mínimos de postulación: Estos documentos resguardan aspectos mínimos de cada uno de los proyectos postulados, por lo que se deberán presentar únicamente en la etapa de postulación. Son de carácter taxativo, por lo que en caso de faltar cualquiera de ellos, la postulación será declarada fuera de convocatoria.\n- Autorización de derechos de autor (si corresponde)\n- Individualización de directores, administradores, representantes, constituyentes, accionistas y/o socios titulares, según sea el caso (si corresponde)\n- Cartas de compromiso de los integrantes del “núcleo creativo”\n- Carta de consentimiento de Comunidad Indígena (si corresponde)\n- Estatutos o acta de constitución en caso que el responsable sea una persona jurídica privada\n- Carta de compromiso de cofinanciamiento obligatorio\n- Documentación para acreditar que el postulante cuenta con la propiedad o administración de un espacio de teatro\n- Documento en que la institución indique impartir la carrera de Teatro o similar, así como la naturaleza del título que otorga\n- Certificado de inhabilidades para trabajar con menores de edad (si corresponde)\nDocumentos necesarios para la evaluación: Estos documentos son indispensables para la correcta ejecución de las actividades del proyecto, considerando su contenido, la naturaleza de la convocatoria y los criterios de evaluación y selección señalados en las presentes bases, por lo que deberán ser presentados únicamente en la etapa de postulación. Si no se presentan afectará la evaluación del proyecto.\n- Dosier del teatro\n- Propuesta artística\n- Plan de difusión\n- Propuesta de actividades complementarias\n- Cartas de interés de exhibición\n- Cartas de interés de difusión (Si corresponde)"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Viabilidad técnica y financiera: Evalúa la adecuada planificación en términos técnico económicos, considerando aspectos fundamentales para su ejecución, tales como la coherencia y suficiencia presupuestaria, el cronograma operativo y la factibilidad general de implementación. 10%\nCurrículo, competencias y Experiencias: Evalúa la pertinencia de los antecedentes, experiencia y competencias del responsable y el equipo de trabajo en relación con la realización del proyecto. 10%\nDesarrollo del proyecto artístico: Evalúa la calidad, coherencia y pertinencia de la propuesta artística en relación con el objetivo de la convocatoria, considerando la claridad del enfoque estético y conceptual de cada montaje, la metodología de creación y ensayos, la consistencia de las propuestas de diseño escénico y la adecuación del repertorio seleccionado (universal y chileno) a los públicos y territorios definidos. Asimismo, valora la conformación y solidez del núcleo creativo, su articulación con la comunidad de la institución de educación superior y su capacidad para llevar a cabo los procesos de creación, producción y circulación comprometidos. 40%\nImpacto: Evalúa los alcances de la propuesta en función de su relación con los públicos y el territorio de ejecución, considerando especialmente su capacidad de vinculación, formación, mediación, desarrollo de audiencias y difusión de las artes escénicas en comunidades educativas. Asimismo, valora el aporte de la propuesta al fortalecimiento de la participación cultural, al acceso a experiencias artísticas de calidad y al fortalecimiento del sector de las artes escénicas en los territorios donde se desarrolla. 40%\nRevisar dimensiones, indicadores y ponderadores en bases de la convocatoria."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en:\nhttps://www.fondosdecultura.cl/wp-content/uploads/2026/11/BASES-TEATROS-UNIVERSITARIOS-2027.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a:\nhttps://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/atu2027/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "www.fondosdecultura.cl",
+   "url": "https://www.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/wp-content/uploads/2026/11/BASES-TEATROS-UNIVERSITARIOS-2027.pdf",
+   "url": "https://www.fondosdecultura.cl/wp-content/uploads/2026/11/BASES-TEATROS-UNIVERSITARIOS-2027.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl/formulariosiac",
+   "url": "https://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "fg-ind-fondeporte-2027",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo Nacional para el Fomento del Deporte",
+ "institucion": "Instituto Nacional del Deporte",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Deporte, salud y vida sana"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Organizaciones",
+ "fecha_inicio": "2026-10-19",
+ "fecha_cierre": "2026-11-06",
+ "cronograma": [
+  {
+   "fecha": "2026-10-19",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-11-06",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Hasta $7.800.000",
+ "monto_min": 500000,
+ "monto_max": 7800000,
+ "descripcion": "El Fondo Nacional para el Fomento del Deporte, en adelante \"el Fondo\", administrado por el Instituto, tiene por objeto financiar, total o parcialmente, acciones destinadas al fomento, ejecución, práctica y desarrollo de la actividad física y el deporte en sus diversas modalidades, especialidades y manifestaciones. Asimismo, financia investigaciones en ciencias del deporte.\r\nEl concurso es de ámbito regional, provincial o comunal en los casos de desarrollo de proyectos de actividad física. En cambio, es de alcance nacional en el caso de proyectos de investigación.\r\nLos postulantes pueden ser organizaciones tanto del sector público como privado.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "CATEGORÍA — SECTOR — TIPO DE POSTULANTE\nFormación para el Deporte — Público — · Municipalidades · Servicios Públicos\nPrivado — · Organizaciones Deportivas\nDeporte Recreativo — Público — · Municipalidades · Servicios Públicos\nPrivado — · Organizaciones Deportivas · Organizaciones Comunitarias Territoriales y Funcionales · Organizaciones Privadas sin Fines de Lucro (No Deportivas)\nDeporte de Competición — Público — · Municipalidades · Servicios Públicos\nPrivado — · Organizaciones Deportivas\nCiencias del Deporte — Público — · Instituciones Públicas de Educación Superior · Servicios Públicos\nPrivado — · Personas Naturales · Instituciones Privadas de Educación Superior · Organizaciones Privadas sin Fines de Lucro (Dedicadas a la Investigación)"
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "El financiamiento de los proyectos varía según región, categoría y/o producto al que se postule, de acuerdo al siguiente detalle\nCategorías Formación para el Deporte y Deporte Recreativo\n- Regiones III – VII – XII – XIV entre $500.000 y $5.800.000\n- Regiones I – IV – X – XI - XVI entre $500.000 y $6.800.000\n- Regiones II – V – VI –VIII –IX – RM – XV entre $500.000 y $7.800.000\nCategoría Deporte de Competición\n- Regiones III - VII – XII – XIV entre $500.000 y $5.800.000\n- Regiones I – II – IV – VI – IX – X – XI – XV – XVI entre $500.000 y $6.800.000\n- Regiones V – VIII –RM entre $500.000 y $7.800.000\nCategoría Ciencias del Deporte , hasta $7.800.000"
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "En línea: www.proyectosdeportivos.cl (http://www.proyectosdeportivos.cl/)"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "- Las bases especifican qué tipos de organizaciones pueden postular en cada categoría (municipalidades, organizaciones deportivas, organizaciones comunitarias, etc.). - Las organizaciones deben acreditar su personalidad jurídica y la vigencia de su directorio. - Las organizaciones deportivas deben acreditar la suscripción del Protocolo de prevención y sanción de las conductas de abuso sexual, acoso sexual, discriminación y maltrato en el ámbito de las actividades deportivas. - Los proyectos deben cumplir criterios de admisibilidad, pertinencia, consistencia, inclusión, viabilidad técnica y financiera. - Será obligatorio para todos los postulantes contar con una CUENTA BANCARIA, ya sea de ahorro, a la vista o cuenta corriente. Lo anterior, en razón que los recursos serán depositados o transferidos en dicha cuenta bancaría - La postulación debe realizarse a través del sitio web www.proyectosdeportivos.cl. - En algunos casos se deben adjuntar documentos adicionales como currículums vitae, certificados, declaración jurada de adscripción al Protocolo de prevención y sanción de las conductas de abuso sexual, acoso sexual, discriminación y maltrato en el ámbito de las actividades deportivas. - Se debe entregar una garantía para respaldar el uso correcto de los fondos, excepto para municipalidades y servicios públicos. - Los fondos deben rendirse ante el IND con documentación de respaldo. - Se debe especificar en las actividades que son financiadas por el Fondo Nacional para el Fomento del Deporte. - Las actividades deben ser gratuitas para los beneficiarios."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Los principales documentos que se deben adjuntar en la postulación y para la suscripción del convenio son: Al momento de la postulación: - Certificado de vigencia de la personalidad jurídica y del directorio (organizaciones comunitarias y privadas sin fines de lucro). - Fotocopia de la cédula de identidad por ambos lados (personas naturales). - Currículum vitae del investigador responsable y coinvestigadores (proyectos de investigación en Ciencias del Deporte). - Currículum de la institución que postula (proyectos de investigación). Al momento de la suscripción del convenio: - Garantía del fiel cumplimiento del proyecto (letra de cambio o boleta de garantía). - Formulario de receptores de fondos públicos (personas jurídicas). - Declaración jurada de rendición de cuentas. - Declaración de no tener parentesco con funcionarios. - Documento de personería del representante legal. - Documento de identificación de la cuenta bancaria. - Documento de adscripción al Protocolo de Abuso Sexual (según corresponda). - Documento que acredite no tener parentesco con funcionarios de empresas evaluadoras (según corresponda)."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "De acuerdo a las bases de postulación del Fondo Nacional para el Fomento del Deporte 2027, los proyectos deportivos son evaluados bajo los siguientes criterios: - Evaluación administrativa: verifica el cumplimiento de requisitos administrativos y técnicos establecidos en las bases. - Evaluación técnica: evalúa la coherencia del proyecto con los requisitos técnicos de cada categoría y producto. - Evaluación financiera: analiza la coherencia del presupuesto con valores de mercado. - Criterio de admisibilidad: cumplimiento de requisitos de postulantes y admisibilidad técnica. - Criterio de pertinencia: relación del proyecto con políticas públicas deportivas. - Criterio de consistencia: solidez técnica en la formulación del proyecto. - Criterio de inclusión: incorporación de enfoque de género y grupos vulnerables. - Criterio de viabilidad: cumplimiento de aspectos técnicos, normativos y financieros. - Criterio de costo-efectividad: relación entre costos, beneficiarios y duración. - Criterio de priorización: asignación de puntajes por factores como población beneficiaria, aportes del postulante, experiencia, etc. - Evaluación cualitativa (proyectos de investigación): evalúa aspectos técnicos de la investigación."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Publicación de bases 11 de octubre de 2026 en https://www. proyectosdeportivos.cl/SPP/ secTRN/bases.aspx (https://www.proyectosdeportivos.cl/SPP/secTRN/bases.aspx)\nPeriodo de postulación: Lunes 19 de octubre a Viernes de Noviembre, 2026 a las 17:00 horas."
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Al correo electrónico: asesoria.fondeporte@ind.cl"
+  }
+ ],
+ "pertinencia": "comunitaria",
+ "tipos_org": [
+  "territorial",
+  "funcional"
+ ],
+ "url": "https://www.fondos.gob.cl/ficha/ind/fondeporte-2027/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "www.proyectosdeportivos.cl",
+   "url": "http://www.proyectosdeportivos.cl/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

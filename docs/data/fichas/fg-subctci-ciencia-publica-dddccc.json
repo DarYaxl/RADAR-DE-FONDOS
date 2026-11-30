@@ -1,0 +1,81 @@
+{
+ "id": "fg-subctci-ciencia-publica-dddccc",
+ "origen": "fondos.gob.cl",
+ "nombre": "Concurso Nacional Ciencia Pública para el Desarrollo y Distribución de Dispositivos de Comunicación de Conocimientos de Ciencia, Tecnología e Innovación 2027",
+ "institucion": "Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación - SUBCTCI",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Ciencia y tecnología"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-09-04",
+ "fecha_cierre": "2026-10-16",
+ "cronograma": [
+  {
+   "fecha": "2026-09-04",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-10-16",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Hasta $25.000.000",
+ "monto_min": 25000000,
+ "monto_max": 25000000,
+ "descripcion": "Convocatoria orientada a promover el desarrollo y la distribución gratuita de dispositivos inéditos de comunicación de conocimientos —físicos, digitales, transmedia o multiplataforma— basados en investigaciones previas o en desarrollos de ciencia aplicada.\r\nSu objetivo es facilitar la apropiación social del conocimiento en públicos no escolares mediante experiencias significativas, memorables y con pertinencia territorial. Cada proyecto contempla etapas de diseño, desarrollo, testeo con el público objetivo, hito de lanzamiento, mediación y distribución gratuita, con un período mínimo de un (1) mes continuado posterior al lanzamiento.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Personas jurídicas de derecho público o privado. Las instituciones privadas deben acreditar al menos 2 años de antigüedad desde su constitución (no aplica a instituciones públicas)."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Hasta $25.000.000 CLP por proyecto (100% subsidio estatal)."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Online, exclusivamente en www.fondos.gob.cl"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Todas las postulaciones serán sometidas a un examen de admisibilidad en el que se verificará el cumplimiento de los siguientes requisitos:\na) El/la postulante no se encuentra afecto a alguna de las situaciones de incompatibilidad descritas en el numeral 3 de las bases.\nb) El/la postulante presenta la organización del equipo obligatorio del proyecto junto con los antecedentes solicitados en las bases.\nc) El/la postulante completa y adjunta todos los documentos obligatorios solicitados en las bases técnicas y administrativas.\nd) El/la postulante presenta un objeto social pertinente con las actividades propuestas. No aplica para instituciones públicas.\ne) El/los link(s) de acceso para validar los antecedentes presentados son de acceso libre.\nf) El/la postulante solicita un monto igual o inferior al monto máximo de financiamiento definido para el concurso.\ng) El/la postulante cuenta, al momento de postular, con al menos dos años de antigüedad desde su constitución. No aplica para instituciones públicas.\nh) El/la postulante demuestra experiencia en el área de ejecución del proyecto. La experiencia puede corresponder a la institución postulante o al/a la director(a) del proyecto. No aplica para instituciones públicas.\ni) El/la postulante cuenta con el apoyo formal de, al menos, una institución asociada del ámbito CTCI y/o educación, con personalidad jurídica de derecho público o privado.\nj) Incluye los cargos obligatorios completos del equipo de trabajo."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Documento — Anexo\nDeclaración jurada del postulante — Anexo 1\nCarta de compromiso del postulante — Anexo 2\nDeclaración de inexistencia de incompatibilidad — Anexo 3\nCarta de compromiso de institución asociada — Anexo 4\nCarta de compromiso de integrantes del equipo — Anexo 5\nCurrículum normalizado del equipo — Anexo 6\nExperiencia de la institución o del director/a — Anexo 7\nPresupuesto detallado programado — Anexo 8\nDescripción de investigación(es) previa(s) — Anexo 9\nCopias de títulos o grados académicos\nFotocopia de constitución jurídica\nCertificado de vigencia de personalidad jurídica"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Los proyectos admisibles son evaluados por evaluadores(as) externos(as) con una escala de 0 a 100 puntos por criterio. No ingresan al ranking de adjudicación los proyectos con puntaje final inferior a 50 puntos.\nCriterio / Subcriterio — Ponderación\nPlanificación estratégica — 45%\nDiseño e implementación — 40%\nEquipo de trabajo — 15%\nTOTAL — 100%\nEmpates: se resuelven por el mayor puntaje obtenido en el criterio “Planificación estratégica”; de persistir, por el orden de envío de la postulación en www.fondos.gob.cl."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Portal oficial de postulación: www.fondos.gob.cl\nSitio del Programa Ciencia Pública: https://cienciapublica.cl/concursos/\nEnlace directo a las bases: http://www.cienciapublica.cl/ wp-content/uploads/2026/09/ Bases_Dispositivos_2027.pdf (http://www.cienciapublica.cl/wp-content/uploads/2026/09/Bases_Dispositivos_2027.pdf)"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Canal único: formulario de atención ciudadana SIAC — https://siac.minciencia.gob.cl/web\nNo se admiten consultas ni solicitudes de aclaración por otros medios.\nPlazo para consultar: hasta 10 días hábiles antes del cierre de la convocatoria. Las consultas posteriores a esa fecha no serán respondidas.\nPlazo de respuesta: hasta 10 días hábiles desde la fecha de la consulta, al correo indicado en el formulario."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [
+  "territorial"
+ ],
+ "url": "https://www.fondos.gob.cl/ficha/subctci/ciencia_publica_dddccc/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://cienciapublica.cl/concursos/",
+   "url": "https://cienciapublica.cl/concursos/"
+  },
+  {
+   "texto": "https://siac.minciencia.gob.cl/web",
+   "url": "https://siac.minciencia.gob.cl/web"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

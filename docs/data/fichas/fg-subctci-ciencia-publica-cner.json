@@ -1,0 +1,77 @@
+{
+ "id": "fg-subctci-ciencia-publica-cner",
+ "origen": "fondos.gob.cl",
+ "nombre": "Concurso Espacios Regionales de Socialización del Conocimiento 2027",
+ "institucion": "Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación - SUBCTCI",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Ciencia y tecnología"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-09-04",
+ "fecha_cierre": "2026-10-16",
+ "cronograma": [
+  {
+   "fecha": "2026-09-04",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-10-16",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Hasta $50.000.000",
+ "monto_min": 50000000,
+ "monto_max": 50000000,
+ "descripcion": "Convocatoria orientada a fortalecer la arquitectura territorial para la socialización de la ciencia, la tecnología, el conocimiento y la innovación (CTCI), mediante la implementación de recintos físicos —abiertos o cerrados— de acceso 100% gratuito que generen experiencias memorables.\r\nFinancia 16 propuestas territoriales, una por región. Las propuestas deben garantizar un período de exhibición continua de al menos dos (2) meses con instancias de mediación gratuitas, dirigidas a personas en contextos no escolares y respaldadas por una institución albergante que garantice su sostenibilidad.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Personas jurídicas de derecho público o privado. Las instituciones privadas deben acreditar al menos 2 años de antigüedad desde su constitución (no aplica a instituciones públicas). No pueden postular personas naturales."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Hasta $50.000.000 CLP por proyecto (100% subsidio estatal)."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Modalidad de postulación: Online Online, exclusivamente a través del portal www.fondos.gob.cl"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Todas las postulaciones serán sometidas a un examen de admisibilidad en el que se verificará el cumplimiento de los siguientes requisitos:\na) El/la postulante no se encuentra afecto a alguna de las situaciones de incompatibilidad descritas en el numeral 3 de las bases.\nb) El/la postulante presenta la organización del equipo obligatorio del proyecto junto con los antecedentes solicitados en las bases.\nc) El/la postulante completa y adjunta todos los documentos obligatorios solicitados en las bases técnicas y administrativas.\nd) El/la postulante presenta un objeto social pertinente con las actividades propuestas. No aplica para instituciones públicas.\ne) El/los link(s) de acceso para validar los antecedentes presentados son de acceso libre.\nf) El/la postulante solicita un monto igual o inferior al monto máximo de financiamiento definido para el concurso.\ng) El/la postulante cuenta, al momento de postular, con al menos dos años de antigüedad desde su constitución. No aplica para instituciones públicas.\nh) El/la postulante demuestra experiencia en el área de ejecución del proyecto. La experiencia puede corresponder a la institución postulante o al/a la director(a) del proyecto. No aplica para instituciones públicas.\ni) Las personas que ocuparán los cargos obligatorios del equipo de trabajo cumplen todos los requisitos solicitados en la sección “Equipo de trabajo”.\nj) El/la postulante cuenta con el apoyo formal de, al menos, una institución asociada del ámbito CTCI y/o educación, con personalidad jurídica de derecho público o privado.\nk) El/la postulante cuenta con el apoyo formal de una institución albergante, en caso de que el espacio a habilitar no sea facilitado por la institución postulante.\nl) Identifica sólo una región de ejecución.\nm) Identifica el espacio a habilitar.\nn) Incluye todos los cargos obligatorios."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Documento — Anexo / Estado\nDeclaración jurada del postulante — Anexo 1\nCarta de compromiso del postulante — Anexo 2\nDeclaración de inexistencia de incompatibilidad — Anexo 3\nCarta de compromiso de institución asociada e institución asociada albergante — Anexo 4\nCarta de compromiso de integrantes del equipo — Anexo 5\nCurrículum normalizado del equipo — Anexo 6\nExperiencia de la institución o del/de la director/a — Anexo 7\nPresupuesto — Anexo 8\nCopias de títulos o grados académicos\nFotocopia de constitución jurídica\nCertificado de vigencia de personalidad jurídica"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Los proyectos admisibles son evaluados por evaluadores(as) externos(as) con una escala de 0 a 100 puntos por criterio. No ingresan al ranking de adjudicación los proyectos con puntaje final inferior a 50 puntos.\nCriterio / Subcriterio — Ponderación\nCapítulo 1 — Presentación estratégica — 55%\nCapítulo 2 — Equipo de trabajo — 15%\nCapítulo 3 — Implementación — 30%\nTOTAL — 100%"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Portal oficial de postulación: www.fondos.gob.cl\nSitio del Programa Ciencia Pública: https://cienciapublica.cl/concursos/\nEnlace directo a las bases: http://www.cienciapublica.cl/ wp-content/uploads/2026/09/ Bases_Espacios_2027.pdf (http://www.cienciapublica.cl/wp-content/uploads/2026/09/Bases_Espacios_2027.pdf)"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Canal único: formulario de atención ciudadana SIAC — https://siac.minciencia.gob.cl/web\nNo se admiten consultas ni solicitudes de aclaración por otros medios.\nPlazo para consultar: hasta 10 días hábiles antes del cierre de la convocatoria. Las consultas posteriores a esa fecha no serán respondidas.\nPlazo de respuesta: hasta 10 días hábiles desde la fecha de la consulta, al correo indicado en el formulario."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [
+  "territorial"
+ ],
+ "url": "https://www.fondos.gob.cl/ficha/subctci/ciencia_publica_cner/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://cienciapublica.cl/concursos/",
+   "url": "https://cienciapublica.cl/concursos/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

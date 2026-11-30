@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar de Fondos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar de Fondos – cierres
+X-WR-TIMEZONE:America/Santiago
+BEGIN:VEVENT
+UID:cierre-fg-cnr-soluciones-basadas-en-la-naturaleza@radar-fondos
+DTSTAMP:20261130T134658Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Cierra: Concurso de soluciones basadas en la naturaleza
+DESCRIPTION:Comisión Nacional Del Riego - CNR\n$300.000.000\nhttps://www
+ .fondos.gob.cl/ficha/cnr/soluciones-basadas-en-la-naturaleza/
+URL:https://www.fondos.gob.cl/ficha/cnr/soluciones-basadas-en-la-naturale
+ za/
+END:VEVENT
+BEGIN:VEVENT
+UID:cierre-fg-mma-fpa-pinguino2027@radar-fondos
+DTSTAMP:20261130T134658Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Cierra: Concurso FPA 2026 para Realizar Censo Nacional del Pingü
+ ino de Humboldt. Contribución a la Conservación del Pingüino de Humbo
+ ldt
+DESCRIPTION:Ministerio del Medio Ambiente\n$110.000.000\nhttps://www.fond
+ os.gob.cl/ficha/mma/fpa_pinguino2027/
+URL:https://www.fondos.gob.cl/ficha/mma/fpa_pinguino2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:cierre-fg-mma-ial-forjadores-fpa2027@radar-fondos
+DTSTAMP:20261130T134658Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Cierra: Concurso FPA 2027: Iniciativas Ambientales Locales para G
+ rupos de Forjadores Ambientales
+DESCRIPTION:Ministerio del Medio Ambiente\n$1.000.000\nhttps://www.fondos
+ .gob.cl/ficha/mma/ial_forjadores_fpa2027/
+URL:https://www.fondos.gob.cl/ficha/mma/ial_forjadores_fpa2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:cierre-fg-mincap-paami2027@radar-fondos
+DTSTAMP:20261130T134658Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Cierra: Fondo Audiovisual: Programa de Apoyo para la Asistencia a
+  Mercados Internacionales 2027 – European Film Market del Festival de 
+ Cine de Berlín
+DESCRIPTION:Ministerio de las Culturas\, las Artes y el Patrimonio\nBenef
+ icios que entrega la convocatoria\nhttps://www.fondos.gob.cl/ficha/minca
+ p/paami2027/
+URL:https://www.fondos.gob.cl/ficha/mincap/paami2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:cierre-fg-mincap-atu2027@radar-fondos
+DTSTAMP:20261130T134658Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Cierra: Fondo de las Artes Escénicas: Apoyo a Teatros Universita
+ rios 2027
+DESCRIPTION:Ministerio de las Culturas\, las Artes y el Patrimonio\n$100.
+ 000.000\nhttps://www.fondos.gob.cl/ficha/mincap/atu2027/
+URL:https://www.fondos.gob.cl/ficha/mincap/atu2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:cierre-fg-prochile-marcas-sectoriales@radar-fondos
+DTSTAMP:20261130T134658Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Cierra: CONCURSO MARCAS SECTORIALES
+DESCRIPTION:Dirección General de Promoción de Exportaciones - ProChile\
+ nNo aplica\nhttps://www.fondos.gob.cl/ficha/prochile/marcas-sectoriales/
+URL:https://www.fondos.gob.cl/ficha/prochile/marcas-sectoriales/
+END:VEVENT
+BEGIN:VEVENT
+UID:cierre-fg-cnr-pequena-agricultura-mujeres@radar-fondos
+DTSTAMP:20261130T134658Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Cierra: Concurso de pequeña agricultura para mujeres (Programa E
+ special Pequeña Agricultura\, Ley Nº 18.450)
+DESCRIPTION:Comisión Nacional Del Riego - CNR\nHasta 1.000UF\nhttps://ww
+ w.fondos.gob.cl/ficha/cnr/pequena-agricultura-mujeres/
+URL:https://www.fondos.gob.cl/ficha/cnr/pequena-agricultura-mujeres/
+END:VEVENT
+BEGIN:VEVENT
+UID:inicio-fg-cnr-pequena-agricultura-mujeres@radar-fondos
+DTSTAMP:20261130T134658Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Abre: Concurso de pequeña agricultura para mujeres (Programa Esp
+ ecial Pequeña Agricultura\, Ley Nº 18.450)
+DESCRIPTION:Comisión Nacional Del Riego - CNR\nhttps://www.fondos.gob.cl
+ /ficha/cnr/pequena-agricultura-mujeres/
+URL:https://www.fondos.gob.cl/ficha/cnr/pequena-agricultura-mujeres/
+END:VEVENT
+BEGIN:VEVENT
+UID:nov-w-165eb0df4fdc@radar-fondos
+DTSTAMP:20261130T134658Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Posible cierre (verificar): Gobierno de Santiago fortalece el com
+ postaje comunitario con tercera capacitación de “Nos Compostamos Bien
+ ”
+DESCRIPTION:Fecha detectada automáticamente en: Gobierno de Santiago (GO
+ RE RM)\nhttps://www.gobiernosantiago.cl/2026/11/21/gobierno-de-santiago-
+ fortalece-el-compostaje-comunitario-con-tercera-capacitacion-de-nos-comp
+ ostamos-bien/
+URL:https://www.gobiernosantiago.cl/2026/11/21/gobierno-de-santiago-forta
+ lece-el-compostaje-comunitario-con-tercera-capacitacion-de-nos-compostam
+ os-bien/
+END:VEVENT
+END:VCALENDAR

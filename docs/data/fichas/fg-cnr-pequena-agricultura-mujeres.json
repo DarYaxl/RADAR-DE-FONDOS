@@ -1,0 +1,79 @@
+{
+ "id": "fg-cnr-pequena-agricultura-mujeres",
+ "origen": "fondos.gob.cl",
+ "nombre": "Concurso de pequeña agricultura para mujeres (Programa Especial Pequeña Agricultura, Ley Nº 18.450)",
+ "institucion": "Comisión Nacional Del Riego - CNR",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Agricultura y desarrollo rural"
+ ],
+ "estado": "por_abrir",
+ "beneficiarios": "Personas Naturales y Jurídicas",
+ "fecha_inicio": "2026-12-03",
+ "fecha_cierre": "2026-12-28",
+ "cronograma": [
+  {
+   "fecha": "2026-12-03",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Hasta 1.000UF",
+ "monto_min": 300000000,
+ "monto_max": 2500000000,
+ "descripcion": "Concurso público que selecciona proyectos de riego presentados por mujeres agricultoras que, desde un enfoque de género, contribuyan a la seguridad hídrica, a la eficiencia en el uso del agua para el riego y al fortalecimiento de la agricultura familiar campesina.\r\nNúmero de concurso: 206-2026.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Pequeña productora agrícola INDAP: De acuerdo con la definición de la Ley N°18.910 (artículo 1°, letra a, Ley N°18.450).\nPequeña productora agrícola No INDAP: Postulantes que demuestren ingresos anuales por ventas, servicios y otras actividades del giro (y entidades relacionadas) que en el promedio de los últimos tres ejercicios tributarios sean menores o iguales a 2.400 UF y posean una superficie menor o igual a 12 hectáreas de riego básico (artículo 1°, letra b, Ley N°18.450)."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tope por proyecto: Costo total máximo de 1.000 UF (no aplica postulación en etapas).\nPorcentaje de bonificación: Máximo 95% para beneficiarias INDAP y máximo 90% para beneficiarias No INDAP.\nDistribución regional del presupuesto ($2.500.000.000 en total): Grupo A (Arica y Parinacota, Tarapacá, Antofagasta, Los Ríos, Los Lagos, Aysén y Magallanes): $700.000.000; Grupo B (Atacama, Coquimbo y Valparaíso): $300.000.000; Grupo C (Metropolitana, O'Higgins y Maule): $500.000.000; Grupo D (Ñuble, Biobío y La Araucanía): $1.000.000.000.\nIVA: La CNR bonificará el IVA cuando corresponda según la Ley N° 21.420 (debe considerarse en la revisión del proyecto)."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Postulación exclusivamente electrónica a través del Sistema Electrónico de Postulación (SEP) / software de la Ley N°18.450 en el sitio web de la CNR: https://ley18450.cnr.gob.cl/ley18450/login . La asistencia electrónica está disponible en días hábiles de 09:00 a 17:00 horas."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Ser mujer agricultora (persona natural, o integrante de comunidad/asociación indígena o comunidad agrícola) perteneciente al estrato INDAP o No INDAP.\nPresentar un solo proyecto por solicitante (si postula más de uno, todos quedan No Admitidos).\nQue el proyecto tenga un costo total de hasta 1.000 UF y contemple obras elegibles (tecnificación de riego, sistemas hidropónicos, obras civiles de riego, pozos e impulsiones, atrapanieblas, sistemas de captación de aguas lluvias/SCALLS, etc.).\nAcreditar titularidad o uso del predio y de los derechos de aprovechamiento de aguas (incluyendo condiciones especiales para sociedad conyugal, acuerdo de unión civil, comunidades indígenas o aguas de los artículos 10, 20 y 56 del Código de Aguas).\nNo haber sido sancionada administrativamente (infracciones graves al Código de Aguas o normativa ambiental) ni condenada por delitos de usurpación de aguas (artículos 457 y 459 del Código Penal) en los últimos 5 años."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Obligatoria al momento de postular: Copia de cédula de identidad de la postulante (y representante legal si corresponde), diseño agronómico (cuando corresponda), cálculos hidráulicos, presupuesto detallado justificado, planos de diseño, prueba de bombeo (cuando corresponda) y análisis pluviométrico (cuando corresponda).\nLegal-Administrativa: Certificado de vigencia del consultor en el Registro CNR (Anexo AL-32), Declaración jurada de cumplimiento art. 2° N° 16 Ley 18.450, acreditación de calidad INDAP (certificado o resolución con antigüedad = 1 año) o No INDAP (Planilla FL-01 de Hectáreas de Riego Básico, certificados de avalúo fiscal y acreditación de ingresos), ficha de terreno firmada por la agricultora, y documentos que acrediten la tenencia del predio y aguas.\nTécnica adicional (según tipo de obra): Informe de deficiencias con fotografías georreferenciadas, cotizaciones formales, coordenadas georreferenciadas (WGS84), declaración de botadero (si hay excavación), memoria de cálculo (invernaderos), permisos sectoriales/ambientales, declaración jurada de distancia a Servicios Sanitarios Rurales (SSR) y antecedentes específicos de ERNC/fotovoltaico o Monitoreo de Extracciones Efectivas (MEE) si aplica."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Los proyectos admitidos se ordenan según un puntaje ponderado basado en 5 variables (máximo 1.000 puntos en total):\nAporte (máx. 250 puntos): Monto de cargo de la interesada dividido por el costo total del proyecto.\nSuperficie (máx. 250 puntos): Total de superficies de nuevo riego (y equivalentes de mejoramiento) ponderadas por incremento de potencialidad de suelos, dividido por el costo total del proyecto.\nCosto (máx. 300 puntos): Costo total del proyecto por hectárea beneficiada, por cada beneficiaria directa. Diversificación (máx. 100 puntos): Porcentaje de superficie que considere cultivos tradicionales de la canasta básica (cereales, leguminosas, hortalizas, papas) respecto al total de superficie del proyecto (no aplica a proyectos sin obras de tecnificación). Ambiental (máx. 100 puntos): Costo de obras anexas con objetivos ambientales (piscina de infiltración, recarga de acuíferos o atrapanieblas) respecto al costo de ejecución de las obras (no aplica a proyectos sin obras de tecnificación)."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Resolución Exenta CNR Nº04748/2026 (de fecha 18/11/2026), publicada en la página web institucional de la Comisión Nacional de Riego ( www.cnr.gob.cl )."
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Consultas sobre las bases: Exclusivamente al correo consultasbases@cnr.gob.cl hasta el 25 de noviembre de 2026 (las respuestas se publicarán en www.cnr.gob.cl hasta las 18:00 horas del 02 de diciembre de 2026).\nConsultas sobre revisión y resolución del concurso: Directamente en el Sistema Electrónico de Postulación ( https://ley18450.cnr.gob.cl/ley18450/contenido , pestaña proyecto / N° bono) o al correo pequena.agricultura@cnr.gob.cl."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/cnr/pequena-agricultura-mujeres/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://ley18450.cnr.gob.cl/ley18450/login",
+   "url": "https://ley18450.cnr.gob.cl/ley18450/login"
+  },
+  {
+   "texto": "https://ley18450.cnr.gob.cl/ley18450/contenido",
+   "url": "https://ley18450.cnr.gob.cl/ley18450/contenido"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

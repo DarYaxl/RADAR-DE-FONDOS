@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radar de Fondos del Estado</title>
+  <meta name="description" content="Fondos concursables del Estado de Chile para organizaciones comunitarias, territoriales y funcionales. Actualizado automáticamente.">
+  <meta property="og:title" content="Radar de Fondos del Estado">
+  <meta property="og:description" content="Fondos concursables para juntas de vecinos y organizaciones comunitarias en Chile.">
+  <link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="Radar de Fondos" href="feed.xml">
+  <link rel="stylesheet" href="assets/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="./">
+        <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+          <circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/>
+          <circle cx="22" cy="22" r="13" fill="none" stroke="currentColor" stroke-width="2" opacity=".7"/>
+          <circle cx="22" cy="22" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M22 22 L37 9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="31" cy="27" r="2.6" fill="currentColor"/>
+          <circle cx="14" cy="15" r="2" fill="currentColor"/>
+        </svg>
+        <div>
+          <h1>Radar de Fondos</h1>
+          <p>Fondos concursables del Estado para organizaciones comunitarias</p>
+        </div>
+      </a>
+      <p class="actualizado" id="actualizado">Cargando datos…</p>
+      <nav class="pestanas" role="tablist" aria-label="Secciones">
+        <button role="tab" id="tab-fondos" aria-controls="vista-fondos" aria-selected="true">Fondos</button>
+        <button role="tab" id="tab-calendario" aria-controls="vista-calendario" aria-selected="false">Calendario</button>
+        <button role="tab" id="tab-novedades" aria-controls="vista-novedades" aria-selected="false">Novedades</button>
+        <button role="tab" id="tab-alertas" aria-controls="vista-alertas" aria-selected="false">Alertas</button>
+        <button role="tab" id="tab-acerca" aria-controls="vista-acerca" aria-selected="false">Cómo funciona</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <!-- ===================== FONDOS ===================== -->
+    <section id="vista-fondos" role="tabpanel" aria-labelledby="tab-fondos">
+      <div class="resumen" id="resumen"></div>
+
+      <form class="filtros" id="filtros" role="search" onsubmit="return false">
+        <div class="buscador">
+          <label for="f-texto" class="oculto-visual">Buscar fondos</label>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="f-texto" type="search" placeholder="Buscar: deporte, adulto mayor, junta de vecinos, cultura…" autocomplete="off">
+        </div>
+        <div class="selectores">
+          <label>Estado
+            <select id="f-estado">
+              <option value="vigentes">Abiertos, por abrir y recurrentes</option>
+              <option value="abierto">Solo abiertos</option>
+              <option value="por_abrir">Solo por abrir</option>
+              <option value="recurrente">Programas recurrentes</option>
+              <option value="cerrado">Cerrados (historial)</option>
+              <option value="todos">Todos</option>
+            </select>
+          </label>
+          <label>Nivel
+            <select id="f-nivel">
+              <option value="">Todos los niveles</option>
+              <option value="Nacional">Nacional</option>
+              <option value="Regional">Regional (RM)</option>
+              <option value="Comunal">Municipal (Providencia)</option>
+              <option value="Internacional">Internacional</option>
+            </select>
+          </label>
+          <label>Tema
+            <select id="f-tema"><option value="">Todos los temas</option></select>
+          </label>
+          <label>Tipo de organización
+            <select id="f-tipo">
+              <option value="">Cualquiera</option>
+              <option value="territorial">Territorial (juntas de vecinos, uniones comunales)</option>
+              <option value="funcional">Funcional (clubes, centros, agrupaciones)</option>
+            </select>
+          </label>
+          <label>¿Para quién?
+            <select id="f-pertinencia">
+              <option value="org">Organizaciones y personas jurídicas</option>
+              <option value="comunitaria">Solo los que mencionan org. comunitarias</option>
+              <option value="todos">Todos (incluye personas y empresas)</option>
+            </select>
+          </label>
+        </div>
+      </form>
+
+      <div class="barra-resultados">
+        <p class="suave" id="conteo" aria-live="polite" style="margin:0"></p>
+        <button type="button" class="boton-texto" id="limpiar">Limpiar filtros</button>
+      </div>
+      <div class="lista" id="lista"></div>
+      <button type="button" class="boton secundario mas" id="ver-mas" hidden>Ver más fondos</button>
+    </section>
+
+    <!-- ===================== CALENDARIO ===================== -->
+    <section id="vista-calendario" role="tabpanel" aria-labelledby="tab-calendario" hidden>
+      <div class="cal-cabecera">
+        <button type="button" class="boton secundario" id="cal-ant" aria-label="Mes anterior">‹</button>
+        <h2 id="cal-titulo" aria-live="polite"></h2>
+        <button type="button" class="boton secundario" id="cal-sig" aria-label="Mes siguiente">›</button>
+      </div>
+      <div class="cal-grilla" id="cal-grilla"></div>
+      <div class="leyenda">
+        <span><i style="background:var(--urgente)"></i>Cierre de postulación</span>
+        <span><i style="background:var(--abierto)"></i>Inicio de postulación</span>
+        <span><i style="background:var(--cerrado)"></i>Posible cierre (detectado en noticias, verificar)</span>
+      </div>
+      <h2>Próximos cierres</h2>
+      <div class="agenda" id="agenda"></div>
+      <h2 style="margin-top:28px">¿Qué abrió este mes el año pasado?</h2>
+      <p class="suave">Muchos fondos se repiten cada año en fechas parecidas. Esta lista ayuda a prepararse con tiempo.</p>
+      <div class="agenda" id="anterior"></div>
+    </section>
+
+    <!-- ===================== NOVEDADES ===================== -->
+    <section id="vista-novedades" role="tabpanel" aria-labelledby="tab-novedades" hidden>
+      <h2>Novedades detectadas en la red</h2>
+      <div class="aviso">
+        Estas novedades las encuentra el robot automáticamente en noticias, sitios oficiales del Gobierno de Santiago
+        y páginas de la Municipalidad de Providencia. <strong>Siempre verifica la información en la fuente.</strong>
+      </div>
+      <div class="lista" id="novedades"></div>
+    </section>
+
+    <!-- ===================== ALERTAS ===================== -->
+    <section id="vista-alertas" role="tabpanel" aria-labelledby="tab-alertas" hidden>
+      <h2>Recibe avisos de fondos nuevos</h2>
+      <div class="bloque">
+        <h3>📅 Calendario de cierres</h3>
+        <p>Agrega las fechas de cierre a tu Google Calendar, Outlook o calendario del celular. Se actualiza solo.</p>
+        <div class="botones">
+          <a class="boton" id="cal-google" href="#" target="_blank" rel="noopener">Agregar a Google Calendar</a>
+          <a class="boton secundario" id="cal-webcal" href="calendario.ics">Abrir en otro calendario</a>
+        </div>
+        <div class="copiar">
+          <input id="url-ics" readonly aria-label="Dirección del calendario">
+          <button type="button" class="boton secundario" data-copiar="url-ics">Copiar</button>
+        </div>
+      </div>
+      <div class="bloque">
+        <h3>📡 Suscripción RSS</h3>
+        <p>Si usas un lector de noticias (Feedly, Inoreader, Thunderbird, etc.), suscríbete a esta dirección:</p>
+        <div class="copiar">
+          <input id="url-rss" readonly aria-label="Dirección RSS">
+          <button type="button" class="boton secundario" data-copiar="url-rss">Copiar</button>
+        </div>
+      </div>
+      <div class="bloque">
+        <h3>✉️ Aviso por correo (GitHub)</h3>
+        <p>Cada vez que el robot encuentra un fondo nuevo, publica un aviso en la sección <em>Issues</em> del proyecto en GitHub.
+          Si tienes cuenta de GitHub, presiona <strong>Watch → All activity</strong> en el repositorio y te llegará cada aviso a tu correo.</p>
+        <p id="enlace-repo"></p>
+      </div>
+      <h2 style="margin-top:24px">Estado de las fuentes</h2>
+      <div class="bloque" style="overflow-x:auto">
+        <table class="fuentes" id="fuentes"><tbody><tr><td>Cargando…</td></tr></tbody></table>
+      </div>
+    </section>
+
+    <!-- ===================== ACERCA ===================== -->
+    <section id="vista-acerca" role="tabpanel" aria-labelledby="tab-acerca" hidden>
+      <h2>Cómo funciona el radar</h2>
+      <div class="bloque">
+        <p>Todos los días, un robot revisa automáticamente:</p>
+        <ul>
+          <li><strong>fondos.gob.cl</strong>, el Portal Único de Fondos Concursables del Estado (fondos nacionales de todos los ministerios y servicios).</li>
+          <li>El <strong>Gobierno de Santiago</strong> (Gobierno Regional Metropolitano) y su <strong>Fondo Comunidad Activa</strong>.</li>
+          <li>Páginas de la <strong>Municipalidad de Providencia</strong> (subvenciones, FONDEVE, DIDECO).</li>
+          <li><strong>Noticias</strong> en internet que mencionan postulaciones para organizaciones sociales.</li>
+        </ul>
+        <p>Con esa información arma este sitio, el calendario de cierres y los avisos.</p>
+      </div>
+      <div class="bloque">
+        <h3>¿Qué significa cada estado?</h3>
+        <p><span class="etiqueta abierto">Abierto</span> Se puede postular ahora.</p>
+        <p><span class="etiqueta por_abrir">Por abrir</span> Ya está anunciado, pero aún no comienza la postulación.</p>
+        <p><span class="etiqueta recurrente">Recurrente</span> Programa que se repite cada año; revisa cuándo suele abrir.</p>
+        <p><span class="etiqueta cerrado">Cerrado</span> Ya cerró. Se muestra como referencia para el próximo año.</p>
+        <p><span class="etiqueta comunitaria">Org. comunitarias</span> Las bases mencionan explícitamente a juntas de vecinos u organizaciones comunitarias territoriales o funcionales.</p>
+      </div>
+      <div class="bloque">
+        <h3>Importante</h3>
+        <p>Este es un proyecto ciudadano sin fines de lucro y no es un sitio oficial del Estado. La información se recopila de forma
+          automática y puede contener errores u omisiones. <strong>Antes de postular, revisa siempre las bases oficiales</strong>
+          en el enlace de cada fondo.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      Radar de Fondos · Proyecto ciudadano. Información recopilada automáticamente desde fuentes públicas; verifica siempre en la fuente oficial.
+    </div>
+  </footer>
+
+  <script src="assets/comun.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

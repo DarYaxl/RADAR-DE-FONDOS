@@ -1,0 +1,87 @@
+{
+ "id": "fg-senapred-programagrd",
+ "origen": "fondos.gob.cl",
+ "nombre": "FONDO CONCURSABLE 2026 - PROGRAMA DE GESTIÓN DEL RIESGO DE DESASTRES",
+ "institucion": "Servicio Nacional de Prevención y Respuesta ante Desastres - SENAPRED",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Investigación y desarrollo"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-03-09",
+ "fecha_cierre": "2026-04-10",
+ "cronograma": [
+  {
+   "fecha": "2026-03-09",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-04-10",
+   "hito": "Fecha de cierre de postulaciones"
+  },
+  {
+   "fecha": "2026-05-03",
+   "hito": "Entrega de Resultados"
+  },
+  {
+   "fecha": "2026-08-31",
+   "hito": "Firma de convenios"
+  }
+ ],
+ "monto_texto": "$800.000.000",
+ "monto_min": 800000,
+ "monto_max": 800000000,
+ "descripcion": "El Servicio Nacional de Prevención y Respuesta ante Desastres (SENAPRED) convoca a las municipalidades y órganos de la Administración del Estado con la finalidad que las entidades postulantes concurran al financiamiento de iniciativas que tengan por objeto elaborar o actualizar los planes comunales para la Gestión del Riesgo de Desastres o contratar un profesional o técnico de nivel superior, que cumplan con los requisitos establecidos en las bases.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Podrán postular los organismos públicos que cumplan con los requisitos establecidos en el Decreto Supremo N°338, de 2023, del Ministerio de Interior y Seguridad Pública, que aprueba el Reglamento del Programa para la Gestión del Riesgo de Desastres, que requieran elaborar o actualizar los planes comunales para la Gestión del Riesgo de Desastres o contratar un profesional o técnico de nivel superior, que cumplan con los requisitos establecidos en las presentes bases."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: $800.000.000 aproximado para el año 2026. El cual puede estar sujeto a modificaciones presupuestarias por parte de la autoridad fiscal.\nDe acuerdo con lo establecido por el Servicio para el año 2026 las entidades podrán postular a un máximo de dos (2) iniciativas, en el caso de presentar más de una (1) deberán indicar obligatoriamente orden de priorización, al presentar la postulación.\nLíneas de financiamiento:\nElaboración del Plan Comunal para la Reducción del Riesgo de Desastres . El monto máximo a financiar para esta línea de financiamiento es de $8.000.000 (ocho millones de pesos).\nActualización del Plan Comunal para la Reducción del Riesgo de Desastres. El monto máximo a financiar para esta línea de financiamiento es de $6.000.000 (seis millones de pesos).\nElaboración del Plan Comunal de Emergencia y sus anexos . El monto máximo a financiar para esta línea de financiamiento es de $8.000.000 (ocho millones de pesos).\nActualización del Plan Comunal de Emergencia y sus anexos. El monto máximo a financiar para esta línea de financiamiento es de $6.000.000 (seis millones de pesos).\nContratación de un profesional o un técnico de nivel superior con título profesional de un establecimiento de Educación Superior del Estado , se podrá contratar como máximo a una persona por comuna hasta por 12 meses.\nLos montos máximos para financiar contratación de profesional son de hasta $1.500.000 bruto mensual y Técnico de nivel superior hasta $800.000 bruto mensual.\nLos montos descritos son en pesos chilenos y consideran los impuestos (impuestos incluidos)."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Para su proceso 2026 el concurso se realizará obligatoriamente de manera electrónica, para lo cual se dispondrá del canal exclusivo de postulación la “Plataforma Portal Único de Fondos Concursables del Estado de Chile” ( http://fondos.gob.cl ). Todos los campos deben ser completados en su totalidad y adjuntar los documentos solicitados. No se aceptarán postulaciones remitidas al Servicio por otro medio, ni en otro formato que el indicado."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• Realizar la postulación a través de la “Plataforma Portal Único de Fondos Concursables del Estado de Chile” ( http://fondos.gob.cl ) y completar todos los pasos requeridos.\n• Que la postulación cumpla con los objetivos y requisitos específicos de la línea de financiamiento a la que postula.\n• Asimismo, no podrán postular aquellas entidades que tengan rendiciones de cuentas pendientes por fondos transferidos por el Servicio en cualquiera de sus líneas programáticas, ni aquellas que hayan finalizado anticipadamente la ejecución de una iniciativa sin la autorización del Servicio. Lo anterior se refiere a convenios vigentes cuyas rendiciones pueden estar al día o no, pero cuyos proyectos en SISREC no se encuentren cerrados al finalizar el período de postulación.\n• Cabe destacar que las entidades que hayan obtenido financiamiento del Programa GRD durante las últimas 2 versiones (2024 y 2025) no podrán postular ni adjudicarse fondos.\n• Cualquier otro requisito y/o restricción para la postulación incluido en las presentes bases, y en las demás normas legales y reglamentarias pertinentes."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "• Adjuntar en la plataforma la documentación legal que acredite la relación jurídica de la o el funcionario con el organismo. En caso de dudas sobre cómo realizar este procedimiento, puede consultar el siguiente enlace: https://www.youtube.com/watch?v=USAaHSIjyF8 .\n• Adjuntar la Sentencia de Proclamación del Tribunal Calificador de Elecciones instrumento que acredita la personería del alcalde o alcaldesa como representante legal del municipio.\n• Adjuntar certificado de inscripción / Registro de personas jurídicas receptoras de fondos públicos.\n• Para la elaboración o actualización de planes comunales, se deberá adjuntar una (1) cotización que respalde la estimación del monto solicitado para cada iniciativa presentada.\n• En caso de actualizar el Plan Comunal para la Reducción del Riesgo de Desastres o el Plan Comunal de Emergencia y sus anexos, se deberá adjuntar el “Formato Informe de Revisión”."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "• Índice comunal de los factores subyacentes del riesgo de desastres, o el instrumento que lo reemplace o complemente según lo establezca el Servicio, según su última versión al 30 de enero 2026.\n• Índice anual de las comunas con menores niveles de desarrollo, conforme a lo establecido en la Ley N.º 20.330 y su reglamento, según su última versión al 30 de enero 2026.\n• Que la comuna se haya visto afectada, en los últimos doce (12) meses, por una situación de emergencia categorizada como desastre o catástrofe, conforme a lo establecido en el artículo 2° de la Ley N º21.364, según su última versión al 30 de enero 2026. Se dará especial consideración a las zonas o comunas declaradas afectadas, conforme a los Decretos Supremos del Ministerio del Interior y Seguridad Pública y a lo dispuesto en el Decreto Nº 104, de 1977, del Ministerio del Interior, que fija el texto refundido, coordinado y sistematizado del Título I de la Ley N.°16.282."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://bibliogrd.senapred.gob.cl/handle/1671/8931"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Con respecto a la publicación de las Bases 2026 y apertura del concurso del Programa GRD las consultas o dudas deben ser enviadas al correo electrónico programagrd@senapred.gob.cl No se aceptarán consultas ni solicitudes de aclaración presentadas fuera de plazo o mediante un conducto distinto al indicado. La publicación de las consultas será informada en la página web institucional de SENAPRED. Tanto las respuestas como las aclaraciones realizadas se considerarán parte integrante de las presentes bases para todos los efectos legales que correspondan. Período de consultas y solicitud de aclaración de bases : Del 23 de marzo de 2026 al 02 de abril de 2026. Publicación de consultas : Hasta 10 días hábiles posteriores al término del período de consultas y solicitud de aclaración de bases."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/senapred/programagrd/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.youtube.com/watch?v=USAaHSIjyF8",
+   "url": "https://www.youtube.com/watch?v=USAaHSIjyF8"
+  },
+  {
+   "texto": "https://bibliogrd.senapred.gob.cl/handle/1671/8931",
+   "url": "https://bibliogrd.senapred.gob.cl/handle/1671/8931"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

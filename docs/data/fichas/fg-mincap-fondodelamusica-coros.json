@@ -1,0 +1,85 @@
+{
+ "id": "fg-mincap-fondodelamusica-coros",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo de la Música: Convocatoria Programa de Apoyo a Coros – Fondo de la Música 2025",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2025-07-21",
+ "fecha_cierre": "2025-08-18",
+ "cronograma": [
+  {
+   "fecha": "2025-07-21",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2025-08-18",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "$25.000.000",
+ "monto_min": 25000000,
+ "monto_max": 25000000,
+ "descripcion": "El Consejo de Fomento de la Música Nacional invita a participar en la convocatoria del Programa de Apoyo a Coros, que se abre por primera vez.\r\nEsta convocatoria tiene por objetivo otorgar financiamiento parcial a proyectos que promuevan el desarrollo de la práctica coral y contribuyan al fortalecimiento del movimiento coral en Chile. Las iniciativas deberán fomentar la actividad artística, musical y cultural en su entorno, así como el fomento a la profesionalización de los músicos que integran las agrupaciones participantes.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Persona Jurídica Podrán postular a esta convocatoria: Las Corporaciones o Asociaciones constituidas conforme a lo dispuesto en el Título XXXIII del Libro I del Código Civil y Fundaciones sin fines de lucro, siempre que no se encuentren en situación de incompatibilidad, y las Municipalidades que tengan a su cargo Agrupaciones Corales y que desarrollen actividades culturales y/o vinculadas con el quehacer artístico, de conformidad a lo establecido en el artículo 5° de la Ley N° 19.928 sobre Fomento de la Música Nacional. Las Agrupaciones Corales deberán cumplir además con los siguientes requisitos: • Contar con una antigüedad mínima de 10 años de funcionamiento. • Acreditar un mínimo de ensayos de 4 horas semanales. • Contar con un(a) director(a) coral. • De manera opcional, podrán incluir un pianista acompañante. En el caso de las personas jurídicas privadas, su objeto social o fines que establecen los estatutos o el acta de su constitución deben ser pertinentes con las actividades que forman parte del proyecto que está postulando dicha entidad."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: $25.000.000 Monto máximo por proyecto $25.000.000. Gastos financiables: Personal: Comprende, en general, todos los gastos por concepto de remuneraciones, aportes del empleador y otros gastos necesarios para el pago del personal en actividad, principalmente comprende el pago de honorarios para el director, los cuatro jefes de cuerda y el pianista acompañante."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "• Inscribirse el postulante junto a todos los integrantes del equipo de trabajo, en caso que éste exista, en “Perfil Cultura”, plataforma de registro habilitada en https://www.fondosdecultura.cl/\n• Se debe requerir una clave en el sitio web indicado y completar todos los campos obligatorios.\n• Seleccionar la convocatoria elegida.\n• Completar el FUP de acuerdo a las condiciones y requisitos dispuestos en el mismo y en las presentes bases, lo que incluye adjuntar los documentos requeridos en estas bases."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• El Fondo elegido debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases técnicas.\n• Cumplir con el tipo de persona que puede postular.\n• Postulante o alguna de las personas que forma parte de la postulación, no esté(n) afectos a alguna situación de incompatibilidad.\n• Se haya cumplido con el cofinanciamiento obligatorio.\n• El proyecto debe cumplir con las condiciones de duración dispuestas en las bases.\n• Se haya acompañado o llenado completamente el FUP.\n• Adjuntar, en caso de corresponder, los antecedentes individualizados como “documentos mínimos de postulación”, indicados en el Anexo N° 2 de las presentes bases.\n• Postulación enviada dentro de plazo.\n• Si la postulación no se ajusta a los requisitos mínimos, será declarada inadmisible a través del respectivo acto administrativo."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Documentos mínimos de postulación: Estos documentos resguardan aspectos mínimos de cada uno de los proyectos postulados, por lo que se deberán presentar únicamente en la etapa de postulación. Son de carácter taxativo, por lo que en caso de faltar cualquiera de ellos, la postulación será declarada fuera de convocatoria. • Autorización de derechos de autor (si corresponde) • Individualización de directores, administradores, representantes, constituyentes, accionistas y/o socios titulares, según sea el caso (si corresponde) • Cartas de compromiso de los integrantes del “equipo de trabajo” (si corresponde) • Carta de consentimiento de Comunidad Indígena (si corresponde) • Estatutos o acta de constitución vigentes en caso que el responsable sea una persona jurídica privada. • Carta de compromiso de cofinanciamiento obligatorio • Carta de compromiso de vigencia de la Agrupación Coral • Carta de acreditación de horas de ensayo Documentos necesarios para la evaluación: Estos documentos son indispensables para la correcta ejecución de las actividades del proyecto, considerando su contenido, la naturaleza de la convocatoria y los criterios de evaluación y selección señalados en las presentes bases, por lo que deberán ser presentados únicamente en la etapa de postulación. Si no se presentan afectará la evaluación del proyecto. • Documentos que acrediten que el Director de Coros cuenta con experiencia asociado a la disciplina del área vocal y/o coral. • Documentos que acrediten que el Jefe de cuerdas cuenta con experiencia asociado a la disciplina del área vocal y/o coral. • Nomina oficial de integrantes del Coro • Demo de interpretación obras nacionales • Documentos que acrediten presentaciones de los diez últimos años • Aporte de casa de estudio (si corresponde) • Pianista acompañante (si corresponde) • Propuesta de planificación Metodológica"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "• Coherencia y objetivos: Evalúa la correspondencia lógica entre los antecedentes que presentados y los objetivos que persigue el presente programa de financiamiento.15% • Currículo: Evalúa las competencias y la experiencia acreditadas del responsable, miembros del equipo de trabajo y/u otros participantes en relación con las actividades a desarrollar por cada uno de ellos en el proyecto en el contexto en que se desarrolla. 25% • Presupuesto: Evalúa la adecuación, pertinencia y viabilidad de tu solicitud financiera, de forma que ésta sea acorde al proyecto a desarrollar y para el funcionamiento integral del proyecto que estás postulando. 10% • Calidad: Evalúa la excelencia artística y pertinencia de tu propuesta, incluyendo sus objetivos, actividades, resultados esperados para la agrupación coral en el contexto en que se desarrolla. 25% • Impacto: Evalúa el aporte del proyecto en el campo artístico y cultural en que se inscribe. Valoraremos el alcance de las actividades del programa, público objetivo al que atañe, sus actividades de extensión (si corresponde) y el grado de descentralización de las mismas. 25%"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://www.fondosdecultura.cl/wp-content/uploads/2025/07/FM-COROS-2025.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a: https://siac.cultura.gob.cl"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [
+  "funcional"
+ ],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/fondodelamusica-coros/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.fondosdecultura.cl/",
+   "url": "https://www.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/wp-content/uploads/2025/07/FM-COROS-2025.pdf",
+   "url": "https://www.fondosdecultura.cl/wp-content/uploads/2025/07/FM-COROS-2025.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl",
+   "url": "https://siac.cultura.gob.cl"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

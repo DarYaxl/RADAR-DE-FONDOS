@@ -1,0 +1,85 @@
+{
+ "id": "fg-minmineria-pamma-at-2026",
+ "origen": "fondos.gob.cl",
+ "nombre": "PAMMA Asistencia Técnica 2026 para las Regiones de Antofagasta, Atacama, Valparaiso, Metropolitana y O'higgins",
+ "institucion": "Ministerio de Minería",
+ "nivel": "Regional",
+ "regiones": [
+  "antofagasta",
+  "atacama",
+  "metropolitana",
+  "o'higgins",
+  "valparaiso"
+ ],
+ "categorias": [
+  "Formación y capacitación"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Personas Naturales y Jurídicas",
+ "fecha_inicio": "2026-07-28",
+ "fecha_cierre": "2026-08-30",
+ "cronograma": [
+  {
+   "fecha": "2026-07-28",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-08-30",
+   "hito": "Fecha de cierre de postulaciones"
+  },
+  {
+   "fecha": "2026-10-07",
+   "hito": "Entrega de Resultados"
+  }
+ ],
+ "monto_texto": "No aplica",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "El PAMMA ASISTENCIA TECNICA 2026 para las regiones de Antofagasta, Atacama, Valparaíso, Metropolitana y O´higgins, es un fondo concursable tiene por objeto contribuir al cierre de brechas en materia de regularización, formalización y productividad de las faenas de la pequeña minería ubicadas en las regiones de Antofagasta, Atacama, Valparaíso, Metropolitana y O’Higgins.\r\nEsta iniciativa consiste en la entrega de tres tipos de beneficios: asesoría técnica especializada para obtener documentación conforme a la normativa vigente ante Sernageomin; la elaboración de un diagnóstico de las brechas detectadas y la formulación de un plan de mejora que podrá abarcar desde el fortalecimiento de una operación unitaria hasta la prestación de asesoría técnica y geológica especializada para el desarrollo del proyecto minero.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Personas Naturales y Jurídicas Solo se aceptarán al concurso postulaciones individuales, es decir, que sean presentadas por personas naturales o personas jurídicas que puedan acreditar que cuentan a su cargo faenas y sean titulares de proyectos para explotar faenas y yacimientos de minería metálica. Las faenas deberán pertenecer a una faena minera metálica, que se encuentren ubicadas en las regiones de Antofagasta, Atacama, Valparaíso, Metropolitana y O´Higgins y clasificadas en las categorías C (promedio anual de hasta 80 trabajadores al año) o D (promedio anual de hasta 12 trabajadores al año) de conformidad a lo establecido por el Servicio Nacional de Geología y Minería, de acuerdo a la información contenida en el Atlas Minero elaborado por dicho Servicio al 31 de diciembre de 2025 y que cumplan con los demás requisitos establecidos en las presentes bases, de acuerdo con el tipo de Asistencia Técnica a la que postulen."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Este programa entregará un servicio de asistencia técnica gratuita, financiado por la Subsecretaría de Minería."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Modalidad de postulación: Online Las postulaciones a la presente convocatoria serán recibidas en la plataforma que posee el Estado de Chile denominada Fondos.Gob (https://www.fondos.gob.cl/) para lo cual todo postulante deberá contar con su Clave Única."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Los/as interesados/as deberán cumplir con todos los requisitos establecidos en las presentes bases del concurso, los que serán verificados en la etapa de admisibilidad. La lista de antecedentes es obligatoria, de manera tal que, en caso de faltar cualquiera de ellos, la postulación será declarada inadmisible, sin más trámite. Asimismo, los documentos que no se encuentren conforme a las formalidades exigidas, sean ilegibles, se encuentren incompletos o no se encuentren vigentes, se considerarán como no presentados, sin perjuicio de lo dispuesto en el numeral 8.3 de las presentes bases."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "• Cédula de Identidad vigente\n• Certificado de Antecedentes para fines particulares\n• Certificado de Antecedentes Laborales y Previsionales\n• Patente minera vigente\n• Certificado de dominio vigente de la propiedad minera respectiva.\n• Título de mera tenencia o de uso de la concesión minera. Este requisito sólo será obligatorio cuando el postulante no es el concesionario minero.\n• Declaración jurada simple de no tener rendiciones pendientes\n• Declaración jurada simple de probidad\n• Cotización del equipamiento al que postula.\n• Declaración jurada simple de entrega de información.\n• Resoluciones de los proyectos de plan de explotación, ampliación de vida útil, cambio de titularidad y plan de cierre de las faenas postuladas, o de declaraciones mineras\n• Poder simple para postulaciones en formato papel. (En caso de postulaciones apoyadas por las oficinas de atención).\n• Solicitud de Asistencia Técnica\n• RUT de persona Jurídica.\n• Certificado de vigencia persona jurídica.\n• Instrumento que acredite la personería del representante(s) legal(es).\n• Cédula nacional de identidad del/los representantes(s) legal(es).\n• Certificado de antecedentes para fines particulares del(los) representante(s) legal(es).\n• Certificado de Antecedentes Laborales y Previsionales.\n• Patente minera vigente.\n• Certificado de dominio vigente de la propiedad minera respectiva.\n• Declaración jurada simple de no tener rendiciones pendientes.\n• Declaración jurada simple de probidad.\n• Solicitud de Asistencia Técnica\n• Título de mera tenencia o de uso de la concesión minera. Este requisito sólo será obligatorio cuando el postulante no es el concesionario minero.\n• Resoluciones de los proyectos de plan de explotación, ampliación de vida útil, cambio de titularidad y plan de cierre de las faenas postuladas, o de declaraciones mineras\n• Poder simple para postulaciones en formato papel. (En caso de postulaciones apoyadas por las oficinas de atención).\n• Inscripción registro ley 19862 de entidades receptoras de fondos públicos\n• Declaración jurada simple de entrega de información y supervisión."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "• Factibilidad Operacional: Uno de los aspectos claves en la factibilidad de una operación minera está relacionado con la distancia al poder de compra.\n• Solicitud de Asistencia Técnica: Se evaluará la fundamentación de los atributos consultados, diagnóstico, objetivo y los resultados esperados de la Asistencia Técnica solicitada.\n• Participación Femenina: Se evaluará si la faena es lidera por una mujer."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las bases del concurso las puedes encontrar en el siguiente enlace: https://mindoc.minmineria.gob.cl/archivos/descargar/r6XKXFg9cAc="
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "• Para atención presencial los días y horarios serán los siguientes: De lunes a jueves de 09:00 horas a 13:00 hrs., y en las tardes de 14:00 hrs., a 17:00 horas y los viernes de 09:00 horas a 13:00 hrs., y en las tardes de 14:00 hrs., a 16:00 horas.\n• Para atención vía correo electrónico: No existirá restricción de horario para su envío, salvo el último día hábil del periodo de postulación que se recibirán correos hasta las 16:30 horas (si día recae entre un lunes a un jueves) o hasta las 15:30 horas (si día recae un viernes)."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/minmineria/pamma-at-2026/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://mindoc.minmineria.gob.cl/archivos/descargar/r6XKXFg9cAc=",
+   "url": "https://mindoc.minmineria.gob.cl/archivos/descargar/r6XKXFg9cAc="
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

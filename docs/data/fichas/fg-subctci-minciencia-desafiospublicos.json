@@ -1,0 +1,79 @@
+{
+ "id": "fg-subctci-minciencia-desafiospublicos",
+ "origen": "fondos.gob.cl",
+ "nombre": "Desafíos Públicos Concurso Regular",
+ "institucion": "Subsecretaría de Ciencia, Tecnología, Conocimiento e Innovación - SUBCTCI",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Ciencia y tecnología"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Natural: funcionarios públicos",
+ "fecha_inicio": "2025-08-13",
+ "fecha_cierre": "2025-09-10",
+ "cronograma": [
+  {
+   "fecha": "2025-08-13",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2025-09-10",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Hasta $600.000.000",
+ "monto_min": 600000000,
+ "monto_max": 600000000,
+ "descripcion": "Los Desafíos Públicos, son concursos de innovación abierta que tienen por objetivo encontrar soluciones innovadoras a problemas públicos complejos, que requieran investigación y desarrollo y/o desarrollo tecnológico, a fin de generar un impacto positivo en el desarrollo económico, ambiental y social a nivel país. El instrumento busca conectar a quienes demandan o necesitan esta innovación -como organismos públicos o empresas públicas- con posibles oferentes desde las Startups, los centros de investigación, universidades y grupos de emprendedores (entre otros). Los Desafíos Públicos, son una herramienta liderada por el Ministerio de Ciencia, Tecnología, Conocimiento e Innovación, en conjunto con la Agencia Nacional de Investigación y Desarrollo (ANID) y el Laboratorio de Gobierno (LabGob), que busca resolver problemas país a través de la innovación, ofreciendo una recompensa a quien pueda entregar la solución más efectiva al desafío propuesto, a través de la investigación científica y el emprendimiento de base científico-tecnológico.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Los postulantes deben pertenecer a una institución pública, e identificar un desafío que puede ser resuelto a través de un concurso de innovación abierta. Los desafíos deben cumplir, entre otras cosas, con lo siguiente:\n• Ser de interés público\n• Requerir de I+D para ser resuelto\n• Podría beneficiarse de la llegada de nuevos innovadores"
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "El fondo financia hasta $600.000.000 (en financiamiento para quienes desarrollen la solución)."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "El proceso de postulación al concurso es online, a través del sistema de postulación disponible en el sitio web fondos.gob.cl (https://www.fondos.gob.cl) . Los postulantes deberán contar con su Clave Única. Mayor información en claveunica.gob.cl (https://www.claveunica.gob.cl) ."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Ser empleada/o público, prestador/a de servicios de los organismos o empresas públicas y poseer un desafío para un organismo o empresa pública que requiera de Investigación, Desarrollo y/o desarrollo tecnológico para ser resuelto."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "No existe documentación solicitada en esta etapa. Sin embargo, ésta podrá ser requerida posterior al concurso."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Evaluación de habilitación: Se evaluarán los ítems que entregan información sobre los aspectos de la problemática que requieran de I+D o del desarrollo de tecnologías para su solución. Avanzarán a la siguiente etapa de evaluación las postulaciones que tengan presente cada uno de los factores habilitantes aprobado"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "https://desafiospublicos.cl/instructivo-de-postulacion-desafios-publicos-2026/"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Los participantes podrán efectuar consultas y/o solicitud de aclaraciones respecto de las disposiciones de las bases a través del formulario dispuesto en la plataforma SIAC del Ministerio, disponible en https://siac.minciencia. gob.cl/web (https://siac.minciencia.gob.cl/web) .\nLas dudas y/o consultas relacionadas con la plataforma de postulación, se deben realizar directamente en el sitio https://fondos.gob.cl/ .\nNo se admitirán consultas ni solicitudes de aclaración por otros medios."
+  }
+ ],
+ "pertinencia": "otra",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/subctci/minciencia-desafiospublicos/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "claveunica.gob.cl",
+   "url": "https://www.claveunica.gob.cl"
+  },
+  {
+   "texto": "https://desafiospublicos.cl/instructivo-de-postulacion-desafios-publicos-2026/",
+   "url": "https://desafiospublicos.cl/instructivo-de-postulacion-desafios-publicos-2026/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

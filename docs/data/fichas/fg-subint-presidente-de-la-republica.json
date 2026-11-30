@@ -1,0 +1,93 @@
+{
+ "id": "fg-subint-presidente-de-la-republica",
+ "origen": "fondos.gob.cl",
+ "nombre": "FONDO SOCIAL PRESIDENTE DE LA REPÚBLICA",
+ "institucion": "Subsecretaría del Interior - SUBINT",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Participación Ciudadana"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Organizaciones",
+ "fecha_inicio": "2026-05-04",
+ "fecha_cierre": "2026-05-29",
+ "cronograma": [
+  {
+   "fecha": "2026-05-04",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-05-29",
+   "hito": "Fecha de cierre de postulaciones"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hito": "Entrega de resultados"
+  }
+ ],
+ "monto_texto": "Desde los $300.000 a los $15.000.000",
+ "monto_min": 300000,
+ "monto_max": 40000000,
+ "descripcion": "El Fondo Social Presidente de la República contribuye directamente a potenciar organizaciones territoriales, además de otras instituciones sin fines de lucro, construyendo y aumentando el tejido social, potenciando la participación ciudadana y contribuyendo a superar la vulnerabilidad social de una comunidad o territorio determinado. Al mismo tiempo, y al apoyar el financiamiento de proyectos de carácter social, contribuye en complementar las políticas de inversión social del Estado.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Estos proyectos podrán ser elaborados y presentados por Entidades, Organismos o Instituciones Públicas y Privadas tengan personalidad jurídica vigente, con a lo menos 2 años de antigüedad, contados desde su constitución y que no persigan fines de lucro. Proyectos de carácter social que contribuyan a apoyar y complementar las políticas de inversión social del Estado."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "1.-Proyectos de Equipamiento Comunitario: Los montos a postular tendrán un mínimo de $300.000 y un máximo de $1.000.000.\n2.-Proyectos de Implementación Comunitaria: Los montos a postular tendrán un mínimo de $300.000 y un máximo de $700.000.-\n3. Proyectos de Infraestructura Social y Comunitaria: En cuanto al monto de financiamiento de este tipo de proyectos que se podrán solicitar al Fondo Social, se distinguen:\na) Para aquellos proyectos de obras nuevas de infraestructura comunitaria el monto mínimo que se podrá solicitar es de $2.000.000 y con un máximo de $30.000.000.-\nb) Para proyectos de mejoramiento de un sistema de APR ya existente, el monto mínimo que se podrá solicitar es de $2.000.000 y con un máximo de $15.000.000.\nc) Para proyectos de mantención, mejoramiento o implementación de Consultorios Municipales, Postas Rurales y Estaciones Médico- rurales, el monto mínimo que se podrá solicitar es de $2.000.000 y con un máximo de $15.000.000.\nd) Para proyectos de mantención, mejoramiento o implementación de salas cunas, jardines infantiles, Colegios Municipalizados, pertenecientes a Fundaciones o Corporaciones sin fines de lucro, el monto mínimo que se podrá solicitar es de $2.000.000 y con un máximo de $15.000.000.\ne) Excepcionalmente se podrá optar a proyectos de obra nueva por un monto mínimo de $2.000.000 y con un monto máximo de $40.000.000 aquellas organizaciones que cuenten con recursos propios para entregar una garantía mínima del 5% del monto en caso de que el proyecto sea aprobado. Este documento deberá ser emitido a favor de la Subsecretaría del Interior y será exigido al momento de la transferencia de los recursos por parte del Fondo Social, con el objeto de resguardar los recursos públicos y que el proyecto se ejecute de acuerdo a la postulación y las disposiciones contenidas en las presentes Bases."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Revisión de las Bases, que rigen la presentación de proyectos al Fondo Social.\nCumplir con los requisitos exigidos en las Bases para la postulación de proyectos: organizaciones sin fines de lucro que cuenten con personalidad jurídica, con a lo menos 2 años de antigüedad, contados desde su constitución y que no sean parte de las organizaciones beneficiadas el año anterior por el Fondo Social.\nPresentar un proyecto dentro de las Líneas de financiamiento y cumplir con los montos establecidos.\nIngresar a la página web del Fondo Social https://fspr.interior.gob.cl y completar el formulario web, adjuntando todos los antecedentes de manera digital (es posible grabar un borrador previo al envío definitivo).\nDesde el Link Postulación Online Fondo Nacional https://fondonacional.interior.gob.cl/login cada usuario puede ingresar a través de su clave única, en caso de problemas o no contar con dicha clave, el sistema permite registrarse y continuar con el proceso de postulación a través de esta alternativa.\nUn sistema especial para los encargados FONDES, encargado de postular proyectos de las Delegaciones Presidenciales Regionales y Provinciales , los cuales cuentan con un marco presupuestario asignado para que –de acuerdo a sus conocimientos en el territorio y sus habitantes- sea destinado con la prioridad que la autoridad desee darle.\nEllos cuentan con un link http://portaldas.intranet.gov.cl/login de acceso especial por tratarse de funcionarios de gobierno, es decir, solo pueden acceder a través de la red intranet. Esta plataforma actualiza y muestra el presupuesto disponible de cada servicio, cantidad de proyectos, estado de postulación, etc. Permite visualizar la gestión del Servicio."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• Organismos públicos o privados.\n• Personalidad jurídica vigente, que tengan a lo menos 2 años de antigüedad, contados desde su constitución.\n• Organizaciones sin fines de lucro.\n• No fueron beneficiados en el proceso anterior.\n• No tengan saldos pendientes o cuentas por rendir con el Fondo Social.\n• Presentar un proyecto acorde a los montos mínimos y máximos establecidos por bases de postulación en atención a las características y tipo del proyecto."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Antecedentes administrativos: llenado del Formulario electrónico online, lo que le otorga al proyecto un número de postulación; Declaración Jurada Simple (ANEXO N° 1); Certificado de directorio de personalidad jurídica y directorio vigente; Certificado de Registro de Receptores de Fondo Públicos (Ley 19.862); Copia de cédula de identidad del Representante legal, Tesorero y Secretario ; Copia E-Rut organización; Acreditación del lugar de Funcionamiento (dominio, comodato u otro título de uso); y la copia de libreta bancaria de la organización postulante, sea cuenta de ahorro, vista o corriente.\nDos Cotizaciones mínimo por cada artículo postulado (sólo para proyectos de Equipamiento e Implementación)\nAntecedentes técnicos (sólo proyectos de Infraestructura): Dos Presupuestos de obra; Especificaciones Técnicas; Planos ; fotografías de todas las áreas o recintos a intervenir y antecedentes adicionales según la naturaleza del proyecto."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "La evaluación está centrada en 8 campos temáticos que son relevantes para consignar la priorización de un proyecto sobre otro, para esto se establecieron los siguientes criterios y sus respectivas ponderaciones:\nCriterio de Evaluación — Puntaje Mínimo — Puntaje Máximo — Ponderación (%) — Puntaje Ponderado Máximo\n1. Pertinencia y coherencia del proyecto — 1,0 — 10,0 — 25% — 2,5\n2. Impacto social y beneficiarios — 1,0 — 10,0 — 25% — 2,5\n3. Vulnerabilidad territorial y social — 1,0 — 10,0 — 15% — 1,5\n4. Capacidad de gestión y cumplimiento histórico — 1,0 — 10,0 — 20% — 2\n5. Pertinencia presupuestaria — 1,0 — 10,0 — 15% — 1,5\nTOTAL — - — 50 — 100% — 10,0"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las Bases que rigen el proceso y los anexos disponibles para cada tipología de proyectos, las puedes encontrar en el siguiente enlace:"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Si requiere más información, llame al +56 2 2486 32 60, o escriba a fondosocial@interior.gob.cl. Para recibir información de manera presencial dirigirse a nuestras oficinas ubicadas en Agustinas 1235, 5° piso- Santiago."
+  }
+ ],
+ "pertinencia": "comunitaria",
+ "tipos_org": [
+  "territorial"
+ ],
+ "url": "https://www.fondos.gob.cl/ficha/subint/presidente-de-la-republica/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://fspr.interior.gob.cl",
+   "url": "https://fspr.interior.gob.cl/"
+  },
+  {
+   "texto": "https://fondonacional.interior.gob.cl/login",
+   "url": "https://fondonacional.interior.gob.cl/login"
+  },
+  {
+   "texto": "http://portaldas.intranet.gov.cl/login",
+   "url": "http://portaldas.intranet.gov.cl/login"
+  },
+  {
+   "texto": "https://fspr.interior.gob.cl/quieres-postular-al-fondo-social-presidente-de-la-republica-esto-es-lo-que-tienes-que-saber/",
+   "url": "https://fspr.interior.gob.cl/quieres-postular-al-fondo-social-presidente-de-la-republica-esto-es-lo-que-tienes-que-saber/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "fg-agcid-contraelhambreylapobreza",
+ "origen": "fondos.gob.cl",
+ "nombre": "FONDO CHILE CONTRA EL HAMBRE Y LA POBREZA",
+ "institucion": "Agencia Chilena de cooperacion internacional para el desarrollo (AGCID)",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Cooperación internacional"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Organizaciones",
+ "fecha_inicio": "2026-01-05",
+ "fecha_cierre": "2026-02-20",
+ "cronograma": [
+  {
+   "fecha": "2026-01-05",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-02-20",
+   "hito": "Fecha de cierre de postulaciones a las 13:00 hrs"
+  },
+  {
+   "fecha": "2026-04-30",
+   "hito": "Entrega de Resultados"
+  },
+  {
+   "fecha": "2026-05-29",
+   "hito": "Firma de convenios"
+  }
+ ],
+ "monto_texto": "Sin Definir",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "El Fondo Chile es una iniciativa del Gobierno de Chile creada el año 2011 por medio de la cual se busca potenciar los espacios de cooperación de Chile con otros países. Un mecanismo para ello son los proyectos de asistencia técnica seleccionados por el Fondo Chile en el marco de convocatorias públicas y competitivas que atiendan problemas que enfrentan otros países de igual o menor desarrollo relativo que Chile. Éstas se dirigen a institucionalidad chilena, según se defina en las bases de cada convocatoria, no obstante, en términos generales pueden postular organismos de la sociedad civil de Chile, instituciones de educación superior e instituciones públicas.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Los postulantes son organismos de la sociedad civil de Chile, instituciones de educacion superior o bien instituciones públicas, conforme a lo que se establezca en las propias bases de la convocatoria. En este sentido, las fechas declaradas son referenciales"
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "El Fondo Chile aprueba un presupuesto en dólares americanos para cada proyecto seleccionado, el que solo puede transferirse cuando el ejecutor ha cumplido con la evaluación de capacidad de gestión y otras condiciones administrativas. Existe un tope a financiar por proyecto, declarado en las bases de cada convocatoria."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "El Fondo Chile invita a postular usualmente a través de un google form y mediante el uso de un correo electrónico, especificación que se da en las bases de cada convocatoria. Mayores antecedentes se pueden encontrar en www.fondochile.cl (http://www.fondochile.cl/)"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Corresponden a los que se definen en las bases de cada convocatoria. Como por ejemplo, ser una institución chilena (ver tipo de postulante). Otro requisito de base es tener un socio local como institución contraparte en el país donde se implementará el proyecto, ya que permite la identificación y análisis de la problemática conjunta entre Chile y el otro país, que se busca abordar a través del proyecto. Asimismo, es imprescindible acreditar experiencia en la temática en que se postula el proyecto. En el caso específico de las IES requieren estar acreditadas institucionalmente en la cantidad de años que indiquen las bases. Para el caso de los OSC, su objeto social debe ser acorde a la temática del proyecto y además requieren tener la cantidad de años de antigüedad, contados desde la fecha de constitución, conforme a lo indicado en las bases. Presentar la totalidad de los antecedentes requeridos es parte de los requisitos para que pueda ser evaluada la propuesta."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "La documentación a presentar corresponde a la requerida en las propias bases de cada convocatoria. No obstante, el perfil de proyecto es esencial así como lo es el plan de trabajo. Otros requisitos se refieren a la acreditación de la experiencia y de constitución legal, entre otros."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Los criterios de evaluación se encuentran claramente declarados en las bases de cada convocatoria con sus respectivos puntajes. Por medio de ellos, se busca resguardar la calidad de la propuesta de asistencia técnica así como su sostenibilidad. Se contemplan, en términos generales, etapas sucesivas de evaluación. De esta manera, en primera instancia se evalúa la admisibilidad. Luego, las postulaciones que han cumplido con los requisitos de postulación, pasan a una evaluación técnica, cuyo puntaje determina si pasan o no la etapa siguiente y final. En ésta, se efectúa una evaluación política-estratégica, que da como resultado la selección de los proyectos."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las bases se encontrarán disponibles, cuando se encuentre abierta la convocatoria, en www.fondochile.cl (http://www.fondochile.cl)"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Las consultas deben dirigirse únicamente al correo convocatorias.fondochile@agcid.gob.cl hasta el 30 de enero de 2026. Todas las respuestas se publican en el sitio web fondochile.cl (https://fondochile.cl/convocatoria-2026/#) en el marco de la convocatoria 2026."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/agcid/contraelhambreylapobreza/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "www.fondochile.cl",
+   "url": "http://www.fondochile.cl/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

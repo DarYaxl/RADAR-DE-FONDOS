@@ -1,0 +1,69 @@
+{
+ "id": "cat-gore-rm-comunidad-activa",
+ "origen": "catalogo",
+ "nombre": "Fondo Comunidad Activa (8% FNDR)",
+ "institucion": "Gobierno Regional Metropolitano de Santiago",
+ "nivel": "Regional",
+ "regiones": [
+  "metropolitana"
+ ],
+ "categorias": [
+  "Seguridad Ciudadana",
+  "Medio Ambiente",
+  "Deporte",
+  "Inclusión y desarrollo social",
+  "Arte y cultura"
+ ],
+ "estado": "recurrente",
+ "beneficiarios": "Organizaciones sin fines de lucro con más de dos años de existencia legal",
+ "fecha_inicio": null,
+ "fecha_cierre": null,
+ "cronograma": [],
+ "monto_texto": "",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "Es el fondo más grande de la Región Metropolitana para organizaciones sociales. Financia iniciativas de la comunidad en cinco líneas: seguridad, medio ambiente, deporte, inclusión social y cultura. Convoca a juntas de vecinos, clubes de personas mayores, clubes deportivos, agrupaciones culturales, fundaciones, corporaciones y otras instituciones que busquen mejorar la calidad de vida en la región.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Organizaciones sin fines de lucro con más de dos años de existencia legal"
+  },
+  {
+   "titulo": "Requisitos",
+   "texto": "Ser una organización sin fines de lucro con más de dos años de existencia legal. Revisar las bases y resoluciones vigentes en la sección \"Documentos\" del sitio del fondo."
+  },
+  {
+   "titulo": "¿Cuándo abre?",
+   "texto": "Suele abrir entre marzo y abril (2025 abrió el 11 de abril; 2026 se lanzó el 25 de marzo)."
+  },
+  {
+   "titulo": "Contacto",
+   "texto": "Atención presencial en Bandera 52, Santiago. Teléfono 600 006 1017."
+  }
+ ],
+ "periodo_habitual": "Suele abrir entre marzo y abril (2025 abrió el 11 de abril; 2026 se lanzó el 25 de marzo).",
+ "pertinencia": "comunitaria",
+ "tipos_org": [
+  "territorial",
+  "funcional"
+ ],
+ "url": "https://comunidadactiva.gobiernosantiago.cl/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "Documentos y bases 2026",
+   "url": "https://comunidadactiva.gobiernosantiago.cl/documentos-2026/"
+  },
+  {
+   "texto": "Preguntas frecuentes",
+   "url": "https://comunidadactiva.gobiernosantiago.cl/faq/"
+  },
+  {
+   "texto": "Rendiciones y procesos anteriores",
+   "url": "https://comunidadactiva.gobiernosantiago.cl/procesos-anteriores/"
+  }
+ ],
+ "ultimo_cambio_detectado": null,
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

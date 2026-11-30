@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-libros-autores",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo del Libro y la Lectura: Adquisición de Libros de Autores Chilenos editados en Chile y/o en el extranjero",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Personas Naturales y Jurídicas",
+ "fecha_inicio": "2026-01-05",
+ "fecha_cierre": "2026-02-16",
+ "cronograma": [
+  {
+   "fecha": "2026-01-05",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-02-16",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "No aplica",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "El Ministerio de las Culturas, las Artes y el Patrimonio, a través del Fondo Nacional de Fomento del Libro y la Lectura, abre su convocatoria 2025 para la Selección de obras de autoras y autores chilenos para su adquisición y distribución en bibliotecas públicas de todo el país. Esta convocatoria tiene por objetivo apoyar a la industria nacional, difundir a los/as autores/as nacionales y otorgar material bibliográfico actualizado a usuarios/as de bibliotecas públicas.\r\nPara mayor información, respecto al funcionamiento de bibliotecas públicas, se puede ingresar al enlace www.bibliotecaspublicas.gob.cl.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Personas Naturales y Jurídicas Las obras podrán ser postuladas por cualquier persona natural o jurídica."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: No aplica Los libros serán adquiridos a través de los mecanismos de compras públicas, según corresponda de acuerdo a la normativa vigente en la Ley N° 19.886. De esta manera, la selección de la postulación de un libro en esta Convocatoria no supone que el Ministerio deba adquirirlo a la persona que lo postuló. El Consejo adquirirá 300 ejemplares de cada uno de los títulos seleccionados (se aceptarán reimpresiones de los años 2024 y 2026)."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Modalidad de postulación: Online EN OTRA PLATAFORMA Postulación vía plataforma digital Las postulaciones efectuadas a través de este medio deberán ser enviadas a través del sitio web: www.fondosdecultura.gob.cl (https://www.fondosdecultura.cl/) Los postulantes que presenten 6 o más postulaciones a esta convocatoria deberán presentarlas todas exclusivamente a través de la plataforma digital. En caso de incumplimiento de lo anterior, todas las postulaciones presentadas en soporte material por el postulante serán declaradas inadmisibles. El postulante deberá seguir los siguientes pasos: 1. Registrarse como postulante; 2. Seleccionar la convocatoria correspondiente; 3. Completar el FUP según requisitos y condiciones establecidas en las presentes bases; 4. Validar el envío de la postulación. 5. Imprimir ficha de postulación y adjuntar con los libros a presentar."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Recibida la postulación, la Secretaría procederá a resolver su admisibilidad. Se considerará admisible una propuesta cuando el postulante cumpla con los requisitos y condiciones indicados en los siguientes párrafos: - Párrafo II “Del postulante y la postulación”. - Párrafo IV “Formulario Único de Postulación (FUP) y requisitos obligatorios de postulación”. - Párrafo VII “Categorías de la convocatoria”. - Párrafo IX “Restricciones e incompatibilidades aplicables a los autores de las obras”. - Párrafo X “Entrega de postulación”. - Párrafo XI “Periodo de postulación”. Se declarará inadmisible la propuesta cuando no cumpla con, a lo menos, uno de los requisitos y condiciones establecidos en los párrafos mencionados precedentemente."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Las postulaciones deberán acompañar, junto con el FUP, los siguientes antecedentes obligatorios de evaluación: • Tres (3) ejemplares de cada título postulado. • En el caso de autores extranjeros radicados en Chile: Copia de cédula de identidad para extranjeros vigente otorgada por el Servicio de Registro Civil e Identificación de Chile. • Comprobante del ISBN, dado por la Cámara Chilena del Libro. • Comprobante de depósito legal dado por la Biblioteca Nacional, de acuerdo con lo establecido en la Ley N°19.733. • Declaración jurada simple en que el postulante declare que el libro postulado es una primera edición, o si es un caso excepcional, explicar por qué se considera una edición nueva. • Guía de despacho o certificado simple firmado por el postulante, según corresponda, que certifique la entrega de ejemplares a la Secretaría. Dicho documento deberá ser entregado junto con los ejemplares de los libros postulados, de conformidad con lo indicado en el párrafo X de las presentes bases. • En el caso de obras derivadas tales como traducciones: autorización de uso o licencia de acuerdo con lo que prescriben los artículos 20 y siguientes de la Ley N° 17.336."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Evaluación de contenidos : Evalúa que la obra promueva la diversidad cultural y fomente la lectura plural, en relación con las necesidades e intereses de los usuarios de bibliotecas públicas. 45%. Evaluación de edición y formato : Evalúa la edición, diagramación, márgenes, tipografía, ortografía, citas, fuentes y bibliografías, según sea el caso, así como también que el diseño sea acorde al contenido y que el formato sea coherente a la finalidad y/o uso reiterado de la obra. En caso de contener imágenes, considera que éstas sean de calidad original.15%. Evaluación de pertinencia : Evalúa que la obra cumpla con los requerimientos propios de una biblioteca pública en cuanto a inclusión, buen formato, temas de interés cultural y educativo para la mayor parte de las personas que hacen uso de colecciones. 20%. Evaluación presupuestaria: Evalúa la coherencia del precio en relación con el contenido, edición y formato. 20%."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://www.fondosdecultura.cl/wp-content/uploads/2026/01/bases-adquisicion-libros-2025.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a: https://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/libros-autores/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "www.fondosdecultura.gob.cl",
+   "url": "https://www.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/wp-content/uploads/2026/01/bases-adquisicion-libros-2025.pdf",
+   "url": "https://www.fondosdecultura.cl/wp-content/uploads/2026/01/bases-adquisicion-libros-2025.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl/formulariosiac",
+   "url": "https://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

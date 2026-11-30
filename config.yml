@@ -1,0 +1,72 @@
+# =====================================================================
+#  CONFIGURACIÓN DEL RADAR DE FONDOS
+#  Puedes editar este archivo directamente en GitHub (ícono del lápiz).
+#  Reglas básicas del formato:
+#   - Respeta los espacios al inicio de cada línea (no uses tabulaciones).
+#   - Las listas empiezan con "- ".
+#   - Lo que va después de "#" es un comentario y el robot lo ignora.
+# =====================================================================
+
+# --- Territorio -------------------------------------------------------
+# Los fondos NACIONALES se incluyen siempre (todo Chile).
+# Los fondos REGIONALES solo se incluyen si son de estas regiones:
+regiones:
+  - Metropolitana
+# Los fondos COMUNALES / MUNICIPALES solo se incluyen si son de estas comunas:
+comunas:
+  - Providencia
+
+# --- Historial --------------------------------------------------------
+# Cuántos meses hacia atrás se muestran los fondos ya cerrados.
+# Sirven de referencia para saber cuándo suelen abrir otra vez.
+meses_historial: 18
+
+# --- Noticias ---------------------------------------------------------
+# Búsquedas en Google Noticias para detectar convocatorias que no están
+# en los portales oficiales. Cada línea es una búsqueda.
+busquedas_noticias:
+  - '"fondo concursable" ("juntas de vecinos" OR "organizaciones comunitarias") postulaciones'
+  - '"organizaciones sociales" fondo postulaciones abiertas'
+  - '"Gobierno de Santiago" fondo postulaciones organizaciones'
+  - '"Fondo Comunidad Activa"'
+  - 'site:providencia.cl (fondo OR subvención OR postulación OR convocatoria OR concurso)'
+  - '"Fondo Nacional de Seguridad Pública" postulación'
+# Solo noticias de los últimos N días.
+dias_noticias: 45
+
+# --- Páginas a vigilar ------------------------------------------------
+# El robot revisa estas páginas y avisa cuando su contenido cambia
+# (por ejemplo, cuando publican nuevas bases o fechas).
+paginas_vigiladas:
+  - nombre: Fondo Comunidad Activa (GORE RM)
+    url: https://comunidadactiva.gobiernosantiago.cl/
+    nivel: Regional
+  - nombre: Fondo Comunidad Activa – Documentos
+    url: https://comunidadactiva.gobiernosantiago.cl/documentos-2026/
+    nivel: Regional
+  - nombre: FONDEVE Providencia
+    url: https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html
+    nivel: Comunal
+  - nombre: ¿Cómo postulo al FONDEVE? (Providencia)
+    url: https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve
+    nivel: Comunal
+  - nombre: Dirección de Desarrollo Comunitario (Providencia)
+    url: https://providencia.cl/provi/site/artic/20191009/pags/20191009171113.html
+    nivel: Comunal
+
+# --- Sitios WordPress oficiales (noticias institucionales) -------------
+# El robot lee las publicaciones recientes de estos sitios y guarda las
+# que hablan de postulaciones, fondos o convocatorias.
+sitios_wordpress:
+  - nombre: Gobierno de Santiago (GORE RM)
+    url: https://www.gobiernosantiago.cl
+    nivel: Regional
+  - nombre: Fondo Comunidad Activa (GORE RM)
+    url: https://comunidadactiva.gobiernosantiago.cl
+    nivel: Regional
+
+# --- Inteligencia artificial (fase 2) ---------------------------------
+# Por ahora el robot funciona solo con reglas (gratis).
+# Más adelante se podrá activar IA para leer mejor cada fondo.
+ia:
+  activada: false

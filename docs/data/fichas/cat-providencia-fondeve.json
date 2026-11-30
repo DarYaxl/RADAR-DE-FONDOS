@@ -1,0 +1,58 @@
+{
+ "id": "cat-providencia-fondeve",
+ "origen": "catalogo",
+ "nombre": "Fondo de Desarrollo Vecinal (FONDEVE) Providencia",
+ "institucion": "Municipalidad de Providencia",
+ "nivel": "Comunal",
+ "regiones": [],
+ "categorias": [
+  "Ciudad, vivienda e Infraestructura"
+ ],
+ "estado": "recurrente",
+ "beneficiarios": "Comunidades de copropietarios / conjuntos habitacionales de Providencia",
+ "fecha_inicio": null,
+ "fecha_cierre": null,
+ "cronograma": [],
+ "monto_texto": "",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "Cofinancia obras de mejoramiento en conjuntos habitacionales (por ejemplo fachadas y ascensores) para recuperar infraestructura deteriorada y mejorar la seguridad. Ojo: en Providencia el FONDEVE está orientado a comunidades de edificios y copropiedades, no al financiamiento general de juntas de vecinos.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Comunidades de copropietarios / conjuntos habitacionales de Providencia"
+  },
+  {
+   "titulo": "Requisitos",
+   "texto": "Postulación en dos etapas: Etapa I de Admisibilidad y Etapa II de Postulación a Financiamiento. La postulación es digital en tramites.providencia.cl."
+  },
+  {
+   "titulo": "¿Cuándo abre?",
+   "texto": "Se asigna por zonas y tramos durante el año; revisar el calendario vigente en el sitio."
+  },
+  {
+   "titulo": "Contacto",
+   "texto": "SECPLA – Departamento de Habitabilidad: fondeve@providencia.cl · 22 654 3392 · 22 654 3832."
+  }
+ ],
+ "periodo_habitual": "Se asigna por zonas y tramos durante el año; revisar el calendario vigente en el sitio.",
+ "pertinencia": "posible",
+ "tipos_org": [
+  "territorial"
+ ],
+ "url": "https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "¿Cómo postulo al FONDEVE?",
+   "url": "https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve"
+  },
+  {
+   "texto": "Portal de trámites (postulación)",
+   "url": "https://tramites.providencia.cl/Portal"
+  }
+ ],
+ "ultimo_cambio_detectado": null,
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

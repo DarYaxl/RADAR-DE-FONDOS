@@ -1,0 +1,83 @@
+{
+ "id": "fg-cnr-cnr-foua",
+ "origen": "fondos.gob.cl",
+ "nombre": "FONDO CONCURSABLE PARA ORGANIZACIONES DE USUARIOS DE AGUAS",
+ "institucion": "Comisión Nacional Del Riego - CNR",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Agricultura y desarrollo rural"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Organizaciones",
+ "fecha_inicio": "2026-03-02",
+ "fecha_cierre": "2026-04-07",
+ "cronograma": [
+  {
+   "fecha": "2026-03-02",
+   "hito": "Publicación de bases"
+  },
+  {
+   "fecha": "2026-03-02",
+   "hito": "Inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-04-07",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Hasta $6.000.000",
+ "monto_min": 6000000,
+ "monto_max": 6000000,
+ "descripcion": "El Fondo Concursable para las Organizaciones de Usuarios de Agua (OUA), tiene como fin transferir recursos para financiar proyectos formulados por y para las organizaciones, con énfasis en aquellas compuestas, mayoritariamente, por pequeños productores, para que fortalezcan su capacidad de gestión.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Podrán participar las organizaciones en las siguientes condiciones legales:\na) Aquellas OUA que estén registradas en el Catastro Público de Aguas de la DGA.\nb) Aquellas OUA que se encuentren inscritas en el CBR.\nc) Aquellas OUA que estén registradas en la DGA e inscritas en el Conservador de Bienes Raíces (CBR).\nd) Comunidades Indígenas inscritas en la CONADI.\ne) Comunidades agrícolas.\nf) Cooperativas de riego."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "El fondo entrega recursos para:\n- Adquisición de activos no financieros para las organizaciones de usuarios de aguas."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Cada organización podrá postular solamente un proyecto al presente concurso. Los postulantes que resulten adjudicatarios no podrán participar en concursos futuros del Fondo, por un periodo de a lo menos 2 (dos) años. En caso de tratarse de proyectos adjudicados con el saldo no asignado quedarán exentos de dicha restricción, siempre que el monto adjudicado sea igual o inferior al 50% del costo total del proyecto. Se aceptarán postulaciones de proyectos que hayan sido adjudicados por saldo no asignado en versiones anteriores de este concurso siempre que cumplan con esta condición.\nLa postulación será a través de la Plataforma Portal Único de Fondos Concursables del Estado de Chile ( http://fondos.gob.cl ). El representante legal de la organización o mandatario especialmente designado por la organización deberá ingresar el proyecto a través de esta plataforma, para lo que deberá contar con Clave Única, la que se puede obtener en la siguiente dirección https://claveunica.gob.cl/\nLas organizaciones que desean postular deberán tener rut o e-rut otorgado por el Servicio de Impuestos Internos (SII)\nTodos los proyectos deben estar ejecutados al 15 de diciembre del 2026 . En caso de quedar saldos sin rendir, deberán ser restituidos a la CNR."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "El Fondo Nacional para Organizaciones de usuarios de aguas (FOUA) es un instrumento de apoyo a las OUA para que fortalezcan su capacidad de gestión o solucionen problemas asociados a escasez hídrica relativos al riego.\nLa organización identifica una necesidad o problema y los medios que requiere para resolverla, y propone un proyecto para adquirir activos o contratar asesorías. Pueden postular proyectos de hasta máximo 6 millones de pesos\nPueden postular:\n• Organizaciones de usuarios de aguas constituidas inscritas en registro de organizaciones de DGA o en CBR (Juntas de vigilancia, Asociaciones de canalistas, Comunidades de aguas y Comunidades de drenaje)\n• Comunidades y Asociaciones indígenas inscritas en Conadi\n• Comunidades agrícolas\n• Cooperativa de riego"
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Antecedentes legales. Ver punto 2.4.1 bases.\n• Acta simple de asamblea ordinaria, extraordinaria o de directorio\n• Acreditar objeto social de la organización como distribución de aguas para riego o el mantenimiento de infraestructura para riego, mediante copia de los estatutos, acta de constitución, tenencia de derechos de aprovechamiento de aguas o mediante una declaración jurada del representante legal.\n• Fotocopia del RUT de la organización\n• Certificado de vigencia otorgado por organismo competente que acredite 2 años de antigüedad de la personalidad jurídica\n• Certificado que acredite que la organización ha cumplido con las obligaciones de rendir cuenta respecto de cualquier proyecto FOUA financiado por la CNR, si correspondiere. Este certificado debe ser solicitado al correo foua@cnr.gob.cl previo a la postulación del proyecto.\n• Comunidades indígenas: certificado de CONADI que acrediten que se encuentran inscritas y vigentes de acuerdo Ley N°19.253.\n• Comunidades agrícolas: certificado emitido por Bienes Nacionales que acredite la vigencia de la comunidad, copia de la inscripción de la comunidad agrícola en el CBR y - copia de la inscripción de los derechos de aprovechamiento de aguas con certificado de vigencia a nombre de la comunidad.\n• Cédula de identidad de el o los representantes legales de la organización.\n• Copia de la inscripción de la OUA en el Conservador de Bienes Raíces y/o Registro Público de Organizaciones de Usuarios de Agua de la DGA.\n• Declaración jurada en formulario de postulación electrónico\nAntecedentes técnicos ver punto 2.4.2 bases\n• Ficha del proyecto incluida en formulario de postulación.\n• Cotización por cada activo\n• C ertificado dominio, contrato arriendo o comodato que demuestre lugar para almacenar y proteger activos\n• Licencia clase C en caso de postular motocicletas."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Ver punto 3.5 de bases . Los proyectos serán evaluados por una Comisión Evaluadora compuesta de al menos tres funcionarios públicos, internos o externos a la institución, y/o expertos de origen externo, según los criterios establecidos en las presentes bases, considerando todos los antecedentes exigidos y estableciendo el puntaje que se le asigna a cada proyecto y su correspondiente orden de prelación.\nSe evaluará:\na) coherencia objetivo con objetivos de FOUA, 30 puntos\nb) Impacto esperado, 20 puntos.\nc) Presupuesto, 30 puntos\nd) Composición de usuarios de la organización. 10 puntos\ne) Nivel de participación en Ley 18.450, 10 puntos"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las Bases y toda la información del Fondo puede ser encontrada en: https://www.cnr.gob.cl/foua2026/"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Los postulantes podrán formular consultas o solicitar aclaraciones respecto de las bases. Éstas podrán enviarse al correo electrónico foua@cnr.gob.cl hasta el 13 de Marzo . No serán admitidas consultas o solicitudes de aclaraciones formuladas fuera de plazo y/o por un conducto diferente al señalado"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/cnr/cnr-foua/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://claveunica.gob.cl/",
+   "url": "https://claveunica.gob.cl/"
+  },
+  {
+   "texto": "https://www.cnr.gob.cl/foua2026/",
+   "url": "https://www.cnr.gob.cl/foua2026/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

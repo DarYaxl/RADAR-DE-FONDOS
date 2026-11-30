@@ -1,0 +1,83 @@
+{
+ "id": "fg-detalle-linkficha-fpes-2026",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo de Promoción de Entornos Saludables",
+ "institucion": "Subsecretaría de Servicios Sociales",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Deporte, salud y vida sana"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-07-23",
+ "fecha_cierre": "2026-08-10",
+ "cronograma": [
+  {
+   "fecha": "2026-07-23",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-08-10",
+   "hito": "Fecha de cierre de postulaciones"
+  },
+  {
+   "fecha": "2026-09-10",
+   "hito": "Entrega de Resultados"
+  }
+ ],
+ "monto_texto": "20.000.000",
+ "monto_min": 20000000,
+ "monto_max": 20000000,
+ "descripcion": "El Fondo de Promoción de Entornos Saludables es un fondo concursable con el fin de aumentar la oferta de entornos saludables habilitados por organizaciones para las comunidades escolares y barrios, a través de iniciativas que permitan prevenir factores y conductas de riesgo asociadas a enfermedades, así como también, la promoción de una alimentación saludable y la actividad física en la población.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Podrán postular a este concurso las fundaciones, corporaciones y asociaciones, como entidades privadas sin fines de lucro que tengan una existencia mínima de dos años. Entre las corporaciones, se incluyen las educacionales y municipales, y dentro de las asociaciones, a las asociaciones y comunidades indígenas reguladas por la ley N°19.253. Asimismo, podrán postular los Servicios Locales de Educación Pública (SLEP)."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Línea de acción “Educación en promoción de hábitos y habilitación de entornos saludables” posee dos componentes:\n1) Educación en promoción de hábitos y estilos de vida saludables y\n2) Habilitación de entornos saludables. Ambos componentes a ser financiados con el monto único de $20.000.000."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "El proceso de postulación al concurso (que comprende la formulación técnica del proyecto y la presentación de la documentación) se realizará a través de la plataforma SIGEC del Ministerio de Desarrollo Social y Familia, en el sitio web: https://ssomdsf.ministeriodesarrollosocial.gob.cl/ . Los postulantes deberán acceder con Clave Única."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Ser una de las instituciones habilitadas para postular. Presentar propuesta de proyecto y documentación solicitada. No estar sujeto a inhabilidades comprendidas en las bases del concurso."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Para postular al concurso, se deberá presentar la siguiente documentación:\na) Formulario de Postulación del Proyecto\nb) Certificado de Directorio de Persona Jurídica Sin Fines de Lucro\nc) Copia simple del acta de constitución o estatutos de la institución\nd) Declaración Jurada Simple\ne) Fotocopia simple del RUT de la institución.\nf) Fotocopia simple de la cédula de identidad del representante legal\ng) Carta(s) de apoyo a la postulación de la institución\nh) Declaración de experiencias autogestionadas\ni) Carta de compromiso de beneficiarios"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Los criterios de evaluación serán los siguientes:\n1. Pertinencia\n2. Coherencia\n3. Consistencia\n4. Presupuesto\n5. Cohesión social\n6. Sostenibilidad del proyecto\n7. Experiencia institucional\n8. Enfoque de género e interseccional\n9. Enfoque de inclusión y equidad\n10. Enfoque de envejecimiento activo"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las bases del concurso se pueden encontrar en el siguiente enlace: https://eligevivirsano.gob.cl/ , sección \"Fondos Concursables\"."
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Las reclamaciones relacionadas con la admisibilidad y los resultados, así como cualquier consulta sobre el fondo, deberán realizarse mediante el siguiente canal de atención:\nfondoevs@desarrollosocial.cl ."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/detalle/?LinkFicha=fpes_2026",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://ssomdsf.ministeriodesarrollosocial.gob.cl/",
+   "url": "https://ssomdsf.ministeriodesarrollosocial.gob.cl/"
+  },
+  {
+   "texto": "https://eligevivirsano.gob.cl/",
+   "url": "https://eligevivirsano.gob.cl/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

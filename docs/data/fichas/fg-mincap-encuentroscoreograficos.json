@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-encuentroscoreograficos",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo de las Artes Escénicas: Convocatoria XI Encuentros Coreográficos Nacionales",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Natural",
+ "fecha_inicio": "2025-08-08",
+ "fecha_cierre": "2025-09-08",
+ "cronograma": [
+  {
+   "fecha": "2025-08-08",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2025-09-08",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "$4.000.000",
+ "monto_min": 4000000,
+ "monto_max": 4000000,
+ "descripcion": "La presente convocatoria tiene por objetivo promover, visibilizar y reconocer la creación coreográfica nacional, a través de la selección de cinco (5) proyectos de obras coreográficas inéditas presentadas por coreógrafos y/o coreógrafas, los cuales serán premiados con un monto único de $4.000.000.- cada uno.\r\nLos proyectos de creación presentados pueden contemplar de 1 a 3 coreógrafos y/o coreógrafas como número máximo de integrantes.\r\nEl programa tiene los siguientes objetivos específicos:\r\nContribuir a la creación y desarrollo de nuevas obras coreográficas nacionales.\r\nFomentar la experimentación de nuevos lenguajes y procedimientos coreográficos.\r\nVisibilizar y poner en valor la creación coreográfica.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Persona Natural Personas Naturales: De nacionalidad chilena o extranjera con cédula de identidad otorgada por el Servicio de Registro Civil e Identificación de Chile, que sean menores o mayores de 18 años. El postulante debe ser el coreógrafo."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: $4.000.000 Si la postulación resulta seleccionada, el postulante obtendrá por concepto de premio la suma de $4.000.000.- En el caso que la postulación esté integrada por dos o más coreógrafos, el monto del premio recibido será dividido en partes iguales."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "• Inscribirse el postulante junto a todos los integrantes del equipo de trabajo, en caso que éste exista, en “Perfil Cultura”, plataforma de registro habilitada en https://www.fondosdecultura.cl/\n• Se debe requerir una clave en el sitio web indicado y completar todos los campos obligatorios.\n• Seleccionar la convocatoria elegida.\n• Completar el FUP de acuerdo a las condiciones y requisitos dispuestos en el mismo y en las presentes bases, lo que incluye adjuntar los documentos requeridos en estas bases.\n• Validar y enviar la postulación través de la plataforma digital dispuesta en la página web https://www.fondosdecultura.cl/"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• El Fondo elegido debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases técnicas.\n• Cumplir con el tipo de persona que puede postular.\n• Postulante o alguna de las personas que forma parte de la postulación, no esté(n) afectas a alguna situación de incompatibilidad.\n• El postulante no se encuentre en el registro nacional de deudores de pensiones de alimentos creado por la ley N° 21.389.\n• La postulación debe cumplir con las condiciones de duración dispuestas en las bases.\n• Se haya acompañado o llenado completamente el FUP.\n• Adjuntar, en caso de corresponder, los antecedentes individualizados como “documentos mínimos de postulación”, indicados en el Anexo N° 2 de las presentes bases.\n• Postulación enviada dentro de plazo.\n• Si se postuló materialmente se debe haber dado cumplimiento a lo establecido en las bases.\n• Si la postulación no se ajusta a los requisitos mínimos, será declarada fuera de bases a través del respectivo acto administrativo."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "• Copia simple de la cédula nacional de identidad del postulante\n• Autorización de derechos de autor (si corresponde)\n• Carta de consentimiento de\n• Comunidad Indígena (si corresponde)\n• Video de Postulación\n• Dossier Creativo"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Concordancia de la propuesta con el concurso. 5% Fundamentación. 15% Objetivos. 10% Currículo. 20% Oportunidad de desarrollo de los agentes involucrados. 10% Valoración Técnica. 40% Revisar dimensiones, indicadores y detalles del proceso en bases de la convocatoria."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://www.fondosdecultura.cl/wp-content/uploads/2025/08/BASE-ENCUENTROS-COREOGRAFICOS-2025.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a: https://siac.cultura.gob.cl"
+  }
+ ],
+ "pertinencia": "otra",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/encuentroscoreograficos/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.fondosdecultura.cl/",
+   "url": "https://www.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/wp-content/uploads/2025/08/BASE-ENCUENTROS-COREOGRAFICOS-2025.pdf",
+   "url": "https://www.fondosdecultura.cl/wp-content/uploads/2025/08/BASE-ENCUENTROS-COREOGRAFICOS-2025.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl",
+   "url": "https://siac.cultura.gob.cl/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

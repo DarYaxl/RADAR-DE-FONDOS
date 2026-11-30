@@ -1,0 +1,77 @@
+{
+ "id": "fg-mincap-csea-chile-2026",
+ "origen": "fondos.gob.cl",
+ "nombre": "Convocatoria Sello de Excelencia a la Artesanía Chile 2026",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Natural",
+ "fecha_inicio": "2026-06-10",
+ "fecha_cierre": "2026-07-10",
+ "cronograma": [
+  {
+   "fecha": "2026-06-10",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-07-10",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Hasta $1.000.000",
+ "monto_min": 1000000,
+ "monto_max": 1000000,
+ "descripcion": "Como parte de las acciones enfocadas a identificar y posicionar el sector artesanal en los territorios que comprenden Chile, el Comité Nacional de Artesanía —integrado por el Ministerio de las Culturas, las Artes y el Patrimonio, a través de su Área de Artesanía, y la Escuela de Diseño de la Pontificia Universidad Católica de Chile, a través de su Programa de Artesanía—, con el patrocinio del Consejo Mundial de Artesanía (WCC) y la Oficina UNESCO Santiago, invita a artesanos/as de todo el país a postular al Sello de Excelencia a la Artesanía Chile 2026.\r\nEste reconocimiento distingue obras que destacan por su innovación de excelencia, basada en criterios de autenticidad, con el objeto de ampliar y mejorar el desarrollo de la actividad artesanal, incentivar la creatividad y promover las obras y sus autores a nivel nacional e internacional.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Persona Natural Solo podrán postular a esta convocatoria personas naturales de nacionalidad chilena o extranjera con cédula de identidad otorgada por el Servicio de Registro Civil e Identificación de Chile, que sean mayores de 18 años y que estén registradas en el Registro Chile Artesanía. Se podrá postular como artesano individual o en coautoría con otro artesano o artesanos registrados o con diseñadores o especialistas (en cuyo caso no se exigirá el registro). En este caso, se deberá acompañar a la postulación una declaración jurada simple solicitada en el Anexo N°4 de las presentes bases."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: Hasta $1.000.000 Las obras ganadoras recibirán un premio en dinero de $1.000.000 (un millón de pesos chilenos) entregado directamente a su autor/ra, junto a un certificado de promoción oficial que avala su calidad y autenticidad. Cada pieza pasará a integrar la Colección Sello de Excelencia resguardada en el Museo Arte Popular Americano Tomás Lago de la Universidad de Chile, donde será exhibida, y podrá ser utilizada por el Comité con fines educativos y de difusión."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Modalidad de postulación: Online EN OTRA PLATAFORMA La convocatoria se desarrollará en dos etapas. En la primera, la postulación será en línea a través de la plataforma disponible en postulacionselloexcelencia.cultura.gob.cl, donde deberá completarse el Formulario Único de Postulación hasta el 10 de julio a las 17:00 horas (hora de Chile Continental), y posteriormente se deberá realizar el envío físico de las obras a las oficinas del Programa de Artesanía UC, en la dirección señalada en las bases."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• La convocatoria elegida debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases.\n• Cumplir con el tipo de persona que puede postular.\n• Cumplir con los requisitos y características establecidas por bases para cada pieza.\n• Postulante o alguna de las personas que forma parte de la postulación, no esté(n) afectos a alguna situación de incompatibilidad.\n• Se haya acompañado o llenado completamente el FUP.\n• Adjuntar, en caso de corresponder, los antecedentes individualizados como “documentos mínimos de postulación”, indicados en el Anexo N°2 de las presentes bases.\n• El postulante no se encuentre en el registro nacional de deudores de pensiones de alimentos creado por la ley N°21.389.\n• Postulación enviada dentro de plazo.\n• Si la postulación no se ajusta a los requisitos mínimos, será declarada inadmisible a través del respectivo acto administrativo."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Documentos mínimos de postulación: Estos documentos resguardan aspectos mínimos de cada uno de los proyectos postulados, por lo que se deberán presentar únicamente en la etapa de postulación. Son de carácter taxativo, por lo que en caso de faltar cualquiera de ellos, la postulación será declarada inadmisible. Fotografías de los principales pasos del proceso productivo y de la obra. Cédula nacional de identidad o copia del pasaporte del postulante. Declaración jurada simple de los coautores."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "• Excelencia\n• Autenticidad\n• Innovación\n• Ecológico\n• Comercializable"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Diponibles en: https://selloexcelencia.cultura.gob.cl/wp-content/uploads/2026/06/base-sello-excelencia-2026.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a:\nartesania@cultura.gob.cl"
+  }
+ ],
+ "pertinencia": "otra",
+ "tipos_org": [
+  "funcional"
+ ],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/csea_chile-2026/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://selloexcelencia.cultura.gob.cl/wp-content/uploads/2026/06/base-sello-excelencia-2026.pdf",
+   "url": "https://selloexcelencia.cultura.gob.cl/wp-content/uploads/2026/06/base-sello-excelencia-2026.pdf"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

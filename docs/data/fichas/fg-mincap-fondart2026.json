@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-fondart2026",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondart Nacional: Línea de Circulación Nacional e Internacional Fondart Nacional 2026 – 3° periodo",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Personas Naturales y Jurídicas",
+ "fecha_inicio": "2026-05-05",
+ "fecha_cierre": "2026-06-04",
+ "cronograma": [
+  {
+   "fecha": "2026-05-05",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-06-04",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "$18.000.000",
+ "monto_min": 18000000,
+ "monto_max": 18000000,
+ "descripcion": "Esta línea tiene por objetivo el financiamiento total o parcial para proyectos de circulación presencial en calidad de invitado para la exhibición de obras (muestras o exposiciones) y/o contenidos (charla o ponencia) ya producidos, y/o para participar en procesos de exploración cuyo objeto sea el intercambio de conocimientos, tales como: Asistencia a residencias artísticas, laboratorios experimentales, programas de observación artística (para el caso de diseño), o mentorías (para el caso de artesanía).\r\nPodrán postular proyectos que tengan fecha de inicio de actividades desde el día 1 de septiembre al 31 de diciembre de 2026.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "• Personas Naturales: De nacionalidad chilena o extranjera con cédula de identidad otorgada por el Servicio de Registro Civil e Identificación de Chile, que sean mayores de 18 años.\n• Personas Jurídicas: Chilenas de derecho público o privado, con o sin fines de lucro. Quedan expresamente excluidas las sociedades de hecho. En el caso de las personas jurídicas privadas, su objeto social o fines que establecen los estatutos o el acta de su constitución deben ser pertinentes con las actividades que forman parte del proyecto que está postulando dicha entidad.\n• Grupo C. (Instancias internacionales estratégicas para Artes de la visualidad, o Artesanía, o Arquitectura, o Diseño)\n• Personas Naturales: De nacionalidad chilena o extranjera con cédula de identidad otorgada por el Servicio de Registro Civil e Identificación de Chile, que sean mayores de 18 años."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: $18.000.000 Monto máximo a solicitar 18.000.000."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "• Inscribirse el postulante junto a todos los integrantes del equipo de trabajo, en caso que éste exista, en “Perfil Cultura”, plataforma de registro habilitada en www.fondosdecultura.gob.cl .\n• Se debe requerir una clave en el sitio web indicado y completar todos los campos obligatorios.\n• Seleccionar la convocatoria elegida.\n• Completar el FUP de acuerdo a las condiciones y requisitos dispuestos en el mismo y en las presentes bases, lo que incluye adjuntar los documentos requeridos en estas bases.\n• Validar y enviar la postulación través de la plataforma digital dispuesta en la página web www.fondosdecultura.gob.cl ."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• El Fondo elegido debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases.\n• Cumplir con el tipo de persona que puede postular.\n• Que el postulante o alguna de las personas que forma parte de la postulación, no esté(n) afectos a alguna situación de incompatibilidad.\n• El proyecto debe cumplir con las condiciones de duración dispuestas en las bases.\n• Que se haya acompañado o llenado completamente el FUP.\n• Adjuntar, en caso de corresponder, los antecedentes individualizados como “documentos mínimos de postulación”, indicados en el Anexo N° 2 de las presentes bases.\n• Postulación enviada dentro de plazo.\n• Si se postuló materialmente se debe haber dado cumplimiento a lo establecido en las bases."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "• Autorización de derechos de autor (si corresponde)\n• Individualización de directores, administradores, representantes, constituyentes, accionistas y/o socios titulares, según sea el caso (si corresponde)\n• Cartas de compromiso de los integrantes del “equipo de trabajo” (si corresponde)\n• Carta de consentimiento de Comunidad Indígena (si corresponde)\n• Estatutos o acta de constitución en caso que el responsable sea una persona jurídica privada\n• Permiso para uso de espacio público en Chile (si corresponde)\n• Documento para acreditar que el responsable o el respectivo integrante del equipo de trabajo es padre, madre o cuidador de hijos y niños menores de 14 años a la fecha de postulación o menores de edad que requieran cuidados especiales acreditados, para los cuales se requiera contratar servicios de cuidado, por días o por horas, durante el período que se extienda la circulación (si corresponde)\n• Documento de invitación o aceptación para la instancia de circulación de la obra, obras o contenidos.\n• Portafolio o book\n• Registro de la obra u obras artísticas o piezas a circular y/o del contenido teórico a ser expuesto.\n• Acreditación de manejo de idioma o constancia de traducción (si corresponde)."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "• Viabilidad de la postulación 60%.\n• Currículo 10%.\n• Impacto potencial 30%.\n• Viabilidad de la postulación 60%.\n• Currículo 10%.\n• Impacto potencial 30%."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en:\nhttps://www.fondosdecultura.cl/wp-content/uploads/2025/11/circulacion-fondart-2026.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a:\nhttps://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/fondart2026/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "www.fondosdecultura.gob.cl",
+   "url": "https://www.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/wp-content/uploads/2025/11/circulacion-fondart-2026.pdf",
+   "url": "https://www.fondosdecultura.cl/wp-content/uploads/2025/11/circulacion-fondart-2026.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl/formulariosiac",
+   "url": "https://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-titereymarioneta",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo de las Artes Escénicas: Encuentro de prácticas creativas disciplinares del títere y la marioneta 2025",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Natural",
+ "fecha_inicio": "2025-08-11",
+ "fecha_cierre": "2025-09-16",
+ "cronograma": [
+  {
+   "fecha": "2025-08-11",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2025-09-16",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Beneficios",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "El Ministerio de las Culturas, las Artes y el Patrimonio, a través de la Secretaría Ejecutiva de Artes Escénicas, invita a participar en la convocatoria Encuentro de prácticas creativas disciplinares del títere y la marioneta, fortalecer las capacidades creativas y contribuir a la profesionalización de la disciplina del títere y la marioneta, mediante la entrega de herramientas teóricas y prácticas en las áreas de dramaturgia, diseño escénico y dirección.\r\nEl encuentro se llevará a cabo el mes de noviembre de 2025 y consistirá en el desarrollo de talleres presenciales impartidos por profesionales de destacada trayectoria en la disciplina del títere y la marioneta.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Persona Natural Personas Naturales: De nacionalidad chilena o extranjera con cédula de identidad otorgada por el Servicio de Registro Civil e Identificación de Chile, que sean mayores de 18 años, y que cuenten con una trayectoria mínima de al menos cinco años en la disciplina del títere y la marioneta, en calidad de creadores, intérpretes y/o directores."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: Beneficios Beneficios que entrega la convocatoria Esta convocatoria contempla el financiamiento de gastos de traslado, alojamiento y alimentación durante la realización del encuentro a realizarse durante 4 días en el mes de octubre del año en curso. En la presente convocatoria no se transferirán recursos, ya que desde el Ministerio se organizará y financiará parcialmente el encuentro, encontrándose comprendidos los gastos de traslado, alojamiento y alimentación de los beneficiados."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "• Inscribirse el postulante junto a todos los integrantes del equipo de trabajo, en caso que éste exista, en “Perfil Cultura”, plataforma de registro habilitada en https://www.fondosdecultura.cl/\n• Se debe requerir una clave en el sitio web indicado y completar todos los campos obligatorios.\n• Seleccionar la convocatoria elegida.\n• Completar el FUP de acuerdo a las condiciones y requisitos dispuestos en el mismo y en las presentes bases, lo que incluye adjuntar los documentos requeridos en estas bases.\n• Validar y enviar la postulación través de la plataforma digital dispuesta en la página web https://www.fondosdecultura.cl/"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• El Fondo elegido debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases técnicas.\n• Cumplir con el tipo de persona que puede postular.\n• Postulante no esté(n) afectos a alguna situación de incompatibilidad.\n• Se haya acompañado o llenado completamente el FUP.\n• Adjuntar, en caso de corresponder, los antecedentes individualizados como “documentos mínimos de postulación”, indicados en el Anexo N° 2 de las presentes bases.\n• Postulación enviada dentro de plazo.\n• Si se postuló materialmente se debe haber dado cumplimiento a lo establecido en las bases."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Documentos mínimos de postulación Estos documentos resguardan aspectos mínimos de cada uno de las postulaciones postulados, por lo que se deberán presentar únicamente en la etapa de postulación. Son de carácter taxativo, por lo que en caso de faltar cualquiera de ellos, la postulación será declarada fuera de convocatoria. - Portafolio de trabajos realizados anteriores Documentos necesarios para la evaluación Estos documentos son indispensables para la correcta ejecución de las actividades la postulación, considerando su contenido, la naturaleza de la convocatoria y los criterios de evaluación y selección señalados en las presentes bases, por lo que deberán ser presentados únicamente en la etapa de postulación. Si no se presentan afectará la evaluación la postulación. - Carta de interés - Proyección de la participación en el fortalecimiento de la práctica artística"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Concordancia de la propuesta con el concurso. 5% Currículo. 30% Propósitos de participación. 30% Oportunidad de desarrollo de los agentes involucrados. 35% Revisar dimensiones, indicadores y detalles del proceso en bases de la convocatoria."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://www.fondosdecultura.cl/wp-content/uploads/2025/08/bases-encuentro-titere-marioneta-2025.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a: https://siac.cultura.gob.cl"
+  }
+ ],
+ "pertinencia": "otra",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/titereymarioneta/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.fondosdecultura.cl/",
+   "url": "https://www.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/wp-content/uploads/2025/08/bases-encuentro-titere-marioneta-2025.pdf",
+   "url": "https://www.fondosdecultura.cl/wp-content/uploads/2025/08/bases-encuentro-titere-marioneta-2025.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl",
+   "url": "https://siac.cultura.gob.cl/"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

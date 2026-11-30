@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-fa-empresaaudiovisual",
+ "origen": "fondos.gob.cl",
+ "nombre": "FONDO AUDIOVISUAL: FORTALECIMIENTO DE LA EMPRESA AUDIOVISUAL 2025",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2025-05-23",
+ "fecha_cierre": "2025-06-23",
+ "cronograma": [
+  {
+   "fecha": "2025-05-23",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2025-06-23",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "$25.000.000",
+ "monto_min": 25000000,
+ "monto_max": 25000000,
+ "descripcion": "Esta convocatoria tiene por objetivo fortalecer de manera parcial el crecimiento y competitividad de las empresas a través de dos componentes: El desarrollo y sostenibilidad empresarial, y el desarrollo de una cartera audiovisual de productos, servicios y/o portafolio que busque potenciar a nivel nacional y/o internacional a producciones nacionales o servicios que la empresa desarrolle.\r\n\r\nEl monto máximo por proyecto se divide en al menos un 60% a actividades relacionadas a fortalecer la empresa y hasta un 40% a fortalecer el portafolio.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Personas Jurídicas: Chilenas de derecho público o privado, con o sin fines de lucro. Quedan expresamente excluidas las sociedades de hecho. En el caso de las personas jurídicas privadas, su objeto social o fines que establecen los estatutos o el acta de su constitución deben ser pertinentes con las actividades que forman parte del proyecto que está postulando dicha entidad."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Monto máximo por proyecto para ambas modalidades."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Recomendamos postular digitalmente a través de la página web www.fondosdecultura.gob.cl (https://www.fondosdecultura.cl/) y de la forma que se indica a continuación: Inscribirse el postulante junto a todos los integrantes del equipo de trabajo, en caso que éste exista, en “Perfil Cultura”, plataforma de registro habilitada en www.fondosdecultura.gob.cl (https://www.fondosdecultura.cl/) . Se debe requerir una clave en el sitio web indicado y completar todos los campos obligatorios. Seleccionar la convocatoria elegida. Completar el FUP de acuerdo a las condiciones y requisitos dispuestos en el mismo y en las presentes bases, lo que incluye adjuntar los documentos requeridos en estas bases. Validar y enviar la postulación través de la plataforma digital dispuesta en la página web www.fondosdecultura.gob.cl (https://www.fondosdecultura.cl/) ."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• El Fondo elegido debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases técnicas.\n• Cumplir con el tipo de persona que puede postular.\n• Postulante o alguna de las personas que forma parte de la postulación, no esté(n) afectos a alguna situación de incompatibilidad.\n• El proyecto debe cumplir con las condiciones de duración dispuestas en las bases.\n• Se haya acompañado o llenado completamente el FUP.\n• Adjuntar, en caso de corresponder, los antecedentes individualizados como “documentos mínimos de postulación”, indicados en el Anexo N° 2 de las presentes bases.\n• Postulación enviada dentro de plazo.\n• Si se postuló materialmente se debe haber dado cumplimiento a lo establecido en las bases.\n• Si la postulación no se ajusta a los requisitos mínimos, será declarada fuera de bases a través del respectivo acto administrativo."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Documentos mínimos de postulación : Estos documentos resguardan aspectos mínimos de cada uno de los proyectos postulados, por lo que se deberán presentar únicamente en la etapa de postulación. Son de carácter taxativo, por lo que en caso de faltar cualquiera de ellos, la postulación será declarada fuera de convocatoria. Autorización de derechos de autor (si corresponde) Individualización de directores, administradores, representantes, constituyentes, accionistas y/o socios titulares, según sea el caso (si corresponde) Certificado de residencia Cartas de compromiso de los integrantes del “equipo de trabajo” (si corresponde) Carta de consentimiento de Comunidad Indígena (si corresponde) Estatutos o acta de constitución vigentes en caso que sea una persona jurídica privada Carta de compromiso de cofinanciamiento obligatorio\nDocumentos necesarios para la evaluación : Estos documentos son indispensables para la correcta ejecución de las actividades del proyecto, considerando su contenido, la naturaleza de la convocatoria y los criterios de evaluación y selección señalados en las presentes bases, por lo que deberán ser presentados únicamente en la etapa de postulación. Si no se presentan afectará la evaluación del proyecto. Cotizaciones (si corresponde) Organigrama y portafolio de la empresa Resumen ejecutivo de la empresa"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Concordancia de la Postulación: Evalúa la viabilidad técnica del proyecto, tomando en cuenta la coherencia interna de sus tiempos y actividades, la adecuación, suficiencia y pertinencia de la solicitud financiera, así como la pertinencia del proyecto a la modalidad elegida. 40%. Currículo: Evalúa las competencias y/o experiencia demostrada por el responsable y/o el equipo de trabajo, en relación a las actividades a desarrollar. 10%. Propuesta empresarial: Evalúa los atributos de la propuesta en virtud de los antecedentes presentados y la pertinencia de los elementos detallados en el FUP. 50%. Revisar dimensiones e indicadores de cada criterio y más detalles del proceso en bases de concurso."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://www.fondosdecultura.cl/wp-content/uploads/2025/05/ffa-empresas-2025.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a: https://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/fa-empresaaudiovisual/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "www.fondosdecultura.gob.cl",
+   "url": "https://www.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/wp-content/uploads/2025/05/ffa-empresas-2025.pdf",
+   "url": "https://www.fondosdecultura.cl/wp-content/uploads/2025/05/ffa-empresas-2025.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl/formulariosiac",
+   "url": "https://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

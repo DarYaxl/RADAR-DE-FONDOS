@@ -1,0 +1,60 @@
+{
+ "id": "cat-providencia-subvencion-municipal",
+ "origen": "catalogo",
+ "nombre": "Subvención Municipal de Providencia",
+ "institucion": "Municipalidad de Providencia",
+ "nivel": "Comunal",
+ "regiones": [],
+ "categorias": [
+  "Participación Ciudadana",
+  "Inclusión y desarrollo social"
+ ],
+ "estado": "recurrente",
+ "beneficiarios": "Personas jurídicas sin fines de lucro, incluidas organizaciones territoriales y funcionales (Ley 19.418)",
+ "fecha_inicio": null,
+ "fecha_cierre": null,
+ "cronograma": [],
+ "monto_texto": "",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "Aporte municipal a organizaciones sin fines de lucro que desarrollan actividades de interés para la comuna. Se rige por la Ordenanza sobre Subvenciones Municipales de Providencia. La evaluación social la realiza el Departamento de Organizaciones Comunitarias de la Dirección de Desarrollo Comunitario (DIDECO).",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Personas jurídicas sin fines de lucro, incluidas organizaciones territoriales y funcionales (Ley 19.418)"
+  },
+  {
+   "titulo": "Requisitos",
+   "texto": "No tener rendiciones de cuentas pendientes de años anteriores por fondos de la Municipalidad de Providencia. Estar inscrita en el Registro de Colaboradores del Estado (Ley 19.862). Confirmar siempre las bases vigentes con DIDECO."
+  },
+  {
+   "titulo": "¿Cuándo abre?",
+   "texto": "La ficha de solicitud se publica a comienzos de julio para financiar el año siguiente (la ficha 2026 se publicó en julio de 2025 y la ficha 2027 en julio de 2026)."
+  },
+  {
+   "titulo": "Contacto",
+   "texto": "DIDECO Providencia: consultas.dideco@providencia.cl · teléfono 2 2654 3940 · Ladislao Errázuriz 2057."
+  }
+ ],
+ "periodo_habitual": "La ficha de solicitud se publica a comienzos de julio para financiar el año siguiente (la ficha 2026 se publicó en julio de 2025 y la ficha 2027 en julio de 2026).",
+ "pertinencia": "comunitaria",
+ "tipos_org": [
+  "territorial",
+  "funcional"
+ ],
+ "url": "https://providencia.cl/provi/site/artic/20191009/pags/20191009171113.html",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "Ficha de solicitud de subvención año 2027",
+   "url": "https://www.providencia.cl/provi/site/docs/20260707/20260707095544/ficha_de_postulacion___variables.docx"
+  },
+  {
+   "texto": "Reglamento de subvenciones",
+   "url": "https://biblioteca.providencia.cl/provi/site/docs/20230420/20230420161824/reglamento_subvenciones_providencia.pdf"
+  }
+ ],
+ "ultimo_cambio_detectado": null,
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

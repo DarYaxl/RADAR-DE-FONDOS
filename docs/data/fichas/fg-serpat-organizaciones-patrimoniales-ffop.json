@@ -1,0 +1,79 @@
+{
+ "id": "fg-serpat-organizaciones-patrimoniales-ffop",
+ "origen": "fondos.gob.cl",
+ "nombre": "FONDO DE FORTALECIMIENTO DE ORGANIZACIONES PATRIMONIALES (FFOP) 2026",
+ "institucion": "Servicio Nacional del Patrimonio Cultural - SERPAT",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Patrimonio y memoria"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Organizaciones",
+ "fecha_inicio": "2026-01-23",
+ "fecha_cierre": "2026-03-06",
+ "cronograma": [
+  {
+   "fecha": "2026-01-23",
+   "hito": "Inicio de Postulaciones"
+  },
+  {
+   "fecha": "2026-03-06",
+   "hito": "Cierre de Postulaciones"
+  },
+  {
+   "fecha": "2026-06-01",
+   "hito": "Entrega de resultados desde Junio 2026"
+  }
+ ],
+ "monto_texto": "$100.000.000",
+ "monto_min": 100000000,
+ "monto_max": 100000000,
+ "descripcion": "El Servicio Nacional del Patrimonio Cultural (Serpat), en su constante búsqueda por generar instancias de fortalecimiento y apoyo a las organizaciones patrimoniales, invita a participar de una\r\nnueva convocatoria de este fondo concursable. El objetivo de esta invitación es otorgar financiamiento a organizaciones para que puedan continuar con su valiosa labor de rescate, recuperación, conservación, puesta en valor y difusión del patrimonio cultural.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Organizaciones En esta oportunidad, podrán participar organizaciones patrimoniales constituidas como personas jurídicas chilenas de derecho privado, sin fines de lucro, con al menos 2 años de constitución legal vigente a la fecha de postulación, y cuyo objeto social esté orientado a preservar y salvaguardar el patrimonio cultural."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: $100.000.000 El monto máximo total a postular por iniciativa es de $100.000.000 (cien millones de pesos). Este monto se podrá distribuir en gastos en personal y gastos operacionales. Las postulaciones que superen el monto máximo a solicitar serán declaradas inadmisibles."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Postulaciones a través del sitio web https://www.fondos.gob.cl/ , para lo cual se requiere contar con Clave Única."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• Se aceptará sólo una postulación por persona jurídica. En el caso de ingresar más de una, todas quedarán inadmisibles.\n• Las organizaciones patrimoniales beneficiadas en el Fondo de Fortalecimiento para Organizaciones Patrimoniales (FFOP), no podrán ser beneficiadas con los mismos gastos en alguna iniciativa seleccionada en el mismo año presupuestario del Programa de Apoyo a Organizaciones Culturales Colaboradoras (PAOCC).\n• N o se aceptarán postulaciones cuyos gastos a financiar por el FFOP sean los mismos de otras iniciativas aprobadas, en ejecución o que vayan a ser ejecutadas durante el año 2026, por el Serpat, Mincap, servicios públicos, municipalidades y gobiernos regionales. En tal caso la persona jurídica tendrá que renunciar a uno de los financiamientos."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Para la postulación, se requiere adjuntar toda la documentación obligatoria establecida en las bases del concurso."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "• Buenas prácticas organizacionales\n• Pertinencia del Plan de Gestión Patrimonial\n• Consistencia del presupuesto\n• Calidad de la postulación"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Para conocer las bases del concurso, dirigirse al siguiente enlace: https://www.sfgp.gob.cl/fondos/fondo-de-fortalecimiento-para-organizaciones-patrimoniales-ffop/convocatorias/fondo-de-4"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Durante los primeros veinte (20) días hábiles administrativos de la convocatoria, se podrán realizar consultas sobre el concurso a través del correo electrónico FFOP@patrimoniocultural.gob.cl. Transcurrido ese plazo, se cerrará el periodo de consultas y, dentro de los dos días siguientes, se publicará la sistematización de las preguntas recibidas hasta ese periodo y sus respectivas respuestas, en el sitio web www.sfgp.gob.cl (https://www.sfgp.gob.cl/) de la Subdirección de Fomento y Gestión Patrimonial."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/serpat/organizaciones-patrimoniales-ffop/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.sfgp.gob.cl/fondos/fondo-de-fortalecimiento-para-organizaciones-patrimoniales-ffop/convocatorias/fondo-de-4",
+   "url": "https://www.sfgp.gob.cl/fondos/fondo-de-fortalecimiento-para-organizaciones-patrimoniales-ffop/convocatorias/fondo-de-4"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

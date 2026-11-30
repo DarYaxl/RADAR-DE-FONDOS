@@ -1,0 +1,93 @@
+{
+ "id": "fg-minciencia-fiu-universitario",
+ "origen": "fondos.gob.cl",
+ "nombre": "Convocatoria Financiamiento Estructural I+D+i Universitario Etapa 2 / 2026 / Línea Frontera y Territorial",
+ "institucion": "Ministerio de Ciencia, Tecnología,  Conocimiento e Innovación",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Investigación y desarrollo"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-10-30",
+ "fecha_cierre": "2026-11-24",
+ "cronograma": [
+  {
+   "fecha": "2026-10-30",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-11-24",
+   "hito": "Fecha de cierre de postulaciones"
+  },
+  {
+   "fecha": "2026-12-26",
+   "hito": "Entrega de Resultados (sujeto a la TDR de la CGR)"
+  },
+  {
+   "fecha": "2026-12-26",
+   "hito": "Firma de convenios"
+  }
+ ],
+ "monto_texto": "Financiamiento diferenciado",
+ "monto_min": 5016000,
+ "monto_max": 1003600000,
+ "descripcion": "El Programa de Financiamiento Estructural I+D+i Universitario (FIU), es un instrumento del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación que tiene como objetivo apoyar a las universidades públicas y privadas en la generación, mantención y gestión de las capacidades de Investigación, Desarrollo e Innovación (I+D+i), para fortalecer su contribución al desarrollo regional y nacional, permitiendo el mejoramiento de la calidad de vida de las personas en el territorio nacional desde una perspectiva integral de desarrollo económico y socio-cultural.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Toda persona jurídica constituida en Chile, que cumpla con ser universidad pública o privada, que tenga acreditación vigente según la ley N°20.129 y presente una propuesta en el marco de esta convocatoria.\nLas instituciones podrán postular en las siguientes líneas de participación, dependiendo de la cantidad de años de acreditación con que cuenten:\n• Fondo I+D+i Universitario Territorial (FIUT): si la institución cuenta con acreditación institucional vigente de entre tres a cinco años a la fecha de postulación.\n• Fondo Universitario I+D+i Universitario Frontera (FIUF): si la institución cuenta con acreditación institucional de excelencia vigente a la fecha de postulación (seis y siete años)."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "El financiamiento para el FIUT son cuotas máximas anuales de $501.600.000, por hasta 10 años. Para los FIUF, son cuotas máximas anuales de $1.003.600.000, también por un máximo de 10 años.\nPara el FIUT\nEl monto máximo a financiar por proyecto, en 10 años, es de M$5.016.000 (cinco mil dieciséis millones de pesos). Con un aporte mínimo de un 10% pecuniario o no pecuniario de la Institución postulante.\nPara el FIUF\nEl monto máximo a financiar por proyecto, en 10 años, es de M$10.003.600 (diez mil treinta y seis millones de pesos). Con un aporte mínimo de un 10% pecuniario de la Institución postulante."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "El proceso de postulación a esta convocatoria del FIU Etapa 2 se podrá realizar sólo de manera online. Se deberá realizar la presentación del proyecto a través del sistema de postulación disponible en el sitio web fondos.gob.cl (https://fondos.gob.cl) . Los postulantes deberán poseer Clave Única. Más información en claveunica.gob.cl (https://claveunica.gob.cl) ."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Se deberá completar el formulario de postulación y sus anexos, disponibles en el sistema de postulación en línea, el que considerará los siguientes antecedentes:\n• Resumen Ejecutivo\n• Ámbito de Intervención y Valor Público de la Propuesta\n• Resultados principales del levantamiento de línea base y priorización de brechas\n• Plan de Capacidades de Investigación (PCI) o Plan de Frontera (PDF), según corresponda.\n• Estrategia de Apalancamiento de recursos\n• Modelo de Gestión y Monitoreo de la propuesta\n• Equipo de trabajo\n• Plan de trabajo (Carta Gantt)\n• Presupuesto General"
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Documentación\nLos documentos obligatorios que se deben presentar para la postulación son los siguientes:\nAnexo 1: Formulario de postulación de referencia (según formato definido, en pdf).\nAnexo 2: Formulario de Postulación (según formato definido, en Excel).\nAnexo 3: Línea Base postulación FIU 2026, con datos del año 2024 (según formato definido, en Excel).\nAnexo 4: Formato Carta compromiso institucional: Carta de compromiso Institución Postulante firmada por el/la representante legal de la Institución (según formato definido, en pdf).\nAnexo 6: Currículos del Director/a, Director/a alterno, Coordinador/a del equipo de trabajo y Encargado/a de transferencia y vinculación con el entorno (3 páginas por persona como máximo, según formato definido, en pdf).\nAnexo 7: Estatuto actualizado de la institución o copia simple del instrumento de constitución de la persona jurídica y sus modificaciones, si las hubiere. Si la entidad hubiese sido creada por ley, deberá señalarse su número. En cualquiera de las dos hipótesis, debe constar en ese documento el objeto social.\nAnexo 8: Certificado de vigencia de la personalidad jurídica.\nAnexo 9: Copia del certificado, escritura o resolución que acredite la personería del representante legal de la Universidad.\nAnexo 10: Certificado de acreditación de la Universidad, con fecha de emisión no mayor a tres meses desde la fecha de postulación/presentación.\nAnexo 12: Antecedentes SISREC.\nAnexo 13: Antecedentes bancarios definitivos para la administración y uso de recursos entregados por la Subsecretaría.\nAnexo 15: Resultados Principales del Levantamiento de línea base y priorización de brechas.\nAnexo 16: Plan de Desarrollo de Capacidades de Investigación (PCI) o Plan de frontera (PDF) de la Universidad.\nAnexo 17: Estrategia de Apalancamiento de Recursos.\nAnexo 18: Modelo de Gestión y monitoreo de la propuesta.\nDocumentos opcionales:\nAnexo 5: Carta de Compromiso Institución Asociada si corresponde. Suscrita por el representante legal correspondiente. Formato libre con contenido mínimo.\nAnexo 11: Certificado de domicilio de la Institución (para acreditar ubicación casa central), si corresponde.\nDocumentos de consulta:\nAnexo 14: Cálculo Índice de Capacidades I+D+i (anexo sólo informativo)."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Criterios de Evaluación\nFormulario de postulación donde se presenta la Propuesta del Plan, que incluye:\nÁmbito de intervención y valor público : Alineación estratégica e impacto potencial:\n- Pertinencia territorial o nacional.\n- Alineación con desafíos país o regionales.\n- Complementariedad respecto de iniciativas de fortalecimiento institucional ya financiadas (InES, líneas 2030, oficinas de transferencia y licenciamiento, nodos macrozonales u otras), sin duplicar actividades, resultados ni gastos.\n- Impacto en valor público y ecosistema CTCI.\n- Capacidad de impulsar la innovación tecnológica y económica en el territorio.\n- Compromiso de la autoridad regional. - 10%\nDiagnóstico institucional y brechas : Rigor del análisis y pertinencia de brechas:\n- Calidad del diagnóstico.\n- Uso de evidencia. Completitud y coherencia de los datos del Anexo 2.\n- Identificación clara y priorizada de brechas. - 5%\nPlan de Capacidades/Frontera:\nMetodología y fundamentos del plan (claridad y coherencia metodológica, participación institucional en diferentes niveles, mecanismos de validación) - 5%\nVisión estratégica y objetivos (contribución de la institución al desarrollo regional y nacional, pertinencia con desafíos territoriales o país, impulso de la transferencia tecnológica y comercialización de la I+D+i en el territorio, lineamientos transversales del Programa, coherencia con diagnóstico institucional)\nFondo Territorial: estos objetivos promueven el desarrollo regional, la sostenibilidad de las capacidades de I+D+i, el aumento de la innovación territorial y la colaboración entre universidades, gobiernos locales y sector privado.\nFondo Frontera: estos objetivos promueven el aumento del posicionamiento internacional y la competitividad nacional de la Institución postulante, dan respuesta a los desafíos país y fortalecen la colaboración internacional.\n- 20%\nResultados esperados y actividades (coherencia con visión estratégica y objetivos propuestos, pertinencia de actividades, sus medios de verificación y de valorización y priorización, coherencia de actividades conjuntas con otras IES). - 10%\nSubtotal: 35%\nEstrategia de apalancamiento de recursos: estrategia trazada para apalancar recursos de fuentes complementarias al subsidio, especialmente provenientes del sector productivo, público y/o privado, e internacional. Describir vinculaciones previas o potenciales con el sector productivo y una proyección de ingresos provenientes de estos sectores, incluyendo todas las actividades de comercialización que se realizarán en el plan (transferencia tecnológica, servicios especializados, consultorías, entre otros). Incluir indicadores de resultados y de monitoreo de esta estrategia, con línea base, metas por fase y medios de verificación. - 15%\nModelo de Gestión y Monitoreo de la Propuesta: modelo de gobernanza y seguimiento adecuados, gestión de riesgos y recolección de datos. La estrategia de monitoreo permite dar cuenta del seguimiento y gestión adaptativa del Plan.- 10%\nEquipo de trabajo y compromiso institucional: idoneidad del equipo, experiencia y dedicación horaria, compromiso institucional con el cambio estructural y resultados proyectados. - 10%\nPlan de trabajo / carta Gantt: organización temporal realista y operativa, actividades calendarizadas, responsables definidos, hitos claros.- 5%\nPresupuesto: pertinencia de gastos, coherencia de aportes institucionales y de asociados con la obtención de resultados y ejecución de la propuesta - 10%\nTotal: 100%\nLuego de la evaluación de las postulaciones, se obtendrá el puntaje final a partir de los siguientes ponderadores:\nFIU Territorial\nÍndice de capacidades I+D+i: parametrizado - 10%\nAños de acreditación institucional: parametrizado - 10%\nEvaluación de la propuesta: no parametrizado - 80%\nFIU Frontera\nÍndice de capacidades I+D+i: parametrizado - 10%\nEvaluación de la propuesta: no parametrizado - 90%\nBonificaciones para ambos fondos\nEstas bonificaciones se aplicarán sólo a las propuestas que, en el proceso de evaluación de panel, obtengan nota igual o superior a 3,0. La bonificación se sumará al puntaje final obtenido; los criterios serán los siguientes:\nInstitución pública: 0,2\nInstitución perteneciente a macrozonas extremas (casa central ubicada en las regiones de Arica y Parinacota; Tarapacá; Antofagasta; Atacama; Aysén; Magallanes y Antártica Chilena): 0,2\nCompromiso de aportes pecuniarios del sector productivo (público, privado, nacional o extranjero), por al menos un 10% del subsidio ANID de la primera fase, acreditado mediante cartas de compromiso suscritas por sus representantes legales y verificable en la evaluación: 0,2\nInstitución postulante al FIUT que cuente con la dimensión de Investigación, Creación y/o Innovación acreditada por la Comisión Nacional de Acreditación, conforme a la ley N°20.129: 0,2"
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las bases del concurso las puedes encontrar en el siguiente enlace:\nhttps://drive.google.com/file/d/1S1pZser8BHEeCb7PXzI2jwDKiq5FF3sc/view?usp=sharing"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Los postulantes podrán efectuar consultas y/o solicitud de aclaraciones, respecto de las disposiciones de las presentes bases, a través del formulario dispuesto en la plataforma SIAC del Ministerio, disponible en https://siac.minciencia.gob.cl/web , hasta el 10 de noviembre a las 12:00 horas (para el período de postulación), y durante todo el año para consultas referentes al fondo u otras etapas del proceso. Las dudas y/o consultas relacionadas con la plataforma de postulación, se deben realizar directamente en el sitio https://fondos.gob.cl/ . No se admitirán consultas ni solicitudes de aclaración por otros medios."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [
+  "territorial"
+ ],
+ "url": "https://www.fondos.gob.cl/ficha/minciencia/fiu-universitario/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "claveunica.gob.cl",
+   "url": "https://claveunica.gob.cl"
+  },
+  {
+   "texto": "https://drive.google.com/file/d/1S1pZser8BHEeCb7PXzI2jwDKiq5FF3sc/view?usp=sharing",
+   "url": "https://drive.google.com/file/d/1S1pZser8BHEeCb7PXzI2jwDKiq5FF3sc/view?usp=sharing"
+  },
+  {
+   "texto": "https://siac.minciencia.gob.cl/web",
+   "url": "https://siac.minciencia.gob.cl/web"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}

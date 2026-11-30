@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-cpprmn",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo de la Música: Convocatoria Premio a la Música Nacional Presidente de la República 2026",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "cerrado",
+ "beneficiarios": "Personas Naturales y Jurídicas",
+ "fecha_inicio": "2026-08-24",
+ "fecha_cierre": "2026-09-22",
+ "cronograma": [
+  {
+   "fecha": "2026-08-24",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-09-22",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "Beneficios",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "El Ministerio de las Culturas, las Artes y el Patrimonio, a través del Consejo de Fomento de la Música Nacional, abre la convocatoria para postular al Premio a la Música Nacional Presidente de la República 2026.\r\nEste premio reconoce la obra y trabajo de las y los postulantes que, por su excelencia, creatividad, labor destacada y aporte trascendente al repertorio de la Música Nacional, se hagan acreedores de este galardón en los tres géneros musicales reconocidos en la legislación nacional (música popular, docta y de raíz folklórica). Además contemplar dos reconocimientos en las categorías de Edición Musical y Producción Fonográfica.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Personas Naturales y Jurídicas Las postulaciones deben ser presentadas sólo por terceras personas, naturales o jurídicas."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: Beneficios En las cinco categorías, las y los ganadores recibirán un diploma firmado por el Presidente de la República. En el caso de las tres categorías de géneros musicales, el galardón considera además la entrega de 270 UTM. El premio será dirimido por el Consejo de Fomento de la Música Nacional en la sesión plenaria del mes de octubre."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Las postulaciones deben ser presentadas sólo por terceras personas, naturales o jurídicas, siguiendo estos pasos:\nIngresar a la plataforma de postulación en https://clave.fondosdecultura.cl/\nSi está registrado, ingrese su RUT y contraseña. Si no está registrado, ingrese a “Si aún no has creado tu cuenta Ingresa aquí” y cree su cuenta. Posteriormente, diríjase a “Tu Perfil” y complete los datos indicados. Filtre año 2026 Fondo: Consejo de Fomento de la Música Nacional Línea: Premio Presidente de la República. Modalidad: única. Complete los datos del formulario. La postulación debe llevar como título el nombre del candidato postulado y la categoría Adjunte los documentos solicitados\nEnvíe su postulación."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• Ingresar a la plataforma de postulación en https://clave.fondosdecultura.cl/\n• Si está registrado, ingrese su RUT y contraseña.\n• Si no está registrado, ingrese a “Si aún no has creado tu cuenta Ingresa aquí” y cree su cuenta.\n• Posteriormente, diríjase a “Tu Perfil” y complete los datos indicados.\n• Filtre año 2026\n• Fondo: Consejo de Fomento de la Música Nacional\n• Línea: Premio Presidente de la República.\n• Modalidad: única.\n• Complete los datos del formulario. La postulación debe llevar como título el nombre del candidato postulado y la categoría\n• Adjunte los documentos solicitados\n• Envíe su postulación."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "• Una carta de presentación en la que se fundamenten las razones que justifican la postulación del o de la candidata, en cuanto a la excelencia en lo artístico, la creatividad, la destacada labor y el aporte trascendente.\n• Currículum actualizado señalando los hechos más relevantes de los últimos 15 años de actividad, en la disciplina a la cual la persona es postulada.\n• Un dossier o bitácora que dé cuenta de la información entregada en el currículum incluyendo fotografías, recortes de prensa, certificados, reconocimientos, entre otros materiales. Opcionalmente se puede complementar con cartas de apoyo.\n• Fotocopia de la cédula de identidad vigente.\n• Dos fotografías de los nominados en alta resolución."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "El Consejo discernirá anualmente este premio por la mayoría de sus miembros. Éste se otorgará en cada uno de los siguientes géneros: Música Popular, Docta y de Raíz folklórica y tradición oral, a las personas naturales que cultiven dichos géneros en la calidad correspondiente a cualesquiera de las siguientes menciones: Autor o Compositor e Intérprete, Recopilador, Realizador o Productor Musical. El Consejo, por la mayoría de sus miembros y en casos calificados, podrá asignar uno de los premios conjuntamente a dos o más personas que hayan desarrollado su trabajo en forma colectiva. En este caso, se repartirá el premio por partes iguales. El Consejo podrá declarar desierto alguno de los premios."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://www.fondosdecultura.cl/area/musica/premio-musica-presidente-2026/"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a: https://siac.cultura.gob.cl"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/cpprmn/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://clave.fondosdecultura.cl/",
+   "url": "https://clave.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/area/musica/premio-musica-presidente-2026/",
+   "url": "https://www.fondosdecultura.cl/area/musica/premio-musica-presidente-2026/"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl",
+   "url": "https://siac.cultura.gob.cl"
+  }
+ ],
+ "primera_vez": "2026-11-30",
+ "ultima_vez": "2026-11-30"
+}
