@@ -7,7 +7,7 @@ X-WR-CALNAME:Radar de Fondos – cierres
 X-WR-TIMEZONE:America/Santiago
 BEGIN:VEVENT
 UID:cierre-fg-cnr-soluciones-basadas-en-la-naturaleza@radar-fondos
-DTSTAMP:20261130T152257Z
+DTSTAMP:20261130T165032Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Cierra: Concurso de soluciones basadas en la naturaleza
@@ -19,7 +19,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-soluci
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mma-fpa-pinguino2027@radar-fondos
-DTSTAMP:20261130T152257Z
+DTSTAMP:20261130T165032Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Cierra: Concurso FPA 2026 para Realizar Censo Nacional del Pingü
@@ -32,7 +32,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-fpa-pi
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mma-ial-forjadores-fpa2027@radar-fondos
-DTSTAMP:20261130T152257Z
+DTSTAMP:20261130T165032Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Cierra: Concurso FPA 2027: Iniciativas Ambientales Locales para G
@@ -44,7 +44,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-ial-fo
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-paami2027@radar-fondos
-DTSTAMP:20261130T152257Z
+DTSTAMP:20261130T165032Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cierra: Fondo Audiovisual: Programa de Apoyo para la Asistencia a
@@ -58,7 +58,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-paa
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-atu2027@radar-fondos
-DTSTAMP:20261130T152257Z
+DTSTAMP:20261130T165032Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Cierra: Fondo de las Artes Escénicas: Apoyo a Teatros Universita
@@ -71,7 +71,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-atu
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-prochile-marcas-sectoriales@radar-fondos
-DTSTAMP:20261130T152257Z
+DTSTAMP:20261130T165032Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Cierra: CONCURSO MARCAS SECTORIALES
@@ -83,7 +83,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-prochile-m
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-cnr-pequena-agricultura-mujeres@radar-fondos
-DTSTAMP:20261130T152257Z
+DTSTAMP:20261130T165032Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cierra: Concurso de pequeña agricultura para mujeres (Programa E
@@ -96,7 +96,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequen
 END:VEVENT
 BEGIN:VEVENT
 UID:inicio-fg-cnr-pequena-agricultura-mujeres@radar-fondos
-DTSTAMP:20261130T152257Z
+DTSTAMP:20261130T165032Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Abre: Concurso de pequeña agricultura para mujeres (Programa Esp
@@ -108,7 +108,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequen
 END:VEVENT
 BEGIN:VEVENT
 UID:nov-w-165eb0df4fdc@radar-fondos
-DTSTAMP:20261130T152257Z
+DTSTAMP:20261130T165032Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Posible cierre (verificar): Gobierno de Santiago fortalece el com
