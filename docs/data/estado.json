@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-11-30T18:00:34+00:00",
+ "actualizado": "2026-12-02T08:27:58+00:00",
  "fuentes": {
   "fondos.gob.cl": {
-   "ok": true,
-   "detalle": "Portal Único de Fondos Concursables",
+   "ok": false,
+   "detalle": "Error: No se pudo descargar https://www.fondos.gob.cl/: 403 Client Error: Forbidden for url: https://www.fondos.gob.cl/. Se muestran los datos de la revisión anterior.",
    "cantidad": 174,
-   "revisado": "2026-11-30T17:59:46+00:00",
+   "revisado": "2026-12-02T08:27:33+00:00",
    "ultimo_exito": "2026-11-30T17:59:46+00:00"
   },
   "Google Noticias": {
    "ok": true,
    "detalle": "OK",
-   "cantidad": 5,
-   "revisado": "2026-11-30T17:59:46+00:00",
-   "ultimo_exito": "2026-11-30T17:59:46+00:00"
+   "cantidad": 4,
+   "revisado": "2026-12-02T08:27:33+00:00",
+   "ultimo_exito": "2026-12-02T08:27:33+00:00"
   },
   "Sitios oficiales (WordPress)": {
    "ok": true,
    "detalle": "OK",
    "cantidad": 4,
-   "revisado": "2026-11-30T17:59:46+00:00",
-   "ultimo_exito": "2026-11-30T17:59:46+00:00"
+   "revisado": "2026-12-02T08:27:33+00:00",
+   "ultimo_exito": "2026-12-02T08:27:33+00:00"
   },
   "Páginas vigiladas": {
    "ok": true,
    "detalle": "OK",
-   "cantidad": 0,
-   "revisado": "2026-11-30T17:59:46+00:00",
-   "ultimo_exito": "2026-11-30T17:59:46+00:00"
+   "cantidad": 2,
+   "revisado": "2026-12-02T08:27:33+00:00",
+   "ultimo_exito": "2026-12-02T08:27:33+00:00"
   }
  },
  "paginas": {
@@ -41,7 +41,7 @@
     "96be654a7a",
     "be930b0bf6"
    ],
-   "revisado": "2026-11-30",
+   "revisado": "2026-12-02",
    "cambio": null
   },
   "https://comunidadactiva.gobiernosantiago.cl/documentos-2026/": {
@@ -384,7 +384,7 @@
     "6d3430f95f",
     "6d3430f95f"
    ],
-   "revisado": "2026-11-30",
+   "revisado": "2026-12-02",
    "cambio": null
   },
   "https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html": {
@@ -439,14 +439,14 @@
     "1bdcb558bd",
     "202c06a835",
     "59a8c6ba75",
+    "91e917e0a9",
+    "e3e70ff6c5",
     "584d1c9c69",
-    "02f70f5465",
-    "b3ccd20edf",
     "59a8c6ba75",
     "e7555195cc"
    ],
-   "revisado": "2026-11-30",
-   "cambio": null
+   "revisado": "2026-12-02",
+   "cambio": "2026-12-02"
   },
   "https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve": {
    "huellas": [
@@ -498,14 +498,14 @@
     "317a8e810d",
     "d1d1700afc",
     "59a8c6ba75",
+    "91e917e0a9",
+    "e3e70ff6c5",
     "584d1c9c69",
-    "02f70f5465",
-    "b3ccd20edf",
     "59a8c6ba75",
     "e7555195cc"
    ],
-   "revisado": "2026-11-30",
-   "cambio": null
+   "revisado": "2026-12-02",
+   "cambio": "2026-12-02"
   },
   "https://providencia.cl/provi/site/artic/20191009/pags/20191009171113.html": {
    "huellas": [
@@ -651,15 +651,13 @@
     "2861aed02b",
     "623d54347b"
    ],
-   "revisado": "2026-11-30",
+   "revisado": "2026-12-02",
    "cambio": null
   }
  },
  "registro": [
-  "fondos.gob.cl: 443 fondos en 20 categorías",
-  "fondos.gob.cl: 174 dentro del territorio e historial (13 fichas leídas, 0 con error)",
-  "Google Noticias: 5 novedades relevantes",
+  "Google Noticias: 4 novedades relevantes",
   "Sitios oficiales (WordPress): 4 novedades relevantes",
-  "Páginas vigiladas: 0 con cambios relevantes"
+  "Páginas vigiladas: 2 con cambios relevantes"
  ]
 }

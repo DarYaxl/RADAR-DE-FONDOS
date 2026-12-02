@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-30T18:00:34+00:00",
- "hoy": "2026-11-30",
+ "actualizado": "2026-12-02T08:27:58+00:00",
+ "hoy": "2026-12-02",
  "regiones": [
   "Metropolitana"
  ],
@@ -8,6 +8,32 @@
   "Providencia"
  ],
  "novedades": [
+  {
+   "id": "p-5bbac3158836",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: FONDEVE Providencia",
+   "url": "https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html",
+   "fecha": "2026-12-02",
+   "fuente": "FONDEVE Providencia",
+   "nivel": "Comunal",
+   "extracto": "Del 1 al 3 de diciembre: inscríbete a Vacaciones en Providencia 2027",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-02"
+  },
+  {
+   "id": "p-9837662237da",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: ¿Cómo postulo al FONDEVE? (Providencia)",
+   "url": "https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve",
+   "fecha": "2026-12-02",
+   "fuente": "¿Cómo postulo al FONDEVE? (Providencia)",
+   "nivel": "Comunal",
+   "extracto": "Del 1 al 3 de diciembre: inscríbete a Vacaciones en Providencia 2027",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-02"
+  },
   {
    "id": "w-320413f4afce",
    "tipo": "oficial",
