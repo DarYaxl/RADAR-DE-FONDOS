@@ -8,7 +8,7 @@
  "categorias": [
   "Agricultura y desarrollo rural"
  ],
- "estado": "por_abrir",
+ "estado": "abierto",
  "beneficiarios": "Personas Naturales y Jurídicas",
  "fecha_inicio": "2026-12-03",
  "fecha_cierre": "2026-12-28",
@@ -75,5 +75,5 @@
   }
  ],
  "primera_vez": "2026-11-30",
- "ultima_vez": "2026-12-02"
+ "ultima_vez": "2026-12-03"
 }

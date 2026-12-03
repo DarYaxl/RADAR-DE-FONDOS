@@ -7,7 +7,7 @@ X-WR-CALNAME:Radar de Fondos – cierres
 X-WR-TIMEZONE:America/Santiago
 BEGIN:VEVENT
 UID:cierre-fg-cnr-soluciones-basadas-en-la-naturaleza@radar-fondos
-DTSTAMP:20261202T082758Z
+DTSTAMP:20261203T130604Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Cierra: Concurso de soluciones basadas en la naturaleza
@@ -19,7 +19,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-soluci
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mma-fpa-pinguino2027@radar-fondos
-DTSTAMP:20261202T082758Z
+DTSTAMP:20261203T130604Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Cierra: Concurso FPA 2026 para Realizar Censo Nacional del Pingü
@@ -32,7 +32,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-fpa-pi
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mma-ial-forjadores-fpa2027@radar-fondos
-DTSTAMP:20261202T082758Z
+DTSTAMP:20261203T130604Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Cierra: Concurso FPA 2027: Iniciativas Ambientales Locales para G
@@ -43,8 +43,19 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-ial-fo
  rjadores-fpa2027
 END:VEVENT
 BEGIN:VEVENT
+UID:cierre-fg-ciencia-economia-frpd20262@radar-fondos
+DTSTAMP:20261203T130604Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Cierra: Llamado a postulación FRPD / 2026 / Segunda Convocatoria
+DESCRIPTION:MinCiencia-MinEconomia\nNo aplica\nhttps://daryaxl.github.io/
+ RADAR-DE-FONDOS/fondo.html?id=fg-ciencia-economia-frpd20262
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-ciencia-ec
+ onomia-frpd20262
+END:VEVENT
+BEGIN:VEVENT
 UID:cierre-fg-mincap-paami2027@radar-fondos
-DTSTAMP:20261202T082758Z
+DTSTAMP:20261203T130604Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cierra: Fondo Audiovisual: Programa de Apoyo para la Asistencia a
@@ -57,8 +68,21 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-paa
  mi2027
 END:VEVENT
 BEGIN:VEVENT
+UID:cierre-fg-cnr-pequena-agricultura-mujeres@radar-fondos
+DTSTAMP:20261203T130604Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Cierra: Concurso de pequeña agricultura para mujeres (Programa E
+ special Pequeña Agricultura\, Ley Nº 18.450)
+DESCRIPTION:Comisión Nacional Del Riego - CNR\nHasta 1.000UF\nhttps://da
+ ryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequena-agricultura
+ -mujeres
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequen
+ a-agricultura-mujeres
+END:VEVENT
+BEGIN:VEVENT
 UID:cierre-fg-mincap-atu2027@radar-fondos
-DTSTAMP:20261202T082758Z
+DTSTAMP:20261203T130604Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Cierra: Fondo de las Artes Escénicas: Apoyo a Teatros Universita
@@ -71,7 +95,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-atu
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-prochile-marcas-sectoriales@radar-fondos
-DTSTAMP:20261202T082758Z
+DTSTAMP:20261203T130604Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Cierra: CONCURSO MARCAS SECTORIALES
@@ -82,28 +106,16 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-prochile-m
  arcas-sectoriales
 END:VEVENT
 BEGIN:VEVENT
-UID:cierre-fg-cnr-pequena-agricultura-mujeres@radar-fondos
-DTSTAMP:20261202T082758Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Cierra: Concurso de pequeña agricultura para mujeres (Programa E
- special Pequeña Agricultura\, Ley Nº 18.450)
-DESCRIPTION:Comisión Nacional Del Riego - CNR\nHasta 1.000UF\nhttps://da
- ryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequena-agricultura
- -mujeres
-URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequen
- a-agricultura-mujeres
-END:VEVENT
-BEGIN:VEVENT
-UID:inicio-fg-cnr-pequena-agricultura-mujeres@radar-fondos
-DTSTAMP:20261202T082758Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Abre: Concurso de pequeña agricultura para mujeres (Programa Esp
- ecial Pequeña Agricultura\, Ley Nº 18.450)
-DESCRIPTION:Comisión Nacional Del Riego - CNR\nhttps://daryaxl.github.io
- /RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequena-agricultura-mujeres
-URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequen
- a-agricultura-mujeres
+UID:cierre-fg-serpat-fspm@radar-fondos
+DTSTAMP:20261203T130604Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Cierra: Servicio Nacional del Patrimonio Cultural: Fondo Subsidio
+ s de Patrimonio Mundial
+DESCRIPTION:Servicio Nacional del Patrimonio Cultural - SERPAT\n$1.515.64
+ 5.000\nhttps://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-serpat
+ -fspm
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-serpat-fsp
+ m
 END:VEVENT
 END:VCALENDAR

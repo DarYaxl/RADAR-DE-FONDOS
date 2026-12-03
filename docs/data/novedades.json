@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-02T08:27:58+00:00",
- "hoy": "2026-12-02",
+ "actualizado": "2026-12-03T13:06:04+00:00",
+ "hoy": "2026-12-03",
  "regiones": [
   "Metropolitana"
  ],
@@ -150,6 +150,19 @@
    "cierre_detectado": null,
    "puntaje": 3,
    "detectado": "2026-11-30"
+  },
+  {
+   "id": "n-5dfdce3cde4b",
+   "tipo": "noticia",
+   "titulo": "Fondo concursable de Aguas del Valle apoyará 21 proyectos que impulsarán iniciativas comunitarias en la región de Coquimbo – La Serena Online",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONkQ5WTVETnBHd1RpZ0RmZzA1NkhWeFV6dHUyWkFkTUR5WFY4SXozdGU2UHZPWFpjM0Fza2pTVHVSTG0xVjR0UGNhamN2dzVZM19fdFNzNm1KbGVsZTJZUjh5VmkwSGE1SzZxem9uZjRIbENGSzY2eGQ3TEdTeXNyMHBfczdtRXhaUFNNSUNHZ0t3ZHBERTM1M19RMGYzM0N2Zmx1ZXZldVJ5ZDFBamZGbXlGcThDeXJEM2ZMdW53SDU3TEMwXzZwbTBON3BEMlQycHU5anhyaVEwS2diejVzMlRMNXl0dzd2X2ZkNzVveWJQZw?oc=5",
+   "fecha": "2026-10-23",
+   "fuente": "La Serena Online",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-03"
   }
  ]
 }

@@ -1,0 +1,75 @@
+{
+ "id": "fg-ciencia-economia-frpd20262",
+ "origen": "fondos.gob.cl",
+ "nombre": "Llamado a postulación FRPD / 2026 / Segunda Convocatoria",
+ "institucion": "MinCiencia-MinEconomia",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Investigación y desarrollo"
+ ],
+ "estado": "abierto",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-12-03",
+ "fecha_cierre": "2026-12-15",
+ "cronograma": [
+  {
+   "fecha": "2026-12-03",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "No aplica",
+ "monto_min": null,
+ "monto_max": null,
+ "descripcion": "Esta convocatoria tiene por objeto identificar a las instituciones privadas sin fines de lucro que cumplan con los requisitos establecidos en el decreto supremo N° 1.699, de 2024, del Ministerio de Hacienda, para ser incorporadas en la resolución que las declara elegibles para recibir recursos del Fondo Regional para la Productividad y el Desarrollo (FRDP).\r\nImportante: Esta postulación no implica la asignación ni el traspaso directo de recursos. La inclusión en la resolución habilita a las instituciones para participar en los procesos concursables que los Gobiernos Regionales definan, conforme a la normativa vigente.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Tipo de Postulante: Persona Jurídica Instituciones privadas sin fines de lucro."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Tipo de Financiamiento: No aplica Esta convocatoria no implica la entrega ni el traspaso directo de recursos. Su objetivo es incorporar a las instituciones privadas que cumplan los requisitos en la resolución que las declara elegibles para recibir financiamiento del Fondo Regional para la Productividad y el Desarrollo (FRDP). Los recursos del FRDP son asignados posteriormente por los Gobiernos Regionales, mediante procesos concursables definidos por cada uno, conforme a la normativa vigente. Por lo tanto, esta postulación habilita a las instituciones para participar en dichos concursos, pero no asegura montos ni financiamiento inmediato."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Modalidad de postulación: Online El proceso de postulación se realizará principalmente en línea, a través del formulario disponible en la plataforma https://fondos.gob.cl . La postulación se entenderá recibida únicamente cuando la institución reciba un correo de confirmación con un número de seguimiento asociado. De manera excepcional, aquellas instituciones que acrediten razones justificadas para no postular por medios electrónicos podrán hacerlo en soporte papel, presentando el formulario y los antecedentes requeridos en las Oficinas de Partes de las Secretarías Regionales Ministeriales de Economía, Fomento y Turismo y de Ciencia, Tecnología, Conocimiento e Innovación, dentro del plazo establecido en la convocatoria. Puedes descargar el formulario haciendo click Aquí (https://drive.google.com/file/d/1_5-vXJEhTA-q2GZecl8QyVxBg3-1w8jm/view?usp=sharing)"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "1. Ser una institución privada sin fines de lucro, con al menos dos años de antigüedad contados desde su constitución.\n2. Acreditación de experiencia: Demostrar experiencia en al menos una de las áreas definidas en el artículo 8° del decreto supremo N° 1.699, de 2024:"
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "1. Certificado de vigencia de la personalidad jurídica, emitido por el Registro Civil e Identificación, con fecha de emisión no superior a 60 días corridos previos a la postulación. En el caso de instituciones vinculadas a la Iglesia Católica, se aceptará certificado idóneo emitido por el Ministerio de Educación. 2. Documento que acredite la personería del representante legal, con fecha de emisión no superior a 60 días corridos previos a la postulación. 3. Documentos que acrediten experiencia en al menos una de las áreas definidas en el artículo 8° del decreto supremo N° 1.699. Se podrán presentar hasta dos documentos que respalden dicha experiencia. 4. Declaración jurada simple de no estar afecto a prohibición de contratar con el Estado (Anexo 1). 5. Declaración jurada simple de veracidad de la información presentada (Anexo 2). 6. Certificado de acreditación vigente emitido por la Comisión Nacional de Acreditación (solo para instituciones privadas de educación superior). - En caso de representación legal conjunta, ambos anexos deberán ser firmados por cada uno de los representantes habilitados."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Esta convocatoria no contempla criterios de evaluación con puntajes ni ponderaciones. El proceso consiste en verificar el cumplimiento de los requisitos establecidos en el decreto supremo N° 1.699, de 2024, del Ministerio de Hacienda y en las bases de la convocatoria. Las instituciones serán declaradas elegibles únicamente si cumplen con todos los requisitos y presentan la documentación solicitada en tiempo y forma."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en: https://www.economia.gob. cl/wp-content/uploads/2026/06/ resol-administrativa-exta-19- 30-06-2026-minecom-mctci.pdf (https://www.economia.gob.cl/wp-content/uploads/2026/06/resol-administrativa-exta-19-30-06-2026-minecom-mctci.pdf)"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Durante los primeros cinco días hábiles siguientes a la apertura del formulario de postulación, las instituciones interesadas podrán enviar sus consultas al correo electrónico postulacionfrpd@economia.cl Todas las preguntas recibidas en ese período serán respondidas de forma pública mediante un documento que se publicará en el sitio web de la convocatoria."
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/ciencia-economia/frpd20262/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "Aquí",
+   "url": "https://drive.google.com/file/d/1_5-vXJEhTA-q2GZecl8QyVxBg3-1w8jm/view?usp=sharing"
+  }
+ ],
+ "primera_vez": "2026-12-03",
+ "ultima_vez": "2026-12-03"
+}

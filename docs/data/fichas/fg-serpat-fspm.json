@@ -1,0 +1,75 @@
+{
+ "id": "fg-serpat-fspm",
+ "origen": "fondos.gob.cl",
+ "nombre": "Servicio Nacional del Patrimonio Cultural: Fondo Subsidios de Patrimonio Mundial",
+ "institucion": "Servicio Nacional del Patrimonio Cultural - SERPAT",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Patrimonio y memoria"
+ ],
+ "estado": "abierto",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-12-02",
+ "fecha_cierre": "2027-01-14",
+ "cronograma": [
+  {
+   "fecha": "2026-12-02",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2027-01-14",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "$1.515.645.000",
+ "monto_min": 1515645000,
+ "monto_max": 1515645000,
+ "descripcion": "Este fondo es el único instrumento de financiamiento público destinado exclusivamente a los Sitios chilenos inscritos en la Lista de Patrimonio Mundial y a los bienes incluidos en la Lista Tentativa de Patrimonio Mundial Chile. Su objetivo es contribuir al resguardo y a la prevención del deterioro de bienes patrimoniales significativos para toda la humanidad, fortaleciendo así el cumplimiento de la Convención sobre la protección del Patrimonio Mundial, Cultural y Natural de Unesco, 1972.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Personas jurídicas de derecho privado que sean administradoras o gestoras de Sitios chilenos inscritos en la Lista de Patrimonio Mundial de Unesco y que cumplan con los demás requisitos exigidos por el Reglamento de Asignación de Subsidios y por las Bases de la convocatoria.\nPara los bienes incluidos en Lista Tentativa de Patrimonio Mundial de Chile, podrán postular aquellas personas jurídicas de derecho privado que se encuentren trabajando de forma activa y validada por el Estado de Chile en el proceso de inscripción como nuevos Sitios de Patrimonio Mundial y que cumplan con los demás requisitos exigidos por el Reglamento de Asignación de Subsidios y por las Bases de la convocatoria."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Presupuesto total estimado que se distribuirá entre los proyectos seleccionados: $1.515.645.000.\nSe hace presente que el Comité de Subsidios, encargado de evaluar las iniciativas y seleccionarlas, tiene la facultad de financiar todo o solo una parte de los proyectos postulados.\nTipos de proyectos que se pueden postular:\n• Fortalecimiento: buscan instalar, promover o facilitar el desarrollo de capacidades o habilidades que mejoren el funcionamiento de la organización y la gestión de los Sitios.\n• Inversión: destinados a diseñar y ejecutar obras que contribuyen a la conservación, protección y sostenibilidad de los Sitios y sus bienes muebles o inmuebles.\n• Operación: orientados al desarrollo de acciones vinculadas con el uso, mantenimiento y/o seguridad de los Sitios.\n• Manejo: se enfocan en las actividades que deben implementarse para dar cumplimiento a las obligaciones relacionadas con la Convención del Patrimonio Mundial.\n• Postulación: cuyo objetivo es elaborar el expediente de nominación o parte de él, para su posterior presentación por el Estado al Comité de Patrimonio Mundial de Unesco para inscribir un Sitio en la Lista de Patrimonio Mundial, según lo establecido en las Directrices Prácticas de la Convención de Patrimonio Mundial."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Las postulaciones al concurso podrán realizarse a través del sitio web http://fondos.gob.cl (https://fondos.gob.cl/) , donde podrá encontrar el formulario de postulación.\nExcepcionalmente, se admitirán postulaciones en soporte papel para aquellas personas jurídicas que carezcan de los medios tecnológicos."
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "Para acceder al beneficio, quienes lo soliciten deberán contar con personalidad jurídica privada y presentar la solicitud de Subsidio al Servicio Nacional del Patrimonio Cultural a través del formulario de postulación y sus anexos, los que estarán disponibles en el sitio web https://fondos.gob.cl/ o excepcionalmente en soporte papel. Las entidades postulantes deberán cumplir con los demás requisitos señalados en las bases y el reglamento de asignación de subsidios y no estar sujetas a las inhabilidades de postulación."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Dentro de los principales documentos que deberá adjuntar están, entre otros, los siguientes:\n• Cronograma que indique la programación mensual de las actividades del proyecto.\n• Detalle presupuestario que indique detalladamente el gasto que espera financiar con cargo al subsidio.\n• Certificado de inscripción en el Registro de personas jurídicas receptoras de fondos públicos."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "• Situación del Sitio Patrimonio Mundial frente a UNESCO\n• Pertinencia del proyecto con el propósito del Programa Social Sitios Patrimonio Mundial\n• Impacto Social del proyecto\n• Desarrollo Técnico del proyecto\n• Ubicación del proyecto."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las bases del concurso las puedes encontrar en el siguiente enlace: https://www.sfgp.gob.cl/fondos/subsidios-de-sitios-de-patrimonio-mundial/convocatorias/fondo-subsidios-de-patrimonio-0"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Para más información acerca de este fondo podrá visitar el sitio web www.sfgp.gob.cl (https://www.sfgp.gob.cl/)\nPara formular consultas o solicitar aclaraciones, puede comunicarse al correo electrónico patrimoniomundial@patrimoniocultural.gob.cl\nPara resolver problemas técnicos referentes a la plataforma, llamar al call center de la plataforma de postulación:\n22 412 5006\n22 412 5055\n+56 9 6405 0057\nHorario de atención:\n• Lunes a jueves de 9:00 a 18:00 horas\n• Viernes de 9:00 a 14:00 y de 15:00 a 17:00 horas"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/serpat/fspm/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "https://www.sfgp.gob.cl/fondos/subsidios-de-sitios-de-patrimonio-mundial/convocatorias/fondo-subsidios-de-patrimonio-0",
+   "url": "https://www.sfgp.gob.cl/fondos/subsidios-de-sitios-de-patrimonio-mundial/convocatorias/fondo-subsidios-de-patrimonio-0"
+  }
+ ],
+ "primera_vez": "2026-12-03",
+ "ultima_vez": "2026-12-03"
+}
