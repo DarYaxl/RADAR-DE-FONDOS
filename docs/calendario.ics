@@ -6,20 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Radar de Fondos – cierres
 X-WR-TIMEZONE:America/Santiago
 BEGIN:VEVENT
-UID:cierre-fg-cnr-soluciones-basadas-en-la-naturaleza@radar-fondos
-DTSTAMP:20261203T130604Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Cierra: Concurso de soluciones basadas en la naturaleza
-DESCRIPTION:Comisión Nacional Del Riego - CNR\n$300.000.000\nhttps://dar
- yaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-soluciones-basadas-e
- n-la-naturaleza
-URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-soluci
- ones-basadas-en-la-naturaleza
-END:VEVENT
-BEGIN:VEVENT
 UID:cierre-fg-mma-fpa-pinguino2027@radar-fondos
-DTSTAMP:20261203T130604Z
+DTSTAMP:20261204T193502Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Cierra: Concurso FPA 2026 para Realizar Censo Nacional del Pingü
@@ -32,7 +20,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-fpa-pi
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mma-ial-forjadores-fpa2027@radar-fondos
-DTSTAMP:20261203T130604Z
+DTSTAMP:20261204T193502Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Cierra: Concurso FPA 2027: Iniciativas Ambientales Locales para G
@@ -44,7 +32,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-ial-fo
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-ciencia-economia-frpd20262@radar-fondos
-DTSTAMP:20261203T130604Z
+DTSTAMP:20261204T193502Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Cierra: Llamado a postulación FRPD / 2026 / Segunda Convocatoria
@@ -55,7 +43,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-ciencia-ec
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-paami2027@radar-fondos
-DTSTAMP:20261203T130604Z
+DTSTAMP:20261204T193502Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cierra: Fondo Audiovisual: Programa de Apoyo para la Asistencia a
@@ -69,7 +57,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-paa
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-cnr-pequena-agricultura-mujeres@radar-fondos
-DTSTAMP:20261203T130604Z
+DTSTAMP:20261204T193502Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cierra: Concurso de pequeña agricultura para mujeres (Programa E
@@ -82,7 +70,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequen
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-atu2027@radar-fondos
-DTSTAMP:20261203T130604Z
+DTSTAMP:20261204T193502Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Cierra: Fondo de las Artes Escénicas: Apoyo a Teatros Universita
@@ -95,7 +83,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-atu
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-prochile-marcas-sectoriales@radar-fondos
-DTSTAMP:20261203T130604Z
+DTSTAMP:20261204T193502Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Cierra: CONCURSO MARCAS SECTORIALES
@@ -107,7 +95,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-prochile-m
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-serpat-fspm@radar-fondos
-DTSTAMP:20261203T130604Z
+DTSTAMP:20261204T193502Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cierra: Servicio Nacional del Patrimonio Cultural: Fondo Subsidio
@@ -117,5 +105,27 @@ DESCRIPTION:Servicio Nacional del Patrimonio Cultural - SERPAT\n$1.515.64
  -fspm
 URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-serpat-fsp
  m
+END:VEVENT
+BEGIN:VEVENT
+UID:nov-n-8ff1877e4731@radar-fondos
+DTSTAMP:20261204T193502Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Posible cierre (verificar): Organizaciones de Ñuble podrán acce
+ der a $15 millones para proyectos ambientales: postulaciones cierran el 
+ 22 de diciembre
+DESCRIPTION:Fecha detectada automáticamente en: Radio Contacto 90.7 FM\n
+ https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjFTMzFobmIteG9wTDZ
+ SUjVjWXViTFF5eGRqVmxYYXZOdG9uVTFIbjAwX3ZmWmJ5Z0xQR0ZLRnpOTTdXWVBxRjI5NXE
+ za0hCc1UtblpWLTNoa21XaGxRdmd4WkR5MnU2ajZGNVFBZUZPSmlHY1E5TFhnXzV4RTk3c20
+ 0S0NCMnM1WXhkNmkzU0QyT2VpYW5IX3dzSHphZVg4Y3pYVU1tY2pRclFNYkoyUXA5alNxU0p
+ KeE9WNk41Nms1cENPLUkta3N4Q1oyVWw2Yzc4OG1pQzE1b0JCdFlGUzdtTDdVak0wTDBUNU9
+ n?oc=5
+URL:https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjFTMzFobmIteG9w
+ TDZSUjVjWXViTFF5eGRqVmxYYXZOdG9uVTFIbjAwX3ZmWmJ5Z0xQR0ZLRnpOTTdXWVBxRjI5
+ NXEza0hCc1UtblpWLTNoa21XaGxRdmd4WkR5MnU2ajZGNVFBZUZPSmlHY1E5TFhnXzV4RTk3
+ c200S0NCMnM1WXhkNmkzU0QyT2VpYW5IX3dzSHphZVg4Y3pYVU1tY2pRclFNYkoyUXA5alNx
+ U0pKeE9WNk41Nms1cENPLUkta3N4Q1oyVWw2Yzc4OG1pQzE1b0JCdFlGUzdtTDdVak0wTDBU
+ NU9n?oc=5
 END:VEVENT
 END:VCALENDAR

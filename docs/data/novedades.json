@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-03T13:06:04+00:00",
- "hoy": "2026-12-03",
+ "actualizado": "2026-12-04T19:35:02+00:00",
+ "hoy": "2026-12-04",
  "regiones": [
   "Metropolitana"
  ],
@@ -8,6 +8,58 @@
   "Providencia"
  ],
  "novedades": [
+  {
+   "id": "n-8ff1877e4731",
+   "tipo": "noticia",
+   "titulo": "Organizaciones de Ñuble podrán acceder a $15 millones para proyectos ambientales: postulaciones cierran el 22 de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjFTMzFobmIteG9wTDZSUjVjWXViTFF5eGRqVmxYYXZOdG9uVTFIbjAwX3ZmWmJ5Z0xQR0ZLRnpOTTdXWVBxRjI5NXEza0hCc1UtblpWLTNoa21XaGxRdmd4WkR5MnU2ajZGNVFBZUZPSmlHY1E5TFhnXzV4RTk3c200S0NCMnM1WXhkNmkzU0QyT2VpYW5IX3dzSHphZVg4Y3pYVU1tY2pRclFNYkoyUXA5alNxU0pKeE9WNk41Nms1cENPLUkta3N4Q1oyVWw2Yzc4OG1pQzE1b0JCdFlGUzdtTDdVak0wTDBUNU9n?oc=5",
+   "fecha": "2026-12-04",
+   "fuente": "Radio Contacto 90.7 FM",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": "2026-12-22",
+   "puntaje": 6,
+   "detectado": "2026-12-04"
+  },
+  {
+   "id": "p-14bc4390276f",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: FONDEVE Providencia",
+   "url": "https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html",
+   "fecha": "2026-12-04",
+   "fuente": "FONDEVE Providencia",
+   "nivel": "Comunal",
+   "extracto": "Este sábado 5 de diciembre llega la 1° Feria Comunal de la Niñez",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-04"
+  },
+  {
+   "id": "p-a7c428951906",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: ¿Cómo postulo al FONDEVE? (Providencia)",
+   "url": "https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve",
+   "fecha": "2026-12-04",
+   "fuente": "¿Cómo postulo al FONDEVE? (Providencia)",
+   "nivel": "Comunal",
+   "extracto": "Este sábado 5 de diciembre llega la 1° Feria Comunal de la Niñez",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-04"
+  },
+  {
+   "id": "n-13af60a128b6",
+   "tipo": "noticia",
+   "titulo": "Estudiantes de Inacap apoyaron ejecución de proyectos de Fondo Concursable Aguas Décima en barrios",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUVItNWk1MElRTktvaEVHcFluSmVMekQ3R1NyeGdZWEhFOGVtQUt6NkZSRVYxeUloczg4U0o2ODNpektLLVFfbnFFcnF0dFZNVVJzbF9UdExuYk5yeWtsbWZ1cXlJa2wwZUZTNTR0RXMybzlLelM0QkpJLXltTnltUlNoVmU4cWFEYVA3RDE1eE1IdzhiZm1kcy1OU2d5c3Z6OFVxSEFmTXp1WklYc0JGTjE5ejFMVG51b3VGYV9EN2ptWTBoQ0gxS01QcERsUWR4ZTRsMFNYVG9nR2JPSGVfMVVWbllkTHE5S2xLYTF3?oc=5",
+   "fecha": "2026-12-03",
+   "fuente": "Diario de Valdivia",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-04"
+  },
   {
    "id": "p-5bbac3158836",
    "tipo": "cambio_pagina",
