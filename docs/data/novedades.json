@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-04T19:35:02+00:00",
- "hoy": "2026-12-04",
+ "actualizado": "2026-12-05T19:02:43+00:00",
+ "hoy": "2026-12-05",
  "regiones": [
   "Metropolitana"
  ],
@@ -163,6 +163,19 @@
    "cierre_detectado": null,
    "puntaje": 3,
    "detectado": "2026-11-30"
+  },
+  {
+   "id": "n-505084341a6a",
+   "tipo": "noticia",
+   "titulo": "Convenios de Colaboración Fondeve",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PdnYwckNoN2NHXzQzNzgwdjJxLXkweGdRUXJoa1ZtemVmcUVzbGpWSFdkaVJGbl9aOHlNVXpSRmdkWlpKRU1sVzZqUm1xNkd0TllPUTBPNnRUQ3lYSHFweTFSc3VjQUxfRDk0?oc=5",
+   "fecha": "2026-11-13",
+   "fuente": "Providencia",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-05"
   },
   {
    "id": "n-03dd0f75bdca",
