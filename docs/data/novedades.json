@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-05T19:02:43+00:00",
- "hoy": "2026-12-05",
+ "actualizado": "2026-12-06T19:01:00+00:00",
+ "hoy": "2026-12-06",
  "regiones": [
   "Metropolitana"
  ],
@@ -176,6 +176,19 @@
    "cierre_detectado": null,
    "puntaje": 3,
    "detectado": "2026-12-05"
+  },
+  {
+   "id": "n-938be4af3c8e",
+   "tipo": "noticia",
+   "titulo": "Servicio de Desarrollo de Proyectos con Recursos del Fondo de Desarrollo Vecinal - FONDEVE",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wZVZ0NXBtS0E5MlBTMHRvelpMMXJpWmFTS25uMmlEVE03Tm9mUk9wanRDOUFXQkdvOTR4dnZuQngyRFIzRGVudUFMWjZvQnJaOVVtNDk5cTk1bkctNUdZRlJSQ2dBcTY4cmxUMHRn?oc=5",
+   "fecha": "2026-11-13",
+   "fuente": "Providencia",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-06"
   },
   {
    "id": "n-03dd0f75bdca",
