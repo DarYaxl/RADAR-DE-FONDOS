@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-08T22:12:20+00:00",
- "hoy": "2026-12-08",
+ "actualizado": "2026-12-10T01:16:04+00:00",
+ "hoy": "2026-12-09",
  "regiones": [
   "Metropolitana"
  ],
@@ -124,6 +124,19 @@
    "cierre_detectado": "2026-11-30",
    "puntaje": 5,
    "detectado": "2026-11-30"
+  },
+  {
+   "id": "n-db02a7b463a8",
+   "tipo": "noticia",
+   "titulo": "Este lunes 23 de noviembre te invitamos a participar en la Feria de Fondos Concursables para Organizaciones, un espacio para conocer distintas alternativas de financiamiento disponibles para el 2027. Acércate al Boulevard Municipal, entre las 10:00 y las",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTDd3Z3U1MGtxMy1MTzhid09nbmFHSkR0R3MtZXhEWG1VZHI5TXJzMnlSc3VGYnEtRWZYTUZITmwtYUhDZ3AwdVAzWjloSFp3Q3c?oc=5",
+   "fecha": "2026-11-20",
+   "fuente": "Instagram",
+   "nivel": "",
+   "extracto": "",
+   "cierre_detectado": null,
+   "puntaje": 4,
+   "detectado": "2026-12-09"
   },
   {
    "id": "n-aee2afa28cf2",
