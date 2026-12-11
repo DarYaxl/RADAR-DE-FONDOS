@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-10T01:16:04+00:00",
- "hoy": "2026-12-09",
+ "actualizado": "2026-12-11T04:06:06+00:00",
+ "hoy": "2026-12-11",
  "regiones": [
   "Metropolitana"
  ],
@@ -8,6 +8,32 @@
   "Providencia"
  ],
  "novedades": [
+  {
+   "id": "p-8a95574ee068",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: FONDEVE Providencia",
+   "url": "https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html",
+   "fecha": "2026-12-11",
+   "fuente": "FONDEVE Providencia",
+   "nivel": "Comunal",
+   "extracto": "Te invitamos a reciclar tus artículos eléctricos y electrónicos este 18 y 19 de diciembre",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-11"
+  },
+  {
+   "id": "p-5df7aeb826fe",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: ¿Cómo postulo al FONDEVE? (Providencia)",
+   "url": "https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve",
+   "fecha": "2026-12-11",
+   "fuente": "¿Cómo postulo al FONDEVE? (Providencia)",
+   "nivel": "Comunal",
+   "extracto": "Te invitamos a reciclar tus artículos eléctricos y electrónicos este 18 y 19 de diciembre",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-11"
+  },
   {
    "id": "n-8ff1877e4731",
    "tipo": "noticia",
