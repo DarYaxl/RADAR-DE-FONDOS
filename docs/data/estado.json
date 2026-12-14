@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-12-13T02:32:50+00:00",
+ "actualizado": "2026-12-14T02:19:38+00:00",
  "fuentes": {
   "fondos.gob.cl": {
    "ok": false,
    "detalle": "Error: No se pudo descargar https://www.fondos.gob.cl/: 403 Client Error: Forbidden for url: https://www.fondos.gob.cl/. Se muestran los datos de la revisión anterior.",
    "cantidad": 176,
-   "revisado": "2026-12-13T02:32:26+00:00",
+   "revisado": "2026-12-14T02:19:13+00:00",
    "ultimo_exito": "2026-12-03T13:05:14+00:00"
   },
   "Google Noticias": {
    "ok": true,
    "detalle": "OK",
    "cantidad": 6,
-   "revisado": "2026-12-13T02:32:26+00:00",
-   "ultimo_exito": "2026-12-13T02:32:26+00:00"
+   "revisado": "2026-12-14T02:19:13+00:00",
+   "ultimo_exito": "2026-12-14T02:19:13+00:00"
   },
   "Sitios oficiales (WordPress)": {
    "ok": true,
    "detalle": "OK",
    "cantidad": 4,
-   "revisado": "2026-12-13T02:32:26+00:00",
-   "ultimo_exito": "2026-12-13T02:32:26+00:00"
+   "revisado": "2026-12-14T02:19:13+00:00",
+   "ultimo_exito": "2026-12-14T02:19:13+00:00"
   },
   "Páginas vigiladas": {
    "ok": true,
    "detalle": "OK",
    "cantidad": 0,
-   "revisado": "2026-12-13T02:32:26+00:00",
-   "ultimo_exito": "2026-12-13T02:32:26+00:00"
+   "revisado": "2026-12-14T02:19:13+00:00",
+   "ultimo_exito": "2026-12-14T02:19:13+00:00"
   }
  },
  "paginas": {
@@ -41,7 +41,7 @@
     "96be654a7a",
     "be930b0bf6"
    ],
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-13",
    "cambio": null
   },
   "https://comunidadactiva.gobiernosantiago.cl/documentos-2026/": {
@@ -384,7 +384,7 @@
     "6d3430f95f",
     "6d3430f95f"
    ],
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-13",
    "cambio": null
   },
   "https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html": {
@@ -445,7 +445,7 @@
     "59a8c6ba75",
     "e7555195cc"
    ],
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-13",
    "cambio": "2026-12-11"
   },
   "https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve": {
@@ -504,7 +504,7 @@
     "59a8c6ba75",
     "e7555195cc"
    ],
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-13",
    "cambio": "2026-12-11"
   },
   "https://providencia.cl/provi/site/artic/20191009/pags/20191009171113.html": {
@@ -651,7 +651,7 @@
     "2861aed02b",
     "623d54347b"
    ],
-   "revisado": "2026-12-12",
+   "revisado": "2026-12-13",
    "cambio": null
   }
  },
