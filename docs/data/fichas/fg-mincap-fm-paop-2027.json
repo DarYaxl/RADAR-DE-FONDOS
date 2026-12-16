@@ -1,0 +1,83 @@
+{
+ "id": "fg-mincap-fm-paop-2027",
+ "origen": "fondos.gob.cl",
+ "nombre": "Fondo de la Música: Programa de Apoyo a las Orquestas Populares",
+ "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Arte y cultura"
+ ],
+ "estado": "abierto",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-12-04",
+ "fecha_cierre": "2027-01-06",
+ "cronograma": [
+  {
+   "fecha": "2026-12-04",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2027-01-06",
+   "hito": "Fecha de cierre de postulaciones"
+  }
+ ],
+ "monto_texto": "$60.000.000",
+ "monto_min": 60000000,
+ "monto_max": 60000000,
+ "descripcion": "Esta convocatoria tiene por objetivo el financiamiento parcial a proyectos con el fin de apoyar el desarrollo de orquestas profesionales populares, su funcionamiento, gestión de programaciones oficiales y de extensión, en el entendido que se trata de faros irradiadores del movimiento artístico musical y cultural en su ámbito de acción y motores de una formación profesional de excelencia para jóvenes músicos.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Podrán postular a esta convocatoria: Las Corporaciones o Asociaciones constituidas conforme a lo dispuesto en el Título XXXIII del Libro I del Código Civil, y Fundaciones sin fines de lucro, siempre que no se encuentren en situación de incompatibilidad, y las Municipalidades que desarrollen actividades corales y de formación de orquestas, especialmente a nivel infantil y juvenil, tanto en el ámbito escolar como extraescolar, incluyendo bandas instrumentales.\nEn el caso de las personas jurídicas privadas, su objeto social o fines que establecen los estatutos o el acta de su constitución deben ser pertinentes con las actividades que forman parte del proyecto que está postulando dicha entidad."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "Monto máximo por proyecto: $60.000.000.-\nAl menos el 20% respecto del monto solicitado al Fondo. Puede ser:\n• Propio o de terceros; y\n• Al menos el 50% del cofinanciamiento obligatorio deberá ser aportado en dinero. El porcentaje restante se podrá aportar en dinero o en servicios valorados adecuadamente según precio de mercado.\nNo se considerará como parte del cofinanciamiento obligatorio los aportes en bienes valorados."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "Sólo se podrá postular digitalmente a través de la página web www.fondosdecultura.gob.cl (https://www.fondosdecultura.cl/) . Para postular se deberá seguir los siguientes pasos:\n• Inscribirse en “Perfil Cultura”, plataforma de registro habilitada en www.fondosdecultura.gob.cl (https://www.fondosdecultura.cl/) . Para estos efectos se deberá requerir una clave en el sitio web indicado y se deberá completar todos los campos obligatorios;\n• Seleccionar la convocatoria elegida.\n• Completar el FUP de acuerdo a las condiciones y requisitos dispuestos en el mismo y en las presentes bases, lo que incluye adjuntar los documentos requeridos en estas bases.\n• Validar y enviar la postulación través de la plataforma digital dispuesta en la página web www.fondosdecultura.gob.cl (https://www.fondosdecultura.cl/)"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "• El Fondo elegido debe ser pertinente con la postulación.\n• Cumplir con las restricciones del capítulo I de las presentes bases.\n• Cumplir con el tipo de persona que puede postular.\n• Postulante o alguna de las personas que forma parte de la postulación, no esté(n) afectas a alguna situación de incompatibilidad.\n• Se haya cumplido con el cofinanciamiento obligatorio.\n• El proyecto debe cumplir con las condiciones de duración dispuestas en las bases.\n• Se haya acompañado o llenado completamente el FUP.\n• Adjuntar, en caso de corresponder, los antecedentes individualizados como “documentos mínimos de postulación”, indicados en el Anexo N° 2 de las presentes bases.\n• Postulación enviada dentro de plazo.\nSi la postulación no se ajusta a los requisitos mínimos, será declarada fuera de bases a través del respectivo acto administrativo."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Documentos mínimos de postulación: Estos documentos resguardan aspectos mínimos de cada uno de los proyectos postulados, por lo que se deberán presentar únicamente en la etapa de postulación. Son de carácter taxativo, por lo que en caso de faltar cualquiera de ellos, la postulación será declarada fuera de convocatoria.\n• Autorización de derechos de autor (si corresponde)\n• Individualización de directores, administradores, representantes, constituyentes, accionistas y/o socios titulares, según sea el caso (si corresponde)\n• Cartas de compromiso de los integrantes del “equipo de trabajo” (si corresponde)\n• Carta de consentimiento de Comunidad Indígena (si corresponde)\n• Estatutos o acta de constitución en caso que el responsable sea una persona jurídica privada\n• Carta que de cuenta del funcionamiento de la Orquesta\n• Carta de acreditación de horas de ensayo\n• Carta de cofinanciamiento obligatorio\n• Carta de compromiso de vigencia de la Orquesta\n• Acreditación del tipo de Persona Jurídica\n• Formulario de Hitos Programáticos\n• Certificado de inhabilidades para trabajar con menores de edad, en caso de que el proyecto considere el trabajo con menores de edad.\nDocumentos necesarios para la evaluación: Estos documentos son indispensables para la correcta ejecución de las actividades del proyecto, considerando su contenido, la naturaleza de la convocatoria y los criterios de evaluación y selección señalados en las presentes bases, por lo que deberán ser presentados únicamente en la etapa de postulación. Si no se presentan afectará la evaluación del proyecto.\n• Nómina de músicos oficiales de la orquesta\n• Demo de interpretación obras nacionales\n• Demo de interpretación libre de la orquesta\n• Documento que acredite 12 presentaciones anuales\n• Actividades de Mediación\n• Documento que acredite estrategia de desarrollo de audiencias\n• Delimitación de cargos\n• Repertorio de Programación\n• Comisión Técnica Artística representante por filas o familia\n• Plan de gestión"
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Viabilidad: Evalúa la coherencia entre los antecedentes, objetivos y programa propuesto, así como la adecuación, pertinencia y viabilidad de la solicitud financiera en relación con la amplitud de las actividades, considerando la gestión de recursos para las remuneraciones de los integrantes de la orquesta y la planificación de los gastos operacionales necesarios para su funcionamiento integral. 10%.\nCurrículo: Evalúa las competencias y la experiencia acreditadas del responsable, miembros del equipo de trabajo y/u otros participantes en relación con las actividades a desarrollar por cada uno de ellos en el proyecto en el contexto en que se desarrolla. 25%.\nCalidad: Evalúa la Calidad Musical, excelencia artística y pertinencia de la propuesta, incluyendo sus objetivos, actividades, resultados esperados, antecedentes de la institución que postula y a la orquesta que forma parte del proyecto en el contexto en el que éste se desarrolla. Además, evalúa el aporte del proyecto al desarrollo sociocultural del territorio en el que se ejecuta, considerando especialmente su cobertura, su proyección y que contribuya a facilitar el acceso del público objetivo. También evalúa la factibilidad técnica de implementación de la propuesta a partir del Plan de Gestión presentado.30%.\nImpacto: Evalúa el aporte del proyecto en el campo artístico y cultural en que se inscribe. Se valorará el alcance de las actividades del programa, público objetivo al que atañe, sus actividades de extensión fuera de la región y el grado de descentralización de las mismas. 35%.\nRevisar dimensiones, indicadores y porcentajes en bases de la convocatoria."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Disponibles en:\nhttps://www.fondosdecultura.cl/wp-content/uploads/2026/12/Bases-Orquestas-Populares-2027.pdf"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Dirigirse a:\nhttps://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/mincap/fm_paop_2027/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "www.fondosdecultura.gob.cl",
+   "url": "https://www.fondosdecultura.cl/"
+  },
+  {
+   "texto": "https://www.fondosdecultura.cl/wp-content/uploads/2026/12/Bases-Orquestas-Populares-2027.pdf",
+   "url": "https://www.fondosdecultura.cl/wp-content/uploads/2026/12/Bases-Orquestas-Populares-2027.pdf"
+  },
+  {
+   "texto": "https://siac.cultura.gob.cl/formulariosiac",
+   "url": "https://siac.cultura.gob.cl/formulariosiac"
+  }
+ ],
+ "primera_vez": "2026-12-16",
+ "ultima_vez": "2026-12-16"
+}

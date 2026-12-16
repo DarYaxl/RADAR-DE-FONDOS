@@ -6,44 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Radar de Fondos – cierres
 X-WR-TIMEZONE:America/Santiago
 BEGIN:VEVENT
-UID:cierre-fg-mma-fpa-pinguino2027@radar-fondos
-DTSTAMP:20261215T081402Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Cierra: Concurso FPA 2026 para Realizar Censo Nacional del Pingü
- ino de Humboldt. Contribución a la Conservación del Pingüino de Humbo
- ldt
-DESCRIPTION:Ministerio del Medio Ambiente\n$110.000.000\nhttps://daryaxl.
- github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-fpa-pinguino2027
-URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-fpa-pi
- nguino2027
-END:VEVENT
-BEGIN:VEVENT
-UID:cierre-fg-mma-ial-forjadores-fpa2027@radar-fondos
-DTSTAMP:20261215T081402Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Cierra: Concurso FPA 2027: Iniciativas Ambientales Locales para G
- rupos de Forjadores Ambientales
-DESCRIPTION:Ministerio del Medio Ambiente\n$1.000.000\nhttps://daryaxl.gi
- thub.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-ial-forjadores-fpa2027
-URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-ial-fo
- rjadores-fpa2027
-END:VEVENT
-BEGIN:VEVENT
-UID:cierre-fg-ciencia-economia-frpd20262@radar-fondos
-DTSTAMP:20261215T081402Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Cierra: Llamado a postulación FRPD / 2026 / Segunda Convocatoria
-DESCRIPTION:MinCiencia-MinEconomia\nNo aplica\nhttps://daryaxl.github.io/
- RADAR-DE-FONDOS/fondo.html?id=fg-ciencia-economia-frpd20262
-URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-ciencia-ec
- onomia-frpd20262
-END:VEVENT
-BEGIN:VEVENT
 UID:cierre-fg-mincap-paami2027@radar-fondos
-DTSTAMP:20261215T081402Z
+DTSTAMP:20261216T045626Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cierra: Fondo Audiovisual: Programa de Apoyo para la Asistencia a
@@ -56,8 +20,21 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-paa
  mi2027
 END:VEVENT
 BEGIN:VEVENT
+UID:cierre-fg-mma-fpa-pinguino2027@radar-fondos
+DTSTAMP:20261216T045626Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Cierra: Concurso FPA 2026 para Realizar Censo Nacional del Pingü
+ ino de Humboldt. Contribución a la Conservación del Pingüino de Humbo
+ ldt
+DESCRIPTION:Ministerio del Medio Ambiente\n$110.000.000\nhttps://daryaxl.
+ github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-fpa-pinguino2027
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-fpa-pi
+ nguino2027
+END:VEVENT
+BEGIN:VEVENT
 UID:cierre-fg-cnr-pequena-agricultura-mujeres@radar-fondos
-DTSTAMP:20261215T081402Z
+DTSTAMP:20261216T045626Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cierra: Concurso de pequeña agricultura para mujeres (Programa E
@@ -70,7 +47,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequen
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-atu2027@radar-fondos
-DTSTAMP:20261215T081402Z
+DTSTAMP:20261216T045626Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Cierra: Fondo de las Artes Escénicas: Apoyo a Teatros Universita
@@ -83,7 +60,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-atu
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-prochile-marcas-sectoriales@radar-fondos
-DTSTAMP:20261215T081402Z
+DTSTAMP:20261216T045626Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Cierra: CONCURSO MARCAS SECTORIALES
@@ -94,8 +71,60 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-prochile-m
  arcas-sectoriales
 END:VEVENT
 BEGIN:VEVENT
+UID:cierre-fg-mincap-fm-cn-2027@radar-fondos
+DTSTAMP:20261216T045626Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Cierra: Fondo de la Música: Programa de Apoyo a Coros 2027 Nacio
+ nal
+DESCRIPTION:Ministerio de las Culturas\, las Artes y el Patrimonio\n$25.0
+ 00.000\nhttps://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-minca
+ p-fm-cn-2027
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fm-
+ cn-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:cierre-fg-mincap-fm-paop-2027@radar-fondos
+DTSTAMP:20261216T045626Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Cierra: Fondo de la Música: Programa de Apoyo a las Orquestas Po
+ pulares
+DESCRIPTION:Ministerio de las Culturas\, las Artes y el Patrimonio\n$60.0
+ 00.000\nhttps://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-minca
+ p-fm-paop-2027
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fm-
+ paop-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:cierre-fg-mincap-fm-paopd-2027@radar-fondos
+DTSTAMP:20261216T045626Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Cierra: Fondo de la Música: Programa de Apoyo a las Orquestas Pr
+ ofesionales Doctas
+DESCRIPTION:Ministerio de las Culturas\, las Artes y el Patrimonio\n$150.
+ 000.000\nhttps://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-minc
+ ap-fm-paopd-2027
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fm-
+ paopd-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:cierre-fg-mincap-fondart-nacional-2027@radar-fondos
+DTSTAMP:20261216T045626Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Cierra: Circulación nacional e internacional de Fondart Nacional
+  2027 – Primer periodo
+DESCRIPTION:Ministerio de las Culturas\, las Artes y el Patrimonio\nEntre
+  $6.500.000 y $11.000.000\nhttps://daryaxl.github.io/RADAR-DE-FONDOS/fon
+ do.html?id=fg-mincap-fondart-nacional-2027
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fon
+ dart-nacional-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:cierre-fg-serpat-fspm@radar-fondos
-DTSTAMP:20261215T081402Z
+DTSTAMP:20261216T045626Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cierra: Servicio Nacional del Patrimonio Cultural: Fondo Subsidio
@@ -107,8 +136,21 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-serpat-fsp
  m
 END:VEVENT
 BEGIN:VEVENT
+UID:cierre-fg-mincap-mercadofoco-2027@radar-fondos
+DTSTAMP:20261216T045626Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Cierra: Convocatoria Línea de Asistencia Mercados FOCO 2027 – 
+ Fondo de la Música Nacional
+DESCRIPTION:Ministerio de las Culturas\, las Artes y el Patrimonio\nBenef
+ icios que entrega la convocatoria\nhttps://daryaxl.github.io/RADAR-DE-FO
+ NDOS/fondo.html?id=fg-mincap-mercadofoco-2027
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-mer
+ cadofoco-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:nov-n-8ff1877e4731@radar-fondos
-DTSTAMP:20261215T081402Z
+DTSTAMP:20261216T045626Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Posible cierre (verificar): Organizaciones de Ñuble podrán acce

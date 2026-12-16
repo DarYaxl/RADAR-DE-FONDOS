@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-15T08:14:02+00:00",
- "hoy": "2026-12-15",
+ "actualizado": "2026-12-16T04:56:26+00:00",
+ "hoy": "2026-12-16",
  "regiones": [
   "Metropolitana"
  ],
@@ -8,84 +8,6 @@
   "Providencia"
  ],
  "fondos": [
-  {
-   "id": "fg-mma-fpa-pinguino2027",
-   "origen": "fondos.gob.cl",
-   "nombre": "Concurso FPA 2026 para Realizar Censo Nacional del Pingüino de Humboldt. Contribución a la Conservación del Pingüino de Humboldt",
-   "institucion": "Ministerio del Medio Ambiente",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Medio Ambiente"
-   ],
-   "estado": "abierto",
-   "beneficiarios": "Persona Jurídica",
-   "fecha_inicio": "2026-10-29",
-   "fecha_cierre": "2026-12-15",
-   "monto_texto": "$110.000.000",
-   "monto_min": 110000000,
-   "monto_max": 110000000,
-   "descripcion": "A través de este concurso, el Ministerio del Medio Ambiente, por medio del Fondo de Protección Ambiental, busca contribuir a la recuperación, conservación y gestión del Pingüino de Humboldt (Spheniscus humboldti), mediante la generación de conocimiento sobre sus colonias y la promoción de buenas prácticas por parte de la comunidad.",
-   "pertinencia": "posible",
-   "tipos_org": [],
-   "url": "https://www.fondos.gob.cl/ficha/mma/fpa_pinguino2027/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-mma-ial-forjadores-fpa2027",
-   "origen": "fondos.gob.cl",
-   "nombre": "Concurso FPA 2027: Iniciativas Ambientales Locales para Grupos de Forjadores Ambientales",
-   "institucion": "Ministerio del Medio Ambiente",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Medio Ambiente"
-   ],
-   "estado": "abierto",
-   "beneficiarios": "Persona Jurídica",
-   "fecha_inicio": "2026-10-23",
-   "fecha_cierre": "2026-12-15",
-   "monto_texto": "$1.000.000",
-   "monto_min": 1000000,
-   "monto_max": 1000000,
-   "descripcion": "A través de este concurso, el Ministerio del Medio Ambiente, por medio del Fondo de Protección Ambiental, busca impulsar el desarrollo e implementación de Iniciativas Ambientales Locales por parte de los Grupos o Clubes de Forjadores Ambientales, promoviendo la educación ambiental, la participación ciudadana y la ejecución de acciones concretas orientadas a abordar problemáticas ambientales presentes en sus territorios, contribuyendo al cumplimiento de los objetivos del Fondo de Protección Ambiental a nivel local.",
-   "pertinencia": "comunitaria",
-   "tipos_org": [
-    "territorial",
-    "funcional"
-   ],
-   "url": "https://www.fondos.gob.cl/ficha/mma/ial_forjadores_fpa2027/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-ciencia-economia-frpd20262",
-   "origen": "fondos.gob.cl",
-   "nombre": "Llamado a postulación FRPD / 2026 / Segunda Convocatoria",
-   "institucion": "MinCiencia-MinEconomia",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Investigación y desarrollo"
-   ],
-   "estado": "abierto",
-   "beneficiarios": "Persona Jurídica",
-   "fecha_inicio": "2026-12-03",
-   "fecha_cierre": "2026-12-15",
-   "monto_texto": "No aplica",
-   "monto_min": null,
-   "monto_max": null,
-   "descripcion": "Esta convocatoria tiene por objeto identificar a las instituciones privadas sin fines de lucro que cumplan con los requisitos establecidos en el decreto supremo N° 1.699, de 2024, del Ministerio de Hacienda, para ser incorporadas en la resolución que las declara elegibles para recibir recursos del Fondo Regional para la Productividad y el Desarrollo (FRDP).\r\nImportante: Esta postulación no implica la asignación ni el traspaso directo de recursos. La inclusión en la resolución habilita a las instituciones para participar en los procesos concursables que los Gobiernos Regionales definan, conforme a la normativa vigente.",
-   "pertinencia": "posible",
-   "tipos_org": [],
-   "url": "https://www.fondos.gob.cl/ficha/ciencia-economia/frpd20262/",
-   "url_postulacion": null,
-   "primera_vez": "2026-12-03",
-   "ultima_vez": "2026-12-15"
-  },
   {
    "id": "fg-mincap-paami2027",
    "origen": "fondos.gob.cl",
@@ -109,7 +31,32 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/paami2027/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
+  },
+  {
+   "id": "fg-mma-fpa-pinguino2027",
+   "origen": "fondos.gob.cl",
+   "nombre": "Concurso FPA 2026 para Realizar Censo Nacional del Pingüino de Humboldt. Contribución a la Conservación del Pingüino de Humboldt",
+   "institucion": "Ministerio del Medio Ambiente",
+   "nivel": "Nacional",
+   "regiones": [],
+   "categorias": [
+    "Medio Ambiente"
+   ],
+   "estado": "abierto",
+   "beneficiarios": "Persona Jurídica",
+   "fecha_inicio": "2026-10-29",
+   "fecha_cierre": "2026-12-22",
+   "monto_texto": "$110.000.000",
+   "monto_min": 110000000,
+   "monto_max": 110000000,
+   "descripcion": "A través de este concurso, el Ministerio del Medio Ambiente, por medio del Fondo de Protección Ambiental, busca contribuir a la recuperación, conservación y gestión del Pingüino de Humboldt (Spheniscus humboldti), mediante la generación de conocimiento sobre sus colonias y la promoción de buenas prácticas por parte de la comunidad.",
+   "pertinencia": "posible",
+   "tipos_org": [],
+   "url": "https://www.fondos.gob.cl/ficha/mma/fpa_pinguino2027/",
+   "url_postulacion": null,
+   "primera_vez": "2026-11-30",
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-cnr-pequena-agricultura-mujeres",
@@ -134,7 +81,7 @@
    "url": "https://www.fondos.gob.cl/ficha/cnr/pequena-agricultura-mujeres/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-atu2027",
@@ -159,7 +106,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/atu2027/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-prochile-marcas-sectoriales",
@@ -184,7 +131,134 @@
    "url": "https://www.fondos.gob.cl/ficha/prochile/marcas-sectoriales/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
+  },
+  {
+   "id": "fg-mincap-fm-cn-2027",
+   "origen": "fondos.gob.cl",
+   "nombre": "Fondo de la Música: Programa de Apoyo a Coros 2027 Nacional",
+   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+   "nivel": "Nacional",
+   "regiones": [],
+   "categorias": [
+    "Arte y cultura"
+   ],
+   "estado": "abierto",
+   "beneficiarios": "Persona Jurídica",
+   "fecha_inicio": "2026-12-04",
+   "fecha_cierre": "2027-01-06",
+   "monto_texto": "$25.000.000",
+   "monto_min": 25000000,
+   "monto_max": 25000000,
+   "descripcion": "El Ministerio de las Culturas, las Artes y el Patrimonio, a través del Fondo de la Música Nacional, abre la convocatoria para postular al Programa de Apoyo a Coros 2027.\r\n\r\nEsta convocatoria tiene por objetivo otorgar financiamiento parcial a proyectos que promuevan el desarrollo de la práctica coral y contribuyan al fortalecimiento del movimiento coral en Chile. Las iniciativas deberán fomentar la actividad artística, musical y cultural en su entorno, así como el fomento a la profesionalización de los músicos que integran las agrupaciones participantes.\r\n\r\nEl proyecto deberá comenzar a ejecutarse entre el 01 de febrero y el 30 de abril de 2027, en la fecha indicada en la postulación y en un plazo máximo de 12 meses, de acuerdo a lo establecido en el respectivo convenio de ejecución del proyecto.",
+   "pertinencia": "posible",
+   "tipos_org": [
+    "funcional"
+   ],
+   "url": "https://www.fondos.gob.cl/ficha/mincap/fm_cn_2027/",
+   "url_postulacion": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16"
+  },
+  {
+   "id": "fg-mincap-fm-paop-2027",
+   "origen": "fondos.gob.cl",
+   "nombre": "Fondo de la Música: Programa de Apoyo a las Orquestas Populares",
+   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+   "nivel": "Nacional",
+   "regiones": [],
+   "categorias": [
+    "Arte y cultura"
+   ],
+   "estado": "abierto",
+   "beneficiarios": "Persona Jurídica",
+   "fecha_inicio": "2026-12-04",
+   "fecha_cierre": "2027-01-06",
+   "monto_texto": "$60.000.000",
+   "monto_min": 60000000,
+   "monto_max": 60000000,
+   "descripcion": "Esta convocatoria tiene por objetivo el financiamiento parcial a proyectos con el fin de apoyar el desarrollo de orquestas profesionales populares, su funcionamiento, gestión de programaciones oficiales y de extensión, en el entendido que se trata de faros irradiadores del movimiento artístico musical y cultural en su ámbito de acción y motores de una formación profesional de excelencia para jóvenes músicos.",
+   "pertinencia": "posible",
+   "tipos_org": [],
+   "url": "https://www.fondos.gob.cl/ficha/mincap/fm_paop_2027/",
+   "url_postulacion": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16"
+  },
+  {
+   "id": "fg-mincap-fm-paopd-2027",
+   "origen": "fondos.gob.cl",
+   "nombre": "Fondo de la Música: Programa de Apoyo a las Orquestas Profesionales Doctas",
+   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+   "nivel": "Nacional",
+   "regiones": [],
+   "categorias": [
+    "Arte y cultura"
+   ],
+   "estado": "abierto",
+   "beneficiarios": "Persona Jurídica",
+   "fecha_inicio": "2026-12-04",
+   "fecha_cierre": "2027-01-06",
+   "monto_texto": "$150.000.000",
+   "monto_min": 150000000,
+   "monto_max": 150000000,
+   "descripcion": "Esta convocatoria tiene por objetivo el financiamiento parcial a proyectos con el fin de apoyar el desarrollo de orquestas profesionales doctas, su funcionamiento, gestión de temporadas oficiales y de extensión, que releve la intención de fomentar y difundir obras nacionales, idealmente desde 1950 en adelante y estrenos, con el fin de crear un círculo virtuoso para la cadena de valor de la música nacional, en el entendido que se trata de faros irradiadores del movimiento artístico musical y cultural en su ámbito de acción y motores de una formación profesional de excelencia para jóvenes músicos.",
+   "pertinencia": "posible",
+   "tipos_org": [],
+   "url": "https://www.fondos.gob.cl/ficha/mincap/fm_paopd_2027/",
+   "url_postulacion": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16"
+  },
+  {
+   "id": "fg-mincap-lat-2027",
+   "origen": "fondos.gob.cl",
+   "nombre": "Fondo del Libro y la Lectura: Línea de Apoyo a la Traducción 2027",
+   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+   "nivel": "Nacional",
+   "regiones": [],
+   "categorias": [
+    "Arte y cultura"
+   ],
+   "estado": "abierto",
+   "beneficiarios": "Persona Natural",
+   "fecha_inicio": "2026-12-04",
+   "fecha_cierre": "2027-01-06",
+   "monto_texto": "$4.000.000",
+   "monto_min": 4000000,
+   "monto_max": 4000000,
+   "descripcion": "El Ministerio de las Culturas, las Artes y el Patrimonio anuncia la apertura de la convocatoria 2027 de la Línea de Apoyo a la Traducción, del Fondo del Libro y la Lectura, instancia dirigida a traductores y traductoras nacionales o extranjeros con cédula de identidad otorgada por el Servicio de Registro Civil e Identificación de Chile, mayor de 18 años.\r\n\r\nEsta convocatoria busca fortalecer el trabajo y profesionalización de los traductores y traductoras nacionales con la intención de potenciar a Chile como un polo de traducción de otros idiomas al español. Contempla el financiamiento total o parcial de la traducción al español de obras escritas en otros idiomas, de autores chilenos o extranjeros, a realizarse por traductores chilenos o extranjeros residentes en el país, que tengan un excelente dominio del idioma castellano.",
+   "pertinencia": "otra",
+   "tipos_org": [],
+   "url": "https://www.fondos.gob.cl/ficha/mincap/lat_2027/",
+   "url_postulacion": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16"
+  },
+  {
+   "id": "fg-mincap-fondart-nacional-2027",
+   "origen": "fondos.gob.cl",
+   "nombre": "Circulación nacional e internacional de Fondart Nacional 2027 – Primer periodo",
+   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+   "nivel": "Internacional",
+   "regiones": [],
+   "categorias": [
+    "Arte y cultura"
+   ],
+   "estado": "abierto",
+   "beneficiarios": "Personas Naturales y Jurídicas",
+   "fecha_inicio": "2026-12-14",
+   "fecha_cierre": "2027-01-14",
+   "monto_texto": "Entre $6.500.000 y $11.000.000",
+   "monto_min": 6500000,
+   "monto_max": 11000000,
+   "descripcion": "Esta convocatoria tiene por objetivo el financiamiento total o parcial para proyectos de circulación presencial en calidad de invitado para la exhibición de obra/s o contenidos que se encuentren producidos al momento de la postulación. También es posible postular para asistir a procesos de residencia o experimentación artística, o programas de observación para Diseño, o mentorías en Artesanía. Los proyectos se deben inscribir en las disciplinas que atiende FONDART: Arquitectura, Artesanía, Artes de la Visualidad (artes visuales, fotografía y nuevos medios) y Diseño.\r\n\r\nEste primer llamado está dirigido a proyectos que tengan fecha de inicio de actividades entre el día 1 de abril y el 29 de octubre de 2027.\r\nLos proyectos pueden extenderse por hasta 6 meses.",
+   "pertinencia": "posible",
+   "tipos_org": [],
+   "url": "https://www.fondos.gob.cl/ficha/mincap/fondart_nacional_2027/",
+   "url_postulacion": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-serpat-fspm",
@@ -209,7 +283,34 @@
    "url": "https://www.fondos.gob.cl/ficha/serpat/fspm/",
    "url_postulacion": null,
    "primera_vez": "2026-12-03",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
+  },
+  {
+   "id": "fg-mincap-mercadofoco-2027",
+   "origen": "fondos.gob.cl",
+   "nombre": "Convocatoria Línea de Asistencia Mercados FOCO 2027 – Fondo de la Música Nacional",
+   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
+   "nivel": "Nacional",
+   "regiones": [],
+   "categorias": [
+    "Arte y cultura"
+   ],
+   "estado": "abierto",
+   "beneficiarios": "Personas Naturales y Jurídicas",
+   "fecha_inicio": "2026-11-20",
+   "fecha_cierre": "2027-07-14",
+   "monto_texto": "Beneficios que entrega la convocatoria",
+   "monto_min": null,
+   "monto_max": null,
+   "descripcion": "El Ministerio de las Culturas, las Artes y el Patrimonio, a través del Fondo para el Fomento de la Música Nacional, abre la convocatoria Mercados Foco 2027, iniciativa orientada a fortalecer la internacionalización de la música chilena mediante la participación de artistas, agrupaciones y agentes de la industria en mercados estratégicos de América y Europa.\r\nLa convocatoria busca potenciar la presencia y proyección internacional de la música nacional, facilitando la generación de redes, oportunidades de circulación, nuevos vínculos comerciales y espacios de promoción para proyectos musicales chilenos.",
+   "pertinencia": "posible",
+   "tipos_org": [
+    "funcional"
+   ],
+   "url": "https://www.fondos.gob.cl/ficha/mincap/mercadofoco-2027/",
+   "url_postulacion": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "cat-gore-rm-comunidad-activa",
@@ -245,7 +346,7 @@
    "url_postulacion": null,
    "ultimo_cambio_detectado": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "cat-providencia-fondeve",
@@ -274,7 +375,7 @@
    "url_postulacion": null,
    "ultimo_cambio_detectado": "2026-12-15",
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "cat-providencia-subvencion-municipal",
@@ -305,7 +406,35 @@
    "url_postulacion": null,
    "ultimo_cambio_detectado": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
+  },
+  {
+   "id": "fg-mma-ial-forjadores-fpa2027",
+   "origen": "fondos.gob.cl",
+   "nombre": "Concurso FPA 2027: Iniciativas Ambientales Locales para Grupos de Forjadores Ambientales",
+   "institucion": "Ministerio del Medio Ambiente",
+   "nivel": "Nacional",
+   "regiones": [],
+   "categorias": [
+    "Medio Ambiente"
+   ],
+   "estado": "cerrado",
+   "beneficiarios": "Persona Jurídica",
+   "fecha_inicio": "2026-10-23",
+   "fecha_cierre": "2026-12-15",
+   "monto_texto": "$1.000.000",
+   "monto_min": 1000000,
+   "monto_max": 1000000,
+   "descripcion": "A través de este concurso, el Ministerio del Medio Ambiente, por medio del Fondo de Protección Ambiental, busca impulsar el desarrollo e implementación de Iniciativas Ambientales Locales por parte de los Grupos o Clubes de Forjadores Ambientales, promoviendo la educación ambiental, la participación ciudadana y la ejecución de acciones concretas orientadas a abordar problemáticas ambientales presentes en sus territorios, contribuyendo al cumplimiento de los objetivos del Fondo de Protección Ambiental a nivel local.",
+   "pertinencia": "comunitaria",
+   "tipos_org": [
+    "territorial",
+    "funcional"
+   ],
+   "url": "https://www.fondos.gob.cl/ficha/mma/ial_forjadores_fpa2027/",
+   "url_postulacion": null,
+   "primera_vez": "2026-11-30",
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-cnr-soluciones-basadas-en-la-naturaleza",
@@ -330,7 +459,7 @@
    "url": "https://www.fondos.gob.cl/ficha/cnr/soluciones-basadas-en-la-naturaleza/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-cff2027",
@@ -355,7 +484,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/cff2027/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-anid-beca-doctrorado",
@@ -380,7 +509,7 @@
    "url": "https://www.fondos.gob.cl/ficha/anid/beca-doctrorado/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-paocc2026-ingreso",
@@ -407,7 +536,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/paocc2026-ingreso/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-paocc2026",
@@ -435,7 +564,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/paocc2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-minciencia-fiu-universitario",
@@ -462,7 +591,7 @@
    "url": "https://www.fondos.gob.cl/ficha/minciencia/fiu-universitario/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-ferialibro-infantil-2027",
@@ -487,7 +616,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/ferialibro_infantil_2027/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-serpat-asistencias-t-c3-a9cnicas",
@@ -514,7 +643,7 @@
    "url": "https://www.fondos.gob.cl/ficha/serpat/asistencias-t%c3%a9cnicas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fll-2027",
@@ -539,7 +668,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fll_2027/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-economia-creativa",
@@ -564,7 +693,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/economia-creativa/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-frankfurt2027",
@@ -589,7 +718,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/frankfurt2027/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-ind-fondeporte-2027",
@@ -617,7 +746,7 @@
    "url": "https://www.fondos.gob.cl/ficha/ind/fondeporte-2027/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-ind-ad-2026",
@@ -645,7 +774,7 @@
    "url": "https://www.fondos.gob.cl/ficha/ind/ad_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-agcid-cocch-mexico",
@@ -670,7 +799,7 @@
    "url": "https://www.fondos.gob.cl/ficha/agcid/cocch-mexico/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-narracion-2026",
@@ -695,7 +824,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/narracion_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-mercadosinternacionales-ventana",
@@ -720,7 +849,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/mercadosinternacionales-ventana/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subctci-ciencia-publica-cner",
@@ -747,7 +876,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subctci/ciencia_publica_cner/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subctci-ciencia-publica-dddccc",
@@ -774,7 +903,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subctci/ciencia_publica_dddccc/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subctci-ciencia-publica-parexp",
@@ -802,7 +931,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subctci/ciencia_publica_parexp/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mma-fpa-psc-2026",
@@ -830,7 +959,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mma/fpa_psc_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mma-fpa-psee-2026",
@@ -857,7 +986,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mma/fpa_psee_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mma-fpa-pspi-2026",
@@ -882,7 +1011,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mma/fpa_pspi_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-serpat-patrimonio2026",
@@ -907,7 +1036,7 @@
    "url": "https://www.fondos.gob.cl/ficha/serpat/patrimonio2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-serpat-serpat-regional",
@@ -932,7 +1061,7 @@
    "url": "https://www.fondos.gob.cl/ficha/serpat/serpat-regional/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-premioartesdelavisualidad",
@@ -959,7 +1088,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/premioartesdelavisualidad/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-pfpaudiovisual-2026",
@@ -984,7 +1113,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/pfpaudiovisual-2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-patrimonio-audiovisual2025",
@@ -1009,7 +1138,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/patrimonio-audiovisual2025/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-serpat-fpsm",
@@ -1034,7 +1163,7 @@
    "url": "https://www.fondos.gob.cl/ficha/serpat/fpsm/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subdere-tenencia-responsable",
@@ -1061,7 +1190,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subdere/tenencia-responsable/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-artes-escenicas",
@@ -1086,7 +1215,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/artes-escenicas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fartesescenicas-comunidades",
@@ -1111,7 +1240,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fartesescenicas-comunidades/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-cpprmn",
@@ -1136,7 +1265,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/cpprmn/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-injuv-compromisoj-2026",
@@ -1164,7 +1293,7 @@
    "url": "https://www.fondos.gob.cl/ficha/injuv/compromisoj_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-tray-art-esce-2026",
@@ -1191,7 +1320,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/tray_art_esce_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-premiso-aepr-2026",
@@ -1216,7 +1345,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/premiso_aepr_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-artesania-curatorialbienal",
@@ -1241,7 +1370,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/artesania_curatorialbienal/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-suseso-cuesoevaluadoresenseguridadysalud",
@@ -1268,7 +1397,7 @@
    "url": "https://www.fondos.gob.cl/ficha/suseso/cuesoevaluadoresenseguridadysalud/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-suseso-investigacioneinnovacion",
@@ -1293,7 +1422,7 @@
    "url": "https://www.fondos.gob.cl/ficha/suseso/investigacioneinnovacion/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-chile-crea-2027",
@@ -1318,7 +1447,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/chile_crea_2027/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-minmineria-pamma-at-2026",
@@ -1349,7 +1478,7 @@
    "url": "https://www.fondos.gob.cl/ficha/minmineria/pamma-at-2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-sernameg-equidad-de-genero",
@@ -1376,7 +1505,7 @@
    "url": "https://www.fondos.gob.cl/ficha/sernameg/equidad-de-genero/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-prochile-concursoindustriascreativas",
@@ -1401,7 +1530,7 @@
    "url": "https://www.fondos.gob.cl/ficha/prochile/concursoindustriascreativas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-prochile-concursoservicios",
@@ -1426,7 +1555,7 @@
    "url": "https://www.fondos.gob.cl/ficha/prochile/concursoservicios/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-prochile-concursosilvoagropecuario",
@@ -1451,7 +1580,7 @@
    "url": "https://www.fondos.gob.cl/ficha/prochile/concursosilvoagropecuario/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-participacionin-2026",
@@ -1476,7 +1605,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/participacionin_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-ridm-2026",
@@ -1501,7 +1630,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/ridm_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-cultura-mercadosin-2026",
@@ -1526,7 +1655,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/cultura_mercadosin_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-idfa-2026",
@@ -1551,7 +1680,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/idfa_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-mipcom-2026",
@@ -1576,7 +1705,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/mipcom_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-detalle-linkficha-fpes-2026",
@@ -1601,7 +1730,7 @@
    "url": "https://www.fondos.gob.cl/ficha/detalle/?LinkFicha=fpes_2026",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondelamusica-amf2026",
@@ -1626,7 +1755,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondelamusica-amf2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fm-luisadvis2026",
@@ -1651,7 +1780,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fm_luisadvis2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fa-apoyo-participacion-2026-3",
@@ -1676,7 +1805,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fa_apoyo_participacion_2026_3/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-ciencia-economia-frpd2026",
@@ -1701,7 +1830,7 @@
    "url": "https://www.fondos.gob.cl/ficha/ciencia-economia/frpd2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-csea-chile-2026",
@@ -1728,7 +1857,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/csea_chile-2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-sernac-fcac",
@@ -1753,7 +1882,7 @@
    "url": "https://www.fondos.gob.cl/ficha/sernac/fcac/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-circulacionmusicachilena2025",
@@ -1778,7 +1907,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/circulacionmusicachilena2025/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-minmineria-pamma-equipa",
@@ -1803,7 +1932,7 @@
    "url": "https://www.fondos.gob.cl/ficha/minmineria/pamma-equipa/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-mercadosinternacionales-sansebastian",
@@ -1828,7 +1957,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/mercadosinternacionales-sansebastian/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fa-tokyogameshow",
@@ -1853,7 +1982,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fa-tokyogameshow/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-mercadosinternacionales-veniceproductionbridge",
@@ -1878,7 +2007,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/mercadosinternacionales-veniceproductionbridge/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondoaudiovisual2026",
@@ -1905,7 +2034,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondoaudiovisual2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-libroylectura-adoai2",
@@ -1930,7 +2059,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/libroylectura-adoai2/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondart2026",
@@ -1955,7 +2084,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondart2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-artesescenicas-2026-2",
@@ -1980,7 +2109,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/artesescenicas-2026-2/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-feriadellibro-2026-2",
@@ -2005,7 +2134,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/feriadellibro-2026-2/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subint-presidente-de-la-republica",
@@ -2032,7 +2161,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subint/presidente-de-la-republica/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subevaso-fondo-recuperando-chile",
@@ -2057,7 +2186,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subevaso/fondo-recuperando-chile/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-enami-rr",
@@ -2082,7 +2211,7 @@
    "url": "https://www.fondos.gob.cl/ficha/enami/rr/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-cco-roberto-parra-2026",
@@ -2107,7 +2236,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/cco-roberto-parra-2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondodellibro-frankfurt2026",
@@ -2132,7 +2261,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondodellibro-frankfurt2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fae-asistencias-internacionales",
@@ -2157,7 +2286,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fae_asistencias_internacionales/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-dga-fiie",
@@ -2184,7 +2313,7 @@
    "url": "https://www.fondos.gob.cl/ficha/dga/fiie/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-segegob-ffoip",
@@ -2212,7 +2341,7 @@
    "url": "https://www.fondos.gob.cl/ficha/segegob/ffoip/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-segegob-ffmcs",
@@ -2240,7 +2369,7 @@
    "url": "https://www.fondos.gob.cl/ficha/segegob/ffmcs/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-premiosliterarios-2026",
@@ -2265,7 +2394,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/premiosliterarios-2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-senama-eleam2026",
@@ -2292,7 +2421,7 @@
    "url": "https://www.fondos.gob.cl/ficha/senama/eleam2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-snpc-bibliotecas-publicas",
@@ -2317,7 +2446,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/snpc-bibliotecas-publicas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-senapred-programagrd",
@@ -2342,7 +2471,7 @@
    "url": "https://www.fondos.gob.cl/ficha/senapred/programagrd/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-cnr-cnr-foua",
@@ -2367,7 +2496,7 @@
    "url": "https://www.fondos.gob.cl/ficha/cnr/cnr-foua/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-cntv-cntv-2026",
@@ -2394,7 +2523,7 @@
    "url": "https://www.fondos.gob.cl/ficha/cntv/cntv-2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fa-ei-chile",
@@ -2419,7 +2548,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fa-ei-chile/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-acmch2026",
@@ -2444,7 +2573,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/acmch2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-senadis-fonapi-2025",
@@ -2469,7 +2598,7 @@
    "url": "https://www.fondos.gob.cl/ficha/senadis/fonapi-2025/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-mifa2026",
@@ -2494,7 +2623,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/mifa2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-faudiovisual-sheffield",
@@ -2519,7 +2648,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/faudiovisual-sheffield/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-pq2027",
@@ -2544,7 +2673,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/pq2027/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-quirino2026",
@@ -2569,7 +2698,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/quirino2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-rree-fondoparaelfomentoexterior",
@@ -2596,7 +2725,7 @@
    "url": "https://www.fondos.gob.cl/ficha/rree/fondoparaelfomentoexterior/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-faudiovisual-guadalajara",
@@ -2621,7 +2750,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/faudiovisual-guadalajara/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mjydh-culturaysitios",
@@ -2648,7 +2777,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mjydh/culturaysitios/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-serpat-organizaciones-patrimoniales-ffop",
@@ -2673,7 +2802,7 @@
    "url": "https://www.fondos.gob.cl/ficha/serpat/organizaciones-patrimoniales-ffop/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-serpat-fpsm2",
@@ -2698,7 +2827,7 @@
    "url": "https://www.fondos.gob.cl/ficha/serpat/fpsm2/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-foco-wtf-circulart",
@@ -2723,7 +2852,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/foco-wtf-circulart/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-minmineria-pamma-inicia-prod-2026",
@@ -2748,7 +2877,7 @@
    "url": "https://www.fondos.gob.cl/ficha/minmineria/pamma-inicia-prod-2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-agcid-contraelhambreylapobreza",
@@ -2773,7 +2902,7 @@
    "url": "https://www.fondos.gob.cl/ficha/agcid/contraelhambreylapobreza/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-faudiovisual-conectafiction",
@@ -2798,7 +2927,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/faudiovisual-conectafiction/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-minternacionales-marche",
@@ -2823,7 +2952,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/minternacionales-marche/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-audiovisual-instancias-competitivas-formativas",
@@ -2848,7 +2977,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/audiovisual-instancias-competitivas-formativas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fll-feriaslibro2026",
@@ -2873,7 +3002,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fll-feriaslibro2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-libros-autores",
@@ -2898,7 +3027,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/libros-autores/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-paocc-2026",
@@ -2925,7 +3054,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/paocc_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-paocc-incorp-2026",
@@ -2950,7 +3079,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/paocc_incorp_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-teatrosuniversitarios",
@@ -2975,7 +3104,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/teatrosuniversitarios/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-circulacioninternacionalartesescenicas",
@@ -3000,7 +3129,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/circulacioninternacionalartesescenicas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-senadis-beca-nuevos",
@@ -3025,7 +3154,7 @@
    "url": "https://www.fondos.gob.cl/ficha/senadis/beca-nuevos/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-senadis-renovacionbecas",
@@ -3050,7 +3179,7 @@
    "url": "https://www.fondos.gob.cl/ficha/senadis/renovacionbecas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-paocc-renova-2026",
@@ -3075,7 +3204,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/paocc_renova_2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-bime-bogota",
@@ -3100,7 +3229,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/bime-bogota/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-serpat-patrimonio-mundial",
@@ -3125,7 +3254,7 @@
    "url": "https://www.fondos.gob.cl/ficha/serpat/patrimonio-mundial/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fia2026",
@@ -3150,7 +3279,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fia2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-mercados-internacionales-european-film-market",
@@ -3175,7 +3304,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/mercados-internacionales-european-film-market/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-libroylectura-adoai",
@@ -3200,7 +3329,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/libroylectura-adoai/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-jazzahead-classical",
@@ -3225,7 +3354,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/jazzahead-classical/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-frankfurt-curatorial",
@@ -3250,7 +3379,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/frankfurt-curatorial/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-continuidad2026",
@@ -3277,7 +3406,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/continuidad2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-ingreso2026",
@@ -3304,7 +3433,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/ingreso2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-foco2026",
@@ -3331,7 +3460,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/foco2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mma-fpr-2026",
@@ -3356,7 +3485,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mma/fpr-2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-senadis-recursosdeapoyoseducativos",
@@ -3381,7 +3510,7 @@
    "url": "https://www.fondos.gob.cl/ficha/senadis/recursosdeapoyoseducativos/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondodellibro-bolonia",
@@ -3406,7 +3535,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondodellibro-bolonia/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mma-fpa2026-psc",
@@ -3434,7 +3563,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mma/fpa2026-psc/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mma-fpa2026-psee",
@@ -3461,7 +3590,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mma/fpa2026-psee/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mma-fpa2026-pspi",
@@ -3486,7 +3615,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mma/fpa2026-pspi/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-coproducciones-artesescenicas",
@@ -3513,7 +3642,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/coproducciones-artesescenicas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-priae2025",
@@ -3538,7 +3667,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/priae2025/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-aepr2025",
@@ -3565,7 +3694,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/aepr2025/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mma-fpa-alto-del-carmen-biodiversidad",
@@ -3590,7 +3719,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mma/fpa-alto-del-carmen-biodiversidad/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mma-fpa-alto-del-carmen-hidrico",
@@ -3615,7 +3744,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mma/fpa-alto-del-carmen-hidrico/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-titereymarioneta",
@@ -3640,7 +3769,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/titereymarioneta/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-minciencia-cienciapublica-eventos-publicos",
@@ -3665,7 +3794,7 @@
    "url": "https://www.fondos.gob.cl/ficha/minciencia/cienciapublica-eventos-publicos/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subctci-laboratoriocienciaspublicas",
@@ -3692,7 +3821,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subctci/laboratoriocienciaspublicas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subctci-minciencia-desafiospublicos",
@@ -3717,7 +3846,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subctci/minciencia-desafiospublicos/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-encuentroscoreograficos",
@@ -3742,7 +3871,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/encuentroscoreograficos/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-convocatoria-dramaturgia",
@@ -3767,7 +3896,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/convocatoria-dramaturgia/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondartregional-culturas",
@@ -3792,7 +3921,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondartregional-culturas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-galeria-gabriela-mistral",
@@ -3817,7 +3946,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/galeria-gabriela-mistral/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondartregional",
@@ -3842,7 +3971,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondartregional/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondomusicaorq",
@@ -3867,7 +3996,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondomusicaorq/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondomusicaorqpopulares",
@@ -3892,7 +4021,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondomusicaorqpopulares/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondoartesescenicas",
@@ -3917,7 +4046,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondoartesescenicas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondodelamusica-coros",
@@ -3944,7 +4073,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondodelamusica-coros/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-cnac-ensayosav",
@@ -3969,7 +4098,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/cnac-ensayosav/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondoaudiovisual",
@@ -3994,7 +4123,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondoaudiovisual/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-idfa",
@@ -4019,7 +4148,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/idfa/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-mipcancun",
@@ -4044,7 +4173,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/mipcancun/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-festcomicylibro",
@@ -4069,7 +4198,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/festcomicylibro/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-artesescenicas",
@@ -4094,7 +4223,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/artesescenicas/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subctci-cienciapublica-dispositivos",
@@ -4122,7 +4251,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subctci/cienciapublica-dispositivos/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-subctci-cienciapublica-espacios",
@@ -4149,7 +4278,7 @@
    "url": "https://www.fondos.gob.cl/ficha/subctci/cienciapublica-espacios/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondodellibroylalectura",
@@ -4174,7 +4303,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondodellibroylalectura/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fondodelamusica2026",
@@ -4199,7 +4328,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fondodelamusica2026/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fmaudiovisual-2025",
@@ -4226,7 +4355,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fmaudiovisual-2025/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-artesdelavisualidad-venecia",
@@ -4251,7 +4380,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/artesdelavisualidad-venecia/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-trayectoria-aaee",
@@ -4276,7 +4405,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/trayectoria-aaee/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-ec-interdisciplinariedad",
@@ -4301,7 +4430,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/ec-interdisciplinariedad/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fa-dokleipzig",
@@ -4326,7 +4455,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fa-dokleipzig/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-fa-mipcomymipjr",
@@ -4351,7 +4480,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/fa-mipcomymipjr/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mincap-xxccmluisadvis",
@@ -4376,7 +4505,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mincap/xxccmluisadvis/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   },
   {
    "id": "fg-mejor-20ni-c3-b1ez-buneaspracticasresidencial-2025",
@@ -4403,209 +4532,7 @@
    "url": "https://www.fondos.gob.cl/ficha/mejor%20ni%c3%b1ez/buneaspracticasresidencial-2025/",
    "url_postulacion": null,
    "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-mincap-fa-empresaaudiovisual",
-   "origen": "fondos.gob.cl",
-   "nombre": "FONDO AUDIOVISUAL: FORTALECIMIENTO DE LA EMPRESA AUDIOVISUAL 2025",
-   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Arte y cultura"
-   ],
-   "estado": "cerrado",
-   "beneficiarios": "Persona Jurídica",
-   "fecha_inicio": "2025-05-23",
-   "fecha_cierre": "2025-06-23",
-   "monto_texto": "$25.000.000",
-   "monto_min": 25000000,
-   "monto_max": 25000000,
-   "descripcion": "Esta convocatoria tiene por objetivo fortalecer de manera parcial el crecimiento y competitividad de las empresas a través de dos componentes: El desarrollo y sostenibilidad empresarial, y el desarrollo de una cartera audiovisual de productos, servicios y/o portafolio que busque potenciar a nivel nacional y/o internacional a producciones nacionales o servicios que la empresa desarrolle.\r\n\r\nEl monto máximo por proyecto se divide en al menos un 60% a actividades relacionadas a fortalecer la empresa y hasta un 40% a fortalecer el portafolio.",
-   "pertinencia": "posible",
-   "tipos_org": [],
-   "url": "https://www.fondos.gob.cl/ficha/mincap/fa-empresaaudiovisual/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-mincap-fa-largometraje",
-   "origen": "fondos.gob.cl",
-   "nombre": "FONDO AUDIOVISUAL: FORTALECIMIENTO DE PROYECTOS DE LARGOMETRAJE 2025",
-   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Arte y cultura"
-   ],
-   "estado": "cerrado",
-   "beneficiarios": "Persona Jurídica",
-   "fecha_inicio": "2025-05-23",
-   "fecha_cierre": "2025-06-23",
-   "monto_texto": "Entre $15.000.000 y $20.000.000",
-   "monto_min": 15000000,
-   "monto_max": 20000000,
-   "descripcion": "Esta convocatoria tiene por objetivo fortalecer proyectos de largometraje en etapa de desarrollo que busquen mejorar su posicionamiento en la industria nacional y/o internacional a través de la planificación, diseño y creación de insumos estratégicos en términos de proyección y/o circulación.",
-   "pertinencia": "posible",
-   "tipos_org": [],
-   "url": "https://www.fondos.gob.cl/ficha/mincap/fa-largometraje/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-mincap-fa-videojuegos",
-   "origen": "fondos.gob.cl",
-   "nombre": "FONDO AUDIOVISUAL: FORTALECIMIENTO DE PROYECTOS DE VIDEOJUEGOS",
-   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Arte y cultura"
-   ],
-   "estado": "cerrado",
-   "beneficiarios": "Persona Jurídica",
-   "fecha_inicio": "2025-05-23",
-   "fecha_cierre": "2025-06-23",
-   "monto_texto": "$25.000.000",
-   "monto_min": 25000000,
-   "monto_max": 25000000,
-   "descripcion": "Esta convocatoria tiene por objetivo el financiamiento total o parcial para proyectos de videojuegos en etapa de desarrollo o cualquier etapa previa a la finalización de la obra, que busquen mejorar su posicionamiento en la industria nacional y/o internacional a través de la planificación, diseño y creación de insumos estratégicos en términos de proyección y/o circulación del proyecto en cuestión. Esta convocatoria no exige cofinanciamiento.\r\n\r\nSe podrá solicitar financiamiento para al menos una de las siguientes actividades: Desarrollo de guion, elaboración de art design document o key art; elaboración de pitching de videojuego, elaboración de technical design document y game design document, armado de prototipo que podría incluir: historia, personajes, nivel/diseño de entorno, mejora de mecánicas del juego, arte, sonido y música, user interface, game controls, entre otros, así como vertical slice y/o demo, estrategia de comercialización, plan de marketing o distribución, gestión de negocios y/o adquisición de obras protegidas por derechos de autor.",
-   "pertinencia": "posible",
-   "tipos_org": [],
-   "url": "https://www.fondos.gob.cl/ficha/mincap/fa-videojuegos/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-mincap-fa-fortalecimientoserie",
-   "origen": "fondos.gob.cl",
-   "nombre": "Fondo Audiovisual: Fortalecimiento de proyectos de serie o miniserie",
-   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Arte y cultura"
-   ],
-   "estado": "cerrado",
-   "beneficiarios": "Persona Jurídica",
-   "fecha_inicio": "2025-05-23",
-   "fecha_cierre": "2025-06-23",
-   "monto_texto": "Entre $15.000.000 y $20.000.000",
-   "monto_min": 15000000,
-   "monto_max": 20000000,
-   "descripcion": "Esta convocatoria tiene por objetivo fortalecer proyectos de serie o miniserie en etapa de desarrollo que busquen mejorar su posicionamiento en la industria nacional y/o internacional a través de la planificación, diseño y creación de insumos estratégicos en términos de proyección y/o circulación del proyecto en cuestión.",
-   "pertinencia": "posible",
-   "tipos_org": [],
-   "url": "https://www.fondos.gob.cl/ficha/mincap/fa-fortalecimientoserie/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-mma-fauna-silvestre-2025",
-   "origen": "fondos.gob.cl",
-   "nombre": "Conservando y protegiendo la fauna silvestre junto a los Centros de Rehabilitación o Rescate",
-   "institucion": "Ministerio del Medio Ambiente",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Medio Ambiente"
-   ],
-   "estado": "cerrado",
-   "beneficiarios": "Organizaciones",
-   "fecha_inicio": "2025-05-08",
-   "fecha_cierre": "2025-06-20",
-   "monto_texto": "$150.000.000",
-   "monto_min": 150000000,
-   "monto_max": 150000000,
-   "descripcion": "A través de este Concurso, el Ministerio del Medio Ambiente, por medio del Fondo de Protección Ambiental, busca contribuir a la conservación y protección de la fauna silvestre del país mediante el fortalecimiento de los Centros de Rehabilitación o Rescate (CRR). Para ello, se buscará optimizar los procesos de rehabilitación de la fauna silvestre, generando Planes de Gestión e implementando acciones tempranas en los CRR. Además, se impulsarán iniciativas que fomenten el conocimiento y las buenas prácticas de la comunidad sobre la fauna silvestre.",
-   "pertinencia": "posible",
-   "tipos_org": [],
-   "url": "https://www.fondos.gob.cl/ficha/mma/fauna_silvestre-2025/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-mincap-mercadosinternacionales-pixelatl",
-   "origen": "fondos.gob.cl",
-   "nombre": "Fondo Audiovisual: Programa de Apoyo para la Participación en Mercados Internacionales 2025 – Pixelatl",
-   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Arte y cultura"
-   ],
-   "estado": "cerrado",
-   "beneficiarios": "Personas Naturales y Jurídicas",
-   "fecha_inicio": "2025-06-02",
-   "fecha_cierre": "2025-06-19",
-   "monto_texto": "Beneficios",
-   "monto_min": null,
-   "monto_max": null,
-   "descripcion": "El Fondo Audiovisual, a través de su Programa de Apoyo para la Participación en Mercados Internacionales 2025, invita a audiovisualistas nacionales a participar en su convocatoria para asistir a Pixelatl, el cual se realizará del 9 al 13 de septiembre del 2025, en Guadalajara, México.\r\nEl programa tiene por objetivo general apoyar la asistencia presencial y organizada de delegaciones de audiovisualistas nacionales en los mercados y secciones de industria internacionales más relevantes del mundo, que sean prioritarios para la industria nacional y que se desarrollen durante el año 2025.",
-   "pertinencia": "posible",
-   "tipos_org": [],
-   "url": "https://www.fondos.gob.cl/ficha/mincap/mercadosinternacionales-pixelatl/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-sep-fiep2024",
-   "origen": "fondos.gob.cl",
-   "nombre": "FONDO DE INNOVACIÓN DE EDUCACIÓN PARVULARIA -FIEP",
-   "institucion": "Subsecretaría de Educación Parvularia - SEP",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Educación"
-   ],
-   "estado": "cerrado",
-   "beneficiarios": "Persona Natural",
-   "fecha_inicio": "2025-05-19",
-   "fecha_cierre": "2025-06-17",
-   "monto_texto": "$7.000.000",
-   "monto_min": 7000000,
-   "monto_max": 7000000,
-   "descripcion": "La Subsecretaría de Educación Parvularia invita a todas las comunidades educativas del país a ser parte del Fondo de Innovación de Educación Parvularia. El FIEP 2025 tiene foco en potenciar los aprendizajes y el bienestar integral en la Sala Cuna, promoviendo el juego y la ciudadanía como pilares fundamentales. Reconocemos a niños y niñas como sujetos de derechos y protagonistas de sus aprendizajes, construyendo ciudadanía desde sus primeros vínculos y experiencias.\r\n¡Atrévete a innovar! El fondo financiará con $7.000.000 (siete millones de pesos) un proyecto que fortalezca la gestión curricular desde el inicio de la trayectoria educativa.\r\nLas comunidades pueden apoyarse en los documentos de referencia de la Subsecretaría, los cuales orientan la planificación de experiencias educativas que promuevan el derecho al juego y la participación desde los primeros años.",
-   "pertinencia": "otra",
-   "tipos_org": [],
-   "url": "https://www.fondos.gob.cl/ficha/sep/fiep2024/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
-  },
-  {
-   "id": "fg-mincap-ec-ecosistemacreativo",
-   "origen": "fondos.gob.cl",
-   "nombre": "Economía Creativa: Fondo de financiamiento para la creación y fortalecimiento de redes de gestión en el ecosistema creativo 2025",
-   "institucion": "Ministerio de las Culturas, las Artes y el Patrimonio",
-   "nivel": "Nacional",
-   "regiones": [],
-   "categorias": [
-    "Arte y cultura"
-   ],
-   "estado": "cerrado",
-   "beneficiarios": "Persona Jurídica",
-   "fecha_inicio": "2025-05-26",
-   "fecha_cierre": "2025-06-16",
-   "monto_texto": "20.000.000",
-   "monto_min": null,
-   "monto_max": null,
-   "descripcion": "El Programa Fomento y Desarrollo de Ecosistemas Creativos tiene por objetivo aumentar las distintas oportunidades de participación de los agentes culturales en sus ecosistemas creativos, con el propósito de contribuir en la construcción de ecosistemas sostenibles que dinamicen el desarrollo económico de los propios agentes culturales.\r\n\r\nLa convocatoria para la Creación y Fortalecimiento de Redes de Gestión en el Ecosistema Creativo tiene como objetivo financiar la creación o el fortalecimiento de redes de gestión entre 5 o más organizaciones culturales para fomentar la colaboración entre agentes culturales y creativos, fortalecer sus capacidades de gestión y sostenibilidad económica y generar un mayor impacto social y territorial en sus comunidades.",
-   "pertinencia": "posible",
-   "tipos_org": [
-    "territorial"
-   ],
-   "url": "https://www.fondos.gob.cl/ficha/mincap/ec-ecosistemacreativo/",
-   "url_postulacion": null,
-   "primera_vez": "2026-11-30",
-   "ultima_vez": "2026-12-15"
+   "ultima_vez": "2026-12-16"
   }
  ]
 }

@@ -11,14 +11,14 @@
  "estado": "abierto",
  "beneficiarios": "Persona Jurídica",
  "fecha_inicio": "2026-10-29",
- "fecha_cierre": "2026-12-15",
+ "fecha_cierre": "2026-12-22",
  "cronograma": [
   {
    "fecha": "2026-10-29",
    "hito": "Fecha de inicio de postulaciones"
   },
   {
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-22",
    "hito": "Fecha de cierre de postulaciones"
   },
   {
@@ -65,7 +65,7 @@
   },
   {
    "titulo": "Dudas y consultas",
-   "texto": "Las organizaciones interesadas en participar, podrán efectuar consultas sobre las Bases desde el 29 de octubre al 12 de noviembre de 2026, sólo mediante el correo electrónico: fpa.pinguino@mma.gob.cl\nIMPORTANTE: No se responderán consultas ingresadas por otro medio.\nLa publicación de respuestas a Consultas de las Bases, será dispuesta en la pagina web del concurso disponible en https://fondos.mma.gob.cl/ a contar del 23 de noviembre de 2026.\nLas reclamaciones al proceso de admisibilidad podrán realizarse desde el 18 al 20 de diciembre del 2026, exclusivamente a través de https://contacto.mma.gob.cl/sistema-de-gestionde-solicitudes por medio del Formulario de Contacto de la Oficina de Información a la Ciudadanía del Ministerio del Medio Ambiente.\nIMPORTANTE: No se recepcionarán reclamos sobre el proceso de admisibilidad ingresados por otro medio.\nLas reclamaciones al proceso de evaluación podrán realizarse desde el 15 al 17 de enero del 2027, exclusivamente a través de https://contacto.mma.gob.cl/sistema-de-gestionde-solicitudes por medio del Formulario de Contacto de la Oficina de Información a la Ciudadanía del Ministerio del Medio Ambiente.\nIMPORTANTE: No se recepcionarán reclamos sobre el proceso de evaluación ingresados por otro medio.\nPara dudas o consultas sobre el funcionamiento de la Plataforma de Postulación fondos.gob.cl, se contará con una Mesa de Ayuda Telefónica:\n+56 22 412 5006\n+56 22 412 5055\n+56 9 6405 0057\nDisponible de lunes a jueves de 08:30 a 17:30hrs, y los viernes de 08:30 a 16:30hrs (horario de Chile continental, excluyendo festivos)."
+   "texto": "Las organizaciones interesadas en participar, podrán efectuar consultas sobre las Bases desde el 29 de octubre al 12 de noviembre de 2026, sólo mediante el correo electrónico: fpa.pinguino@mma.gob.cl\nIMPORTANTE: No se responderán consultas ingresadas por otro medio.\nLa publicación de respuestas a Consultas de las Bases, será dispuesta en la pagina web del concurso disponible en https://fondos.mma.gob.cl/ a contar del 23 de noviembre de 2026.\nLas reclamaciones al proceso de admisibilidad podrán realizarse desde el 28 al 30 de diciembre del 2026, exclusivamente a través de https://contacto.mma.gob.cl/sistema-de-gestionde-solicitudes por medio del Formulario de Contacto de la Oficina de Información a la Ciudadanía del Ministerio del Medio Ambiente.\nIMPORTANTE: No se recepcionarán reclamos sobre el proceso de admisibilidad ingresados por otro medio.\nLas reclamaciones al proceso de evaluación podrán realizarse desde el 18 al 19 de enero del 2027, exclusivamente a través de https://contacto.mma.gob.cl/sistema-de-gestionde-solicitudes por medio del Formulario de Contacto de la Oficina de Información a la Ciudadanía del Ministerio del Medio Ambiente.\nIMPORTANTE: No se recepcionarán reclamos sobre el proceso de evaluación ingresados por otro medio.\nPara dudas o consultas sobre el funcionamiento de la Plataforma de Postulación fondos.gob.cl, se contará con una Mesa de Ayuda Telefónica:\n+56 22 412 5006\n+56 22 412 5055\n+56 9 6405 0057\nDisponible de lunes a jueves de 08:30 a 17:30hrs, y los viernes de 08:30 a 16:30hrs (horario de Chile continental, excluyendo festivos)."
   }
  ],
  "pertinencia": "posible",
@@ -83,5 +83,5 @@
   }
  ],
  "primera_vez": "2026-11-30",
- "ultima_vez": "2026-12-15"
+ "ultima_vez": "2026-12-16"
 }

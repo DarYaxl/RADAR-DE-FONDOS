@@ -8,7 +8,7 @@
  "categorias": [
   "Medio Ambiente"
  ],
- "estado": "abierto",
+ "estado": "cerrado",
  "beneficiarios": "Persona Jurídica",
  "fecha_inicio": "2026-10-23",
  "fecha_cierre": "2026-12-15",
@@ -86,5 +86,5 @@
   }
  ],
  "primera_vez": "2026-11-30",
- "ultima_vez": "2026-12-15"
+ "ultima_vez": "2026-12-16"
 }
