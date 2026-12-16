@@ -1,33 +1,33 @@
 {
- "actualizado": "2026-12-16T04:56:26+00:00",
+ "actualizado": "2026-12-16T20:08:29+00:00",
  "fuentes": {
   "fondos.gob.cl": {
-   "ok": true,
-   "detalle": "Portal Único de Fondos Concursables",
+   "ok": false,
+   "detalle": "Error: No se pudo descargar https://www.fondos.gob.cl/: 403 Client Error: Forbidden for url: https://www.fondos.gob.cl/. Se muestran los datos de la revisión anterior.",
    "cantidad": 173,
-   "revisado": "2026-12-16T04:55:32+00:00",
+   "revisado": "2026-12-16T20:08:04+00:00",
    "ultimo_exito": "2026-12-16T04:55:32+00:00"
   },
   "Google Noticias": {
    "ok": true,
    "detalle": "OK",
-   "cantidad": 6,
-   "revisado": "2026-12-16T04:55:32+00:00",
-   "ultimo_exito": "2026-12-16T04:55:32+00:00"
+   "cantidad": 5,
+   "revisado": "2026-12-16T20:08:04+00:00",
+   "ultimo_exito": "2026-12-16T20:08:04+00:00"
   },
   "Sitios oficiales (WordPress)": {
    "ok": true,
    "detalle": "OK",
    "cantidad": 4,
-   "revisado": "2026-12-16T04:55:32+00:00",
-   "ultimo_exito": "2026-12-16T04:55:32+00:00"
+   "revisado": "2026-12-16T20:08:04+00:00",
+   "ultimo_exito": "2026-12-16T20:08:04+00:00"
   },
   "Páginas vigiladas": {
    "ok": true,
    "detalle": "OK",
    "cantidad": 0,
-   "revisado": "2026-12-16T04:55:32+00:00",
-   "ultimo_exito": "2026-12-16T04:55:32+00:00"
+   "revisado": "2026-12-16T20:08:04+00:00",
+   "ultimo_exito": "2026-12-16T20:08:04+00:00"
   }
  },
  "paginas": {
@@ -656,9 +656,7 @@
   }
  },
  "registro": [
-  "fondos.gob.cl: 451 fondos en 20 categorías",
-  "fondos.gob.cl: 173 dentro del territorio e historial (20 fichas leídas, 0 con error)",
-  "Google Noticias: 6 novedades relevantes",
+  "Google Noticias: 5 novedades relevantes",
   "Sitios oficiales (WordPress): 4 novedades relevantes",
   "Páginas vigiladas: 0 con cambios relevantes"
  ]
