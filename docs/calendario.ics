@@ -7,7 +7,7 @@ X-WR-CALNAME:Radar de Fondos – cierres
 X-WR-TIMEZONE:America/Santiago
 BEGIN:VEVENT
 UID:cierre-fg-mincap-paami2027@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Cierra: Fondo Audiovisual: Programa de Apoyo para la Asistencia a
@@ -21,7 +21,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-paa
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mma-fpa-pinguino2027@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Cierra: Concurso FPA 2026 para Realizar Censo Nacional del Pingü
@@ -34,7 +34,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-fpa-pi
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-cnr-pequena-agricultura-mujeres@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cierra: Concurso de pequeña agricultura para mujeres (Programa E
@@ -47,7 +47,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequen
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-atu2027@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Cierra: Fondo de las Artes Escénicas: Apoyo a Teatros Universita
@@ -60,7 +60,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-atu
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-prochile-marcas-sectoriales@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Cierra: CONCURSO MARCAS SECTORIALES
@@ -72,7 +72,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-prochile-m
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-fm-cn-2027@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Cierra: Fondo de la Música: Programa de Apoyo a Coros 2027 Nacio
@@ -85,7 +85,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fm-
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-fm-paop-2027@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Cierra: Fondo de la Música: Programa de Apoyo a las Orquestas Po
@@ -98,7 +98,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fm-
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-fm-paopd-2027@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Cierra: Fondo de la Música: Programa de Apoyo a las Orquestas Pr
@@ -111,7 +111,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fm-
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-fondart-nacional-2027@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cierra: Circulación nacional e internacional de Fondart Nacional
@@ -124,7 +124,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fon
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-serpat-fspm@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cierra: Servicio Nacional del Patrimonio Cultural: Fondo Subsidio
@@ -137,7 +137,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-serpat-fsp
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-mercadofoco-2027@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:Cierra: Convocatoria Línea de Asistencia Mercados FOCO 2027 – 
@@ -150,7 +150,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-mer
 END:VEVENT
 BEGIN:VEVENT
 UID:nov-n-8ff1877e4731@radar-fondos
-DTSTAMP:20261216T200829Z
+DTSTAMP:20261217T170241Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Posible cierre (verificar): Organizaciones de Ñuble podrán acce
