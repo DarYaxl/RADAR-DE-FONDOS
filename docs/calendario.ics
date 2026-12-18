@@ -6,22 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Radar de Fondos – cierres
 X-WR-TIMEZONE:America/Santiago
 BEGIN:VEVENT
-UID:cierre-fg-mincap-paami2027@radar-fondos
-DTSTAMP:20261217T170241Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Cierra: Fondo Audiovisual: Programa de Apoyo para la Asistencia a
-  Mercados Internacionales 2027 – European Film Market del Festival de 
- Cine de Berlín
-DESCRIPTION:Ministerio de las Culturas\, las Artes y el Patrimonio\nBenef
- icios que entrega la convocatoria\nhttps://daryaxl.github.io/RADAR-DE-FO
- NDOS/fondo.html?id=fg-mincap-paami2027
-URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-paa
- mi2027
-END:VEVENT
-BEGIN:VEVENT
 UID:cierre-fg-mma-fpa-pinguino2027@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Cierra: Concurso FPA 2026 para Realizar Censo Nacional del Pingü
@@ -34,7 +20,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mma-fpa-pi
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-cnr-pequena-agricultura-mujeres@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cierra: Concurso de pequeña agricultura para mujeres (Programa E
@@ -47,7 +33,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-cnr-pequen
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-atu2027@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Cierra: Fondo de las Artes Escénicas: Apoyo a Teatros Universita
@@ -60,7 +46,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-atu
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-prochile-marcas-sectoriales@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Cierra: CONCURSO MARCAS SECTORIALES
@@ -72,7 +58,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-prochile-m
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-fm-cn-2027@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Cierra: Fondo de la Música: Programa de Apoyo a Coros 2027 Nacio
@@ -85,7 +71,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fm-
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-fm-paop-2027@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Cierra: Fondo de la Música: Programa de Apoyo a las Orquestas Po
@@ -98,7 +84,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fm-
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-mincap-fm-paopd-2027@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Cierra: Fondo de la Música: Programa de Apoyo a las Orquestas Pr
@@ -110,8 +96,21 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fm-
  paopd-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:cierre-fg-senadis-modelos-residenciales-2027@radar-fondos
+DTSTAMP:20261218T163709Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Cierra: Programa Modelos Residenciales para Adultos con Discapaci
+ dad / 2027
+DESCRIPTION:Servicio Nacional de la discapacidad - SENADIS\nDesde $1.398.
+ 000 hasta $3.000.000\nhttps://daryaxl.github.io/RADAR-DE-FONDOS/fondo.ht
+ ml?id=fg-senadis-modelos-residenciales-2027
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-senadis-mo
+ delos-residenciales-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:cierre-fg-mincap-fondart-nacional-2027@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cierra: Circulación nacional e internacional de Fondart Nacional
@@ -124,7 +123,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-fon
 END:VEVENT
 BEGIN:VEVENT
 UID:cierre-fg-serpat-fspm@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cierra: Servicio Nacional del Patrimonio Cultural: Fondo Subsidio
@@ -136,8 +135,21 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-serpat-fsp
  m
 END:VEVENT
 BEGIN:VEVENT
+UID:cierre-fg-mincap-artes-escenicas-primer-llamado@radar-fondos
+DTSTAMP:20261218T163709Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Cierra: Circulación Internacional de Artes Escénicas 2027 – P
+ rimer llamado
+DESCRIPTION:Ministerio de las Culturas\, las Artes y el Patrimonio\nEntre
+  $4.500.000 y $20.000.000\nhttps://daryaxl.github.io/RADAR-DE-FONDOS/fon
+ do.html?id=fg-mincap-artes-escenicas-primer-llamado
+URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-art
+ es-escenicas-primer-llamado
+END:VEVENT
+BEGIN:VEVENT
 UID:cierre-fg-mincap-mercadofoco-2027@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:Cierra: Convocatoria Línea de Asistencia Mercados FOCO 2027 – 
@@ -150,7 +162,7 @@ URL:https://daryaxl.github.io/RADAR-DE-FONDOS/fondo.html?id=fg-mincap-mer
 END:VEVENT
 BEGIN:VEVENT
 UID:nov-n-8ff1877e4731@radar-fondos
-DTSTAMP:20261217T170241Z
+DTSTAMP:20261218T163709Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Posible cierre (verificar): Organizaciones de Ñuble podrán acce

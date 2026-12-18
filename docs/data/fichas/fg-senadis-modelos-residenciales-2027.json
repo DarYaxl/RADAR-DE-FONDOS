@@ -1,0 +1,87 @@
+{
+ "id": "fg-senadis-modelos-residenciales-2027",
+ "origen": "fondos.gob.cl",
+ "nombre": "Programa Modelos Residenciales para Adultos con Discapacidad / 2027",
+ "institucion": "Servicio Nacional de la discapacidad - SENADIS",
+ "nivel": "Nacional",
+ "regiones": [],
+ "categorias": [
+  "Inclusión y desarrollo social"
+ ],
+ "estado": "abierto",
+ "beneficiarios": "Persona Jurídica",
+ "fecha_inicio": "2026-12-17",
+ "fecha_cierre": "2027-01-08",
+ "cronograma": [
+  {
+   "fecha": "2026-12-17",
+   "hito": "Fecha de inicio de postulaciones"
+  },
+  {
+   "fecha": "2027-01-08",
+   "hito": "Fecha de cierre de postulaciones"
+  },
+  {
+   "fecha": "2027-03-03",
+   "hito": "Entrega de Resultados"
+  },
+  {
+   "fecha": "2027-03-10",
+   "hito": "Firma de convenios"
+  }
+ ],
+ "monto_texto": "Desde $1.398.000 hasta $3.000.000",
+ "monto_min": 1398000,
+ "monto_max": 3000000,
+ "descripcion": "La presente convocatoria financia servicios residenciales a personas con discapacidad adultas entre 18 y 59 años, que requieren de un modelo de atención integral acorde al curso de vida, desde un enfoque de derechos humanos, de género, modelo centrado en la persona y de calidad de vida, y que contemplen estrategias de apoyo para la inclusión social, el desarrollo de la autonomía y la promoción de derechos.\r\nPodrán postular instituciones que se encuentran con convenios vigentes, y nuevas entidades que ofrezcan nuevas residencias para el ingreso de personas adultas con discapacidad que así lo requieran, y que respondan al perfil de atención de la población objetivo establecido por Senadis.",
+ "secciones": [
+  {
+   "titulo": "¿Quiénes pueden postular?",
+   "texto": "Entidades públicas y/o privadas sin fines de lucro que acrediten experiencia en trabajo con personas con discapacidad y/o en la prestación de servicios de atención residencial."
+  },
+  {
+   "titulo": "Financiamiento",
+   "texto": "."
+  },
+  {
+   "titulo": "Modalidad de postulación",
+   "texto": "El procedimiento de postulación se llevará a cabo electrónicamente a través del sitio web https://fondos.gob.cl/ , por lo que, el encargado de la postulación, deberá contar con su Clave Única, proporcionada por el Servicio de Registro Civil e Identificación.\nLa postulación será exclusivamente a través de dicha página web, debiendo llenar íntegramente el Formulario de Postulación, único mecanismo válido para dicho fin, siendo responsabilidad del encargado de la postulación el informarse sobre las fechas del calendario de la convocatoria, que será publicado en la página web de Senadis, www.senadis.gob.cl (http://www.senadis.gob.cl/)"
+  },
+  {
+   "titulo": "Requisitos de Postulación",
+   "texto": "-Entidades públicas y/o privadas sin fines de lucro que acrediten experiencia en trabajo con personas con discapacidad y/o en la prestación de servicios de atención residencial , independientemente de que mantengan convenios vigentes con Senadis. Asimismo, podrán postular aquellas entidades que, al momento de presentar su postulación no se encuentren prestando servicios residenciales siempre que cumplan con los demás requisitos establecidos en las presentes Bases.\n-Las entidades privadas postulantes deberán contar con al menos dos (2) años de vigencia legal, contados desde la fecha del otorgamiento de su personalidad jurídica a la fecha de cierre de la presente Convocatoria .\n-Las entidades privadas postulantes deberán contar con un objeto social o fines institucionales compatibles con la prestación residencial que se financiará, esto es, que comprendan la atención, apoyo, cuidado o asistencia de personas con discapacidad o de personas en situación de vulnerabilidad social, o la prestación de servicios residenciales o sociales.\n-Las entidades nuevas, es decir, que no mantienen un convenio vigente con Senadis por el Programa Modelos Residenciales para adultos con discapacidad, sólo podrán postular a la Línea de atención a nuevas personas beneficiarias en Modelo de atención Regular.\n-Las entidades que mantienen un convenio vigente con Senadis por el Programa Modelos Residenciales para adultos con discapacidad, sólo podrán postular a la Línea de atención de continuidad de personas beneficiarias, tanto en el Modelo de Atención regular como en el Modelo de Atención especializada."
+  },
+  {
+   "titulo": "Documentación",
+   "texto": "Dentro de las principales condiciones formales están las siguientes:\n-Anexo N°1.1: Propuesta Técnica\n-Anexo N°1.2: Descripción general de la infraestructura residencial, en formato Excel).\n-Anexo N°2 Perfil de población objetivo del Programa Modelos Residenciales para Adultos con Discapacidad, Resolución Exenta N°890, de 2024:\nAnexo N°2.1 Consentimiento Informado, Anexo N°2.2 Ficha de Postulación, Anexo N°2.3 Informe Social y de Redes de Apoyo, Anexo N°2.4 Informe de Salud.\n-Anexo N°3: Listado de Personas Beneficiarias.\n-Anexo N°4: Presupuesto Solicitado a Senadis.\n-Anexo N°5: Declaración Jurada Simple.\n-Anexo N°6: Listado del Equipo Ejecutor.\n-Anexo N°7: Formato Currículum Normalizado del Equipo Ejecutor."
+  },
+  {
+   "titulo": "Criterios de Evaluación",
+   "texto": "Cada propuesta será evaluada de acuerdo a los criterios y cuyo puntaje máximo son los siguientes:\n-Pertinencia (25 puntos)\n-Coherencia interna (25 puntos)\n-Experiencia del equipo ejecutor a contratar con recursos de Senadis (15 puntos)\n-Enfoque de género (15 puntos)\n-Presupuesto solicitado concuerda con el número de personas beneficiarias (15 puntos)\n-Presupuesto solicitado considera recursos complementarios (5 puntos)."
+  },
+  {
+   "titulo": "Bases del Concurso",
+   "texto": "Las Bases Administrativas y Técnicas de esta convocatoria las puede encontrar en el siguiente enlace: https://www.senadis.gob.cl/pag/824/2142/convocatoria_programa_modelos_residenciales_para_adultos_con_discapacidad_2027"
+  },
+  {
+   "titulo": "Dudas y consultas",
+   "texto": "Se recibirán consultas sobre estas Bases, únicamente a través del correo electrónico convocatoriaresidencias@senadis.cl entre el 17 y 22 de diciembre de 2026.\nTodas las respuestas a las consultas recibidas serán publicadas el día 30 de diciembre de 2026, en la página web de Senadis www.senadis.gob.cl"
+  }
+ ],
+ "pertinencia": "posible",
+ "tipos_org": [],
+ "url": "https://www.fondos.gob.cl/ficha/senadis/modelos_residenciales_2027/",
+ "url_postulacion": null,
+ "enlaces": [
+  {
+   "texto": "www.senadis.gob.cl",
+   "url": "http://www.senadis.gob.cl/"
+  },
+  {
+   "texto": "https://www.senadis.gob.cl/pag/824/2142/convocatoria_programa_modelos_residenciales_para_adultos_con_discapacidad_2027",
+   "url": "https://www.senadis.gob.cl/pag/824/2142/convocatoria_programa_modelos_residenciales_para_adultos_con_discapacidad_2027"
+  }
+ ],
+ "primera_vez": "2026-12-18",
+ "ultima_vez": "2026-12-18"
+}
