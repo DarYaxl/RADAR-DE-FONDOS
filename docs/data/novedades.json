@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-22T17:50:20+00:00",
- "hoy": "2026-12-22",
+ "actualizado": "2026-12-23T17:42:44+00:00",
+ "hoy": "2026-12-23",
  "regiones": [
   "Metropolitana"
  ],
@@ -8,6 +8,32 @@
   "Providencia"
  ],
  "novedades": [
+  {
+   "id": "p-f0cdb0a086ac",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: FONDEVE Providencia",
+   "url": "https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html",
+   "fecha": "2026-12-23",
+   "fuente": "FONDEVE Providencia",
+   "nivel": "Comunal",
+   "extracto": "Funcionamiento de servicios municipales jueves 24 de diciembre",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-23"
+  },
+  {
+   "id": "p-44c62ecf8aec",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: ¿Cómo postulo al FONDEVE? (Providencia)",
+   "url": "https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve",
+   "fecha": "2026-12-23",
+   "fuente": "¿Cómo postulo al FONDEVE? (Providencia)",
+   "nivel": "Comunal",
+   "extracto": "Funcionamiento de servicios municipales jueves 24 de diciembre",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-23"
+  },
   {
    "id": "p-7aae98021011",
    "tipo": "cambio_pagina",
