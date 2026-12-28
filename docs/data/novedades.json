@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-27T17:15:30+00:00",
- "hoy": "2026-12-27",
+ "actualizado": "2026-12-28T21:20:12+00:00",
+ "hoy": "2026-12-28",
  "regiones": [
   "Metropolitana"
  ],
@@ -8,6 +8,32 @@
   "Providencia"
  ],
  "novedades": [
+  {
+   "id": "p-b4034309cc4c",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: FONDEVE Providencia",
+   "url": "https://providencia.cl/provi/site/artic/20210422/pags/20210422140800.html",
+   "fecha": "2026-12-28",
+   "fuente": "FONDEVE Providencia",
+   "nivel": "Comunal",
+   "extracto": "Concejo municipal martes 29 de diciembre",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-28"
+  },
+  {
+   "id": "p-785fde013fd6",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: ¿Cómo postulo al FONDEVE? (Providencia)",
+   "url": "https://providencia.cl/provi/comunidad/mejoramiento-de-viviendas/como-postulo-al-fondeve",
+   "fecha": "2026-12-28",
+   "fuente": "¿Cómo postulo al FONDEVE? (Providencia)",
+   "nivel": "Comunal",
+   "extracto": "Concejo municipal martes 29 de diciembre",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-28"
+  },
   {
    "id": "p-f0cdb0a086ac",
    "tipo": "cambio_pagina",
