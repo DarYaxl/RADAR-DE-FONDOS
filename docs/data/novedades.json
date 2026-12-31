@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-30T18:14:25+00:00",
- "hoy": "2026-12-30",
+ "actualizado": "2026-12-31T18:22:38+00:00",
+ "hoy": "2026-12-31",
  "regiones": [
   "Metropolitana"
  ],
@@ -8,6 +8,19 @@
   "Providencia"
  ],
  "novedades": [
+  {
+   "id": "p-d8f587c5a5f3",
+   "tipo": "cambio_pagina",
+   "titulo": "Cambios en: Fondo Comunidad Activa (GORE RM)",
+   "url": "https://comunidadactiva.gobiernosantiago.cl/",
+   "fecha": "2026-12-31",
+   "fuente": "Fondo Comunidad Activa (GORE RM)",
+   "nivel": "Regional",
+   "extracto": "Entregas el Anexo 2 a más tardar el 20 de noviembre · Comprar fuera del plazo autorizado · Comprar fuera del plazo autorizado · Pídelo antes de que termine tu convenio, con la anticipación que ahí se indica. Presenta una solicitud formal que explique por qué lo necesitas, el cronograma actualizado y los documentos de vigencia que te pidamos. Tu garantía debe cubrir el nuevo plazo más 60 días…",
+   "cierre_detectado": null,
+   "puntaje": 3,
+   "detectado": "2026-12-31"
+  },
   {
    "id": "p-4b4644930fa5",
    "tipo": "cambio_pagina",
